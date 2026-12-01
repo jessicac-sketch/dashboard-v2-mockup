@@ -1,0 +1,7 @@
+/* Fit every screen to the browser window (the export was sized for a fixed 1920x1080 artboard). */
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+/* Page shells are hard-coded to height:1080px inline; make them fill the window instead */
+[style*="height: 1080px"] { height: 100vh !important; }
+.nu-shell { height: 100vh !important; }
+/* Sign-in: centre the card in the window; scroll inside only if the window is very short */
+.lg-page { min-height: 0 !important; height: 100vh; overflow-y: auto; }
