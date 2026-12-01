@@ -1,0 +1,646 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--primary-main:#091635;--primary-800:#1a2643;--primary-700:#3b455e;--primary-600:#586176;--primary-500:#777f90;--primary-400:#9ba0ac;--primary-300:#c9ccd2;--primary-100:#e6e7ea;--primary-050:#f3f3f5;--primary-030:#fafafa;--white:#ffffff;--fg-primary:#091635;--fg-secondary:#586176;--fg-disabled:#5b6478;--bg-app:#fafafa;--bg-surface:#ffffff;--bg-disabled:#e5e7eb;--border:#e5e7eb;--accent-main:#d10334;--accent-500:#ee2913;--accent-300:#ffc28d;--accent-050:#ffebdc;--accent-030:#fff2e8;--nav-hover:#fd790233;--gradient-rose:#c41e5c;--gradient-red:#e8342a;--gradient-orange:#ff6b00;--danger-main:#e73535;--danger-600:#b82a2a;--danger-200:#f9d0d0;--danger-050:#fdf1f1;--success-main:#3adb30;--success-600:#1e7019;--success-050:#e3fae1;--warning-main:#ffa500;--warning-600:#875700;--warning-500:#af7100;--warning-200:#ffd485;--warning-050:#fff2db;--info-main:#095af3;--info-800:#03235d;--info-600:#0854e3;--info-400:#709ff8;--info-100:#dce8fd;--info-050:#eef4fe;--info-030:#f6f9fe;--teal-main:#26a69a;--teal-100:#d2edea;--hot-pink:#8e0064;--red-orange:#ff5900;--primary-30:#fafafa;--primary-200:#d8dadf;--primary-900:#0b1837;--primary-950:#060f24;--black:#000000;--accent-30:#fff2e8;--accent-50:#ffebdc;--accent-100:#ffe3cd;--accent-200:#ffd3b0;--accent-400:#fd7902;--accent-600:#cb0333;--danger-030:#fef8f8;--danger-100:#fbe1e1;--danger-300:#f7bdbd;--danger-500:#e83e3e;--success-400:#31b828;--warning-300:#ffc150;--teal-050:#e9f6f5;--teal-400:#3fb0a6;--teal-600:#196d65;--purple-main:#3926a6;--purple-050:#f4f3fa;--purple-600:#6152b8;--red-orange-main:#ff5900;--red-orange-050:#fff1e9;--red-orange-600:#ac3c00;--hot-pink-main:#8e0064;--hot-pink-050:#f9f1f7;--hot-pink-600:#a53383;--chart-1:#095af3;--chart-2:#c99eef;--chart-3:#32e080;--chart-4:#f6284e;--chart-5:#ffae00;--chart-6:#ffbf88;--status-online:#3adb30;--status-pending:#ff9d00;--status-offline:#f23a55;--status-inactive:#646c80;--status-unassigned:#9ba0ac;--fg-faint:#9ba0ac;--fg-toggle-view:#d10334;--bg-active:#091635;--bg-filter-option:#ffebdc;--bg-toggle-view:#fff2e8;--bg-toggle-view-fab:#091635;--container-border:#e5e7eb;--container-mid-surface:#ffffff;--state-lock:#f3f4f6;--state-outline:#9ba0ac;--list-bg:#ffffff;--list-border:#f3f3f5;--accent-action:#d10334;--shadow-card:2px 2px 32px 0 #d0d2da40;--shadow-soft:0 0 10px 0 #0000000d;--shadow-raised:0 6px 10px 0 #0000000d;--shadow-focus:0 0 10px 0 #d10334;--shadow-pop:2px 2px 32px 0 #d0d2da40;--size-1:4px;--size-2:8px;--size-2h:10px;--size-3:12px;--size-4:16px;--size-5:20px;--size-8:32px;--size-16:64px;--size-24:96px;--size-32:128px;--rem-half:2px;--rem-1:4px;--rem-1-half:6px;--rem-2:8px;--rem-2-half:10px;--rem-3:12px;--rem-4:16px;--rem-5:20px;--rem-6:24px;--rem-8:32px;--rem-10:40px;--rem-12:48px;--rem-16:64px;--global-padding:20px;--global-gap:20px;--card-padding:20px;--card-gap:16px;--card-text-gap:4px;--table-padding:20px;--table-cell-padding-x:16px;--table-gap:16px;--modal-padding:20px;--modal-gap:20px;--related-item-gap:8px;--component-stack-gap:16px;--group-separation-gap:24px;--section-spacing:32px;--radius-xs:4px;--radius-sm:6px;--radius-md:8px;--radius-lg:10px;--radius-pill:999px;--radius-full:9999px;--gradient-button:linear-gradient(90deg, #c41e5c -20%, #e8342a 78%, #ff6b00 144%);--gradient-button-hover:linear-gradient(40deg, #a00558 0%, #ef060f 50%, #d10334 100%);--gradient-brand:linear-gradient(135deg, #ff8500 15%, #f4310c 53%, #d10334 85%);--font-sans:"Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;--text-h1:700 40px/54px var(--font-sans);--text-h2:700 36px/52px var(--font-sans);--text-h3:700 32px/46px var(--font-sans);--text-h4:700 28px/42px var(--font-sans);--text-h5:700 24px/38px var(--font-sans);--text-h6:500 20px/32px var(--font-sans);--text-body-l:600 16px/24px var(--font-sans);--text-body:400 14px/24px var(--font-sans);--text-body-s:400 12px/20px var(--font-sans);--text-body-xs:600 10px/12px var(--font-sans);--text-body-xxs:600 8px/8px var(--font-sans);--text-btn-label-s:600 12px/16px var(--font-sans);--text-btn-label:600 14px/20px var(--font-sans);--text-display:700 44px/60px var(--font-sans);--text-p:400 14px/24px var(--font-sans);--text-p-bold:700 14px/24px var(--font-sans);--text-p-s:400 12px/20px var(--font-sans);--text-p-s-bold:700 12px/20px var(--font-sans);--text-p-xs:600 10px/12px var(--font-sans);--text-p-xxs:400 8px/8px var(--font-sans);--text-button-s:600 12px/16px var(--font-sans);--text-button-m:600 14px/20px var(--font-sans);--text-button-l:600 16px/24px var(--font-sans);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Super Admin · Widget Details</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="widgets.css">
+<script src="widgets.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #fafafa; color: #091635; font-family: Nunito, system-ui, sans-serif">
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ is_list }}" hint-placeholder-val="{{ false }}">
+<div class="pg-widgets" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="content" active-item="Widgets"></x-import></div><div class="dv-scroll"><main class="dv-main"><div class="dv-between dv-page-head" style="height: 40px"><h1 class="dv-h1">Widget</h1></div><sc-if value="{{ list.c1 }}" hint-placeholder-val="{{ false }}"><section class="wg-stats"><x-import component-from-global-scope="DV2.C.WStat" icon="grid-2" tone="danger" title="Total Widgets" sub="Enabled in the catalog" value="{{ list.h2 }}" left="{{ list.h3 }}" right="{{ list.h4 }}"></x-import><x-import component-from-global-scope="DV2.C.WStat" icon="users" tone="teal" title="Dealers Using Widgets" sub="At least one widget active" value="318" last="-8.3%" last-dir="down" this-v="+8.3%" this-dir="up"></x-import><x-import component-from-global-scope="DV2.C.WStat" icon="tv" tone="info" title="Widget Placements" sub="Screen(s)" value="1,204" last="+5.3%" last-dir="up" this-v="+8.3%" this-dir="up"></x-import></section></sc-if><sc-if value="{{ list.nc1 }}" hint-placeholder-val="{{ false }}"><section class="wg-stats"><x-import component-from-global-scope="DV2.C.WStat" icon="clock" tone="warning" title="Pending Requests" sub="Waiting for your review" value="{{ list.h5 }}" left="{{ list.h6 }}"></x-import><x-import component-from-global-scope="DV2.C.WStat" icon="circle-check" tone="success" title="Approved Request" sub="Access granted this month" value="{{ list.h7 }}" last="+8.3%" last-dir="down" this-v="+8.3%" this-dir="up"></x-import><x-import component-from-global-scope="DV2.C.WStat" icon="circle-x" tone="danger" title="Declined Request" sub="Request turned down" value="{{ list.h8 }}" last="+5.3%" last-dir="up" this-v="-8.3%" this-dir="down"></x-import></section></sc-if><x-import component-from-global-scope="DV2.C.Tabs" class-name="wg-tabs" items="{{ list.h9 }}" value="{{ list.h10 }}" on-change="{{ list.h11 }}"></x-import><sc-if value="{{ list.c12 }}" hint-placeholder-val="{{ false }}"><div class="dv-between"><x-import component-from-global-scope="DV2.C.FilterBy" groups="{{ list.h13 }}" value="{{ list.h14 }}" on-change="{{ list.h15 }}"></x-import><div class="dv-row" style="gap: 16px"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search by Widget or Category" icon-left="magnifying-glass" label="Search widgets" value="{{ list.h16 }}" on-change="{{ list.h17 }}" css="{{ list.h18 }}"></x-import><x-import component-from-global-scope="DV2.C.ToggleView" value="{{ list.h19 }}" on-change="{{ list.h20 }}"></x-import></div></div><x-import component-from-global-scope="DV2.C.FilterChips" page="{{ true }}" groups="{{ list.h21 }}" value="{{ list.h22 }}" on-change="{{ list.h23 }}"></x-import><sc-if value="{{ list.c24 }}" hint-placeholder-val="{{ false }}"><div class="wg-gridlayout"><aside class="wg-cats"><h2 class="wg-h2">Category</h2><p class="wg-sub">Browse widgets by type. Counts show enabled out of total.</p><div class="wg-catlist"><sc-for list="{{ list.L25 }}" as="i26" hint-placeholder-count="1"><button type="button" class="{{ i26.h27 }}" onClick="{{ i26.h28 }}"><span>{{ i26.h29 }}</span><small>{{ i26.h30 }}</small></button></sc-for></div></aside><div class="wg-cards"><sc-for list="{{ list.L31 }}" as="i32" hint-placeholder-count="1"><article class="{{ i32.h33 }}"><div class="wg-card__banner" style="--wc: {{ i32.h34 }}"><span class="wg-card__clip" aria-hidden="true"><span class="wg-card__ghost"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i32.h35 }}" size="{{ i32.h36 }}"></x-import></span></span><span class="{{ i32.h37 }}"><i></i>{{ i32.h38 }}</span><span class="wg-card__icon"><x-import component-from-global-scope="DV2.C.WIcon" w="{{ i32.h39 }}" size="{{ i32.h40 }}"></x-import></span></div><div class="wg-card__body"><div class="wg-card__title"><b>{{ i32.h41 }}</b><x-import component-from-global-scope="DV2.C.CatTag" cat="{{ i32.h42 }}"></x-import></div><p class="wg-card__desc">{{ i32.h43 }}</p></div><div class="wg-card__foot"><span><b>{{ i32.h44 }}</b> Dealers assigned</span><a class="ntv-btn ntv-btn--primary ntv-btn--default ntv-btn--s wg-manage" href="AdminWidgetDetail.dc.html" onClick="{{ i32.h45 }}" data-nav="{{ i32.h46 }}"><span class="ntv-btn__label">Manage</span><x-import component-from-global-scope="DV2.C.Icon" name="arrow-right-long" size="{{ i32.h47 }}"></x-import></a></div></article></sc-for><sc-if value="{{ list.c48 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty wg-empty">No widgets match your search or filters.</div></sc-if></div></div></sc-if><sc-if value="{{ list.nc24 }}" hint-placeholder-val="{{ false }}"><section class="dv-card wg-tablecard"><h2 class="wg-h3">Widgets</h2><div class="dv-table"><div role="table" aria-label="Widgets" style="min-width: 1100px"><div role="row" class="dv-tr dv-th wg-cols"><div style="text-align: center">#</div><div>Widget</div><div>Category</div><div>Description</div><div>Dealers Assigned</div><div>Enabled</div></div><sc-for list="{{ list.L49 }}" as="i50" hint-placeholder-count="1"><div role="row" class="dv-tr wg-cols"><div style="text-align: center">{{ i50.h51 }}</div><div class="wg-namecell"><x-import component-from-global-scope="DV2.C.WIcon" w="{{ i50.h52 }}" size="{{ i50.h53 }}" tinted="{{ true }}"></x-import><a class="wg-link" href="AdminWidgetDetail.dc.html" onClick="{{ i50.h54 }}" data-nav="{{ i50.h55 }}">{{ i50.h56 }}</a></div><div><x-import component-from-global-scope="DV2.C.CatTag" cat="{{ i50.h57 }}"></x-import></div><div title="{{ i50.h58 }}">{{ i50.h59 }}</div><div>{{ i50.h60 }}</div><div><x-import component-from-global-scope="DV2.C.Switch" checked="{{ i50.h61 }}" label="{{ i50.h62 }}" on-change="{{ i50.h63 }}"></x-import></div></div></sc-for></div></div><sc-if value="{{ list.c64 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty">No widgets match your search or filters.</div></sc-if></section></sc-if><div class="dv-foot"><span><data>Showing {{ list.h65 }} of {{ list.h66 }} widgets</data></span><sc-if value="{{ list.c67 }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ list.h68 }}">Show More...</button></sc-if></div></sc-if><sc-if value="{{ list.nc12 }}" hint-placeholder-val="{{ false }}"><div class="dv-between"><div class="dv-row" style="gap: 16px"><x-import component-from-global-scope="DV2.C.FilterBy" groups="{{ list.h69 }}" value="{{ list.h70 }}" on-change="{{ list.h71 }}"></x-import><div class="wg-range"><x-import component-from-global-scope="DV2.C.DateRangePicker" compact="{{ true }}" block="{{ true }}" value="{{ list.h72 }}" on-change="{{ list.h73 }}" today="{{ list.h74 }}"></x-import></div></div><div class="dv-row" style="gap: 16px"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search by Dealer or Widget" icon-left="magnifying-glass" icon-right="sparkles" label="Search requests" value="{{ list.h75 }}" on-change="{{ list.h76 }}" css="{{ list.h77 }}"></x-import><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="file-excel" on-click="{{ list.h78 }}">Export</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="circle-check" disabled="{{ list.h79 }}" on-click="{{ list.h80 }}">Approve all pending</x-import></div></div><x-import component-from-global-scope="DV2.C.FilterChips" page="{{ true }}" groups="{{ list.h81 }}" value="{{ list.h82 }}" on-change="{{ list.h83 }}"></x-import><section class="dv-card wg-tablecard"><h2 class="wg-h3">{{ list.h84 }}</h2><div class="dv-table"><div role="table" aria-label="Requests" style="min-width: 1100px"><div role="row" class="dv-tr dv-th wg-rcols"><div style="text-align: center">#</div><div>Dealer</div><div>Widget</div><div>Category</div><div>Request Date</div><div>Status</div><div>Action</div></div><sc-for list="{{ list.L85 }}" as="i86" hint-placeholder-count="1"><div role="row" class="dv-tr wg-rcols"><div style="text-align: center">{{ i86.h87 }}</div><div>{{ i86.h88 }}</div><div class="wg-namecell"><x-import component-from-global-scope="DV2.C.WIcon" w="{{ i86.h89 }}" size="{{ i86.h90 }}" tinted="{{ true }}"></x-import>{{ i86.h91 }}</div><div><x-import component-from-global-scope="DV2.C.CatTag" cat="{{ i86.h92 }}"></x-import></div><div>{{ i86.h93 }}</div><div><span class="{{ i86.h94 }}">{{ i86.h95 }}</span></div><div class="wg-acts"><button type="button" class="wg-act wg-act--no" disabled="{{ i86.h96 }}" aria-label="{{ i86.h97 }}" title="Decline" onClick="{{ i86.h98 }}"><x-import component-from-global-scope="DV2.C.Icon" name="x" size="{{ i86.h99 }}"></x-import></button><button type="button" class="wg-act wg-act--ok" disabled="{{ i86.h100 }}" aria-label="{{ i86.h101 }}" title="Approve" onClick="{{ i86.h102 }}"><x-import component-from-global-scope="DV2.C.Icon" name="check" size="{{ i86.h103 }}"></x-import></button></div></div></sc-for></div></div><sc-if value="{{ list.c104 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty">No requests match your search or filters.</div></sc-if></section><div class="dv-foot"><span><data>Showing {{ list.h105 }} of {{ list.h106 }} requests</data></span><sc-if value="{{ list.c107 }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ list.h108 }}">Show More...</button></sc-if></div></sc-if></main></div><sc-if value="{{ list.c109 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Confirm" kind="{{ list.h110 }}" title="{{ list.h111 }}" ok-label="{{ list.h112 }}" danger="{{ list.h113 }}" on-ok="{{ list.h114 }}" on-close="{{ list.h115 }}">{{ list.h116 }}</x-import></sc-if><x-import component-from-global-scope="DV2.C.Toast" t="{{ list.h117 }}"></x-import></div></div>
+</sc-if>
+<sc-if value="{{ is_detail }}" hint-placeholder-val="{{ true }}">
+<div class="pg-widgets pg-widget-detail" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="content" active-item="Widgets"></x-import></div><a data-go="AdminWidgets.dc.html" href="AdminWidgets.dc.html" hidden="{{ true }}" aria-hidden="true" tabIndex="{{ detail.h1 }}"></a><div class="dv-scroll"><main class="dv-main"><x-import component-from-global-scope="DV2.C.Breadcrumbs" items="{{ detail.h2 }}"></x-import><section class="wd-head"><span class="wd-head__icon" style="background: {{ detail.h3 }}; color: {{ detail.h4 }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ detail.h5 }}" size="{{ detail.h6 }}"></x-import></span><div class="wd-head__txt"><div class="wd-head__name"><h1>{{ detail.h7 }}</h1><x-import component-from-global-scope="DV2.C.CatTag" cat="{{ detail.h8 }}"></x-import><span class="{{ detail.h9 }}"><i></i>{{ detail.h10 }}</span></div><p>{{ detail.h11 }}</p><div class="wd-head__meta"><span>Version <b>2.4.0</b></span><span>Updated <b>August 11, 2026</b></span><span>Access <b>{{ detail.h12 }}</b></span></div></div><div class="wd-head__acts"><label class="wd-toggle"><span>{{ detail.h13 }}</span><x-import component-from-global-scope="DV2.C.Switch" checked="{{ detail.h14 }}" label="{{ detail.h15 }}" on-change="{{ detail.h16 }}"></x-import></label><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="plus" on-click="{{ detail.h17 }}">Add Dealer</x-import></div></section><section class="wd-stats"><x-import component-from-global-scope="DV2.C.WStat" icon="briefcase" tone="danger" title="Dealers Using" sub="Dealers that uses this widget" value="{{ detail.h18 }}" last="-8.3%" last-dir="down" this-v="-8.3%" this-dir="up"></x-import><x-import component-from-global-scope="DV2.C.WStat" icon="play" tone="teal" title="Playlist" sub="Playlist(s)" value="86" last="-8.3%" last-dir="down" this-v="+8.3%" this-dir="up"></x-import><x-import component-from-global-scope="DV2.C.WStat" icon="tv" tone="info" title="Screens" sub="Screen(s)" value="214" last="+5.3%" last-dir="up" this-v="+8.3%" this-dir="up"></x-import><div class="wb-stat"><div class="wb-stat__top"><div class="wb-stat__lead"><x-import component-from-global-scope="DV2.C.IconTile" icon="clock" tone="warning"></x-import><div class="wb-stat__txt"><b>Pending Request</b><small>Dealers waiting for access</small></div></div><strong class="wb-stat__val">{{ detail.h19 }}</strong></div><div class="wb-stat__foot"><span class="wb-stat__kv">Oldest <b style="color: var(--warning-main)">{{ detail.h20 }}</b></span><button type="button" class="wd-link" onClick="{{ detail.h21 }}">Review</button></div></div></section><x-import component-from-global-scope="DV2.C.Tabs" class-name="wg-tabs" items="{{ detail.h22 }}" value="{{ detail.h23 }}" on-change="{{ detail.h24 }}"></x-import><div class="wd-layout"><div class="wd-main"><sc-if value="{{ detail.c25 }}" hint-placeholder-val="{{ false }}"><div class="wd-tools"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Dealers" icon-left="magnifying-glass" icon-right="sparkles" label="Search dealers" value="{{ detail.h26 }}" on-change="{{ detail.h27 }}" css="{{ detail.h28 }}"></x-import><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="file-excel" on-click="{{ detail.h29 }}">Export</x-import></div><section class="dv-card wg-tablecard"><h2 class="wg-h3">Dealers</h2><div class="dv-table"><div role="table" aria-label="Dealers using this widget"><div role="row" class="dv-tr dv-th wd-dcols"><div style="text-align: center">#</div><div>Dealer</div><div>Playlist Count</div><div>Screen Count</div><div>Date Added</div><div>Actions</div></div><sc-for list="{{ detail.L30 }}" as="i31" hint-placeholder-count="1"><div role="row" class="dv-tr wd-dcols wd-click" onClick="{{ i31.h32 }}" title="{{ i31.h33 }}"><div style="text-align: center">{{ i31.h34 }}</div><div>{{ i31.h35 }}</div><div>{{ i31.h36 }}</div><div>{{ i31.h37 }}</div><div>{{ i31.h38 }}</div><div><button type="button" class="wd-trash" aria-label="{{ i31.h39 }}" onClick="{{ i31.h40 }}"><x-import component-from-global-scope="DV2.C.Icon" name="trash" size="{{ i31.h41 }}"></x-import></button></div></div></sc-for></div></div><sc-if value="{{ detail.c42 }}" hint-placeholder-val="{{ false }}"></sc-if><sc-if value="{{ detail.nc42 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty">No dealers match your search.</div></sc-if></section><div class="dv-foot"><span><data>Showing {{ detail.h43 }} of {{ detail.h44 }} dealers</data></span><sc-if value="{{ detail.c45 }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ detail.h46 }}">Show More...</button></sc-if></div></sc-if><sc-if value="{{ detail.c47 }}" hint-placeholder-val="{{ false }}"><section class="dv-card wd-savebar"><sc-if value="{{ detail.c48 }}" hint-placeholder-val="{{ false }}"><span class="wd-savebar__txt">Editing settings...</span></sc-if><sc-if value="{{ detail.nc48 }}" hint-placeholder-val="{{ false }}"><span class="wd-savebar__txt"><x-import component-from-global-scope="DV2.C.Icon" name="circle-check" size="{{ detail.h49 }}"></x-import> All changes saved</span></sc-if><sc-if value="{{ detail.c50 }}" hint-placeholder-val="{{ false }}"><div class="dv-row" style="gap: 16px"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" on-click="{{ detail.h51 }}">Discard</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" on-click="{{ detail.h52 }}">Save Changes</x-import></div></sc-if><sc-if value="{{ detail.nc50 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="pen-to-square" on-click="{{ detail.h53 }}">Edit</x-import></sc-if></section><div class="{{ detail.h54 }}"><div class="wd-col"><section class="dv-card wd-set"><div class="wd-set__head"><h3>Listing &amp; Profile</h3><p>How the widget appears in the dealer gallery</p></div><x-import component-from-global-scope="DV2.C.detail_Row" label="Display Name"><sc-if value="{{ detail.c55 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Input" size="l" value="{{ detail.h56 }}" on-change="{{ detail.h57 }}" label="{{ detail.h58 }}" css="{{ detail.h59 }}"></x-import></sc-if><sc-if value="{{ detail.nc55 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h60 }}">{{ detail.h61 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Category"><sc-if value="{{ detail.c62 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h63 }}" options="{{ detail.h64 }}" on-change="{{ detail.h65 }}" css="{{ detail.h66 }}"></x-import></sc-if><sc-if value="{{ detail.nc62 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h67 }}">{{ detail.h68 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Widget Description" sub="Shown on the widget card"><sc-if value="{{ detail.c69 }}" hint-placeholder-val="{{ false }}"><span class="wd-ta"><textarea value="{{ detail.h70 }}" maxLength="500" onChange="{{ detail.h71 }}" aria-label="Widget description"></textarea><small><data>{{ detail.h72 }}/500</data></small></span></sc-if><sc-if value="{{ detail.nc69 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro wd-ro--ta">{{ detail.h73 }}</span></sc-if></x-import></section><section class="dv-card wd-set"><div class="wd-set__head"><h3>Playback &amp; Display Defaults</h3><p>Universal — applies to this and every widget on every screen</p></div><x-import component-from-global-scope="DV2.C.detail_Row" label="Default duration" sub="How long the widget shows before a playlist content advances"><sc-if value="{{ detail.c74 }}" hint-placeholder-val="{{ false }}"><span class="wd-num" style="width: {{ detail.h75 }}"><input value="{{ detail.h76 }}" onChange="{{ detail.h77 }}" aria-label="{{ detail.h78 }}" inputMode="numeric"><span><button type="button" aria-label="Increase" onClick="{{ detail.h79 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-up" size="{{ detail.h80 }}"></x-import></button><button type="button" aria-label="Decrease" onClick="{{ detail.h81 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-down" size="{{ detail.h82 }}"></x-import></button></span></span></sc-if><sc-if value="{{ detail.nc74 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h83 }}">{{ detail.h84 }}</span></sc-if><sc-if value="{{ detail.c85 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h86 }}" options="{{ detail.h87 }}" on-change="{{ detail.h88 }}" css="{{ detail.h89 }}"></x-import></sc-if><sc-if value="{{ detail.nc85 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h90 }}">{{ detail.h91 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Transition" sub="Animation into the next playlist item"><sc-if value="{{ detail.c92 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h93 }}" options="{{ detail.h94 }}" on-change="{{ detail.h95 }}" css="{{ detail.h96 }}"></x-import></sc-if><sc-if value="{{ detail.nc92 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h97 }}">{{ detail.h98 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Fit" sub="How content scales to the screen"><sc-if value="{{ detail.c99 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h100 }}" options="{{ detail.h101 }}" on-change="{{ detail.h102 }}" css="{{ detail.h103 }}"></x-import></sc-if><sc-if value="{{ detail.nc99 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h104 }}">{{ detail.h105 }}</span></sc-if></x-import></section></div><div class="wd-col"><section class="dv-card wd-set"><div class="wd-set__head"><h3>Global Defaults &amp; Guardrails</h3><p>Defaults new instances inherit, and limits dealers can't exceed</p></div><x-import component-from-global-scope="DV2.C.detail_Row" label="Default refresh rate" sub="New instances start at this value"><sc-if value="{{ detail.c106 }}" hint-placeholder-val="{{ false }}"><span class="wd-num" style="width: {{ detail.h107 }}"><input value="{{ detail.h108 }}" onChange="{{ detail.h109 }}" aria-label="{{ detail.h110 }}" inputMode="numeric"><span><button type="button" aria-label="Increase" onClick="{{ detail.h111 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-up" size="{{ detail.h112 }}"></x-import></button><button type="button" aria-label="Decrease" onClick="{{ detail.h113 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-down" size="{{ detail.h114 }}"></x-import></button></span></span></sc-if><sc-if value="{{ detail.nc106 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h115 }}">{{ detail.h116 }}</span></sc-if><sc-if value="{{ detail.c117 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h118 }}" options="{{ detail.h119 }}" on-change="{{ detail.h120 }}" css="{{ detail.h121 }}"></x-import></sc-if><sc-if value="{{ detail.nc117 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h122 }}">{{ detail.h123 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Minimum refresh (floor)" sub="Dealers can't set faster than this"><sc-if value="{{ detail.c124 }}" hint-placeholder-val="{{ false }}"><span class="wd-num" style="width: {{ detail.h125 }}"><input value="{{ detail.h126 }}" onChange="{{ detail.h127 }}" aria-label="{{ detail.h128 }}" inputMode="numeric"><span><button type="button" aria-label="Increase" onClick="{{ detail.h129 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-up" size="{{ detail.h130 }}"></x-import></button><button type="button" aria-label="Decrease" onClick="{{ detail.h131 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-down" size="{{ detail.h132 }}"></x-import></button></span></span></sc-if><sc-if value="{{ detail.nc124 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h133 }}">{{ detail.h134 }}</span></sc-if><sc-if value="{{ detail.c135 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h136 }}" options="{{ detail.h137 }}" on-change="{{ detail.h138 }}" css="{{ detail.h139 }}"></x-import></sc-if><sc-if value="{{ detail.nc135 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h140 }}">{{ detail.h141 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Require approval" sub="Dealers must request access before using"><x-import component-from-global-scope="DV2.C.Switch" checked="{{ detail.h142 }}" disabled="{{ detail.h143 }}" label="Require approval" on-change="{{ detail.h144 }}"></x-import></x-import></section><section class="dv-card wd-set"><div class="wd-set__head"><h3>Reliability &amp; Fallback</h3><p>Universal — what happens when the widget can't load</p></div><x-import component-from-global-scope="DV2.C.detail_Row" label="Fallback content" sub="Shown when data fails or comes back empty"><sc-if value="{{ detail.c145 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h146 }}" options="{{ detail.h147 }}" on-change="{{ detail.h148 }}" css="{{ detail.h149 }}"></x-import></sc-if><sc-if value="{{ detail.nc145 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h150 }}">{{ detail.h151 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Load timeout" sub="Wait before showing the fallback"><sc-if value="{{ detail.c152 }}" hint-placeholder-val="{{ false }}"><span class="wd-num" style="width: {{ detail.h153 }}"><input value="{{ detail.h154 }}" onChange="{{ detail.h155 }}" aria-label="{{ detail.h156 }}" inputMode="numeric"><span><button type="button" aria-label="Increase" onClick="{{ detail.h157 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-up" size="{{ detail.h158 }}"></x-import></button><button type="button" aria-label="Decrease" onClick="{{ detail.h159 }}"><x-import component-from-global-scope="DV2.C.Icon" name="angle-down" size="{{ detail.h160 }}"></x-import></button></span></span></sc-if><sc-if value="{{ detail.nc152 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h161 }}">{{ detail.h162 }}</span></sc-if><sc-if value="{{ detail.c163 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Select" size="l" value="{{ detail.h164 }}" options="{{ detail.h165 }}" on-change="{{ detail.h166 }}" css="{{ detail.h167 }}"></x-import></sc-if><sc-if value="{{ detail.nc163 }}" hint-placeholder-val="{{ false }}"><span class="wd-ro" style="width: {{ detail.h168 }}">{{ detail.h169 }}</span></sc-if></x-import><x-import component-from-global-scope="DV2.C.detail_Row" label="Keep cached content when offline" sub="Screens keep displaying if they lose connection"><x-import component-from-global-scope="DV2.C.Switch" checked="{{ detail.h170 }}" disabled="{{ detail.h171 }}" label="Keep cached content when offline" on-change="{{ detail.h172 }}"></x-import></x-import></section></div></div></sc-if><sc-if value="{{ detail.c173 }}" hint-placeholder-val="{{ false }}"><div class="wd-tools wd-tools--split"><div class="wg-range"><x-import component-from-global-scope="DV2.C.DateRangePicker" compact="{{ true }}" block="{{ true }}" value="{{ detail.h174 }}" on-change="{{ detail.h175 }}" today="{{ detail.h176 }}"></x-import></div><div class="dv-row" style="gap: 16px"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search by Activity" icon-left="magnifying-glass" icon-right="sparkles" label="Search activity" value="{{ detail.h177 }}" on-change="{{ detail.h178 }}" css="{{ detail.h179 }}"></x-import><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="file-excel" on-click="{{ detail.h180 }}">Export</x-import></div></div><section class="dv-card wg-tablecard"><h2 class="wg-h3">Activities</h2><div class="dv-table"><div role="table" aria-label="Activity"><div role="row" class="dv-tr dv-th wd-acols"><div style="text-align: center">#</div><div>Activity Description</div><div>Admin</div><div>Last Updated</div></div><sc-for list="{{ detail.L181 }}" as="i182" hint-placeholder-count="1"><div role="row" class="dv-tr wd-acols"><div style="text-align: center">{{ i182.h183 }}</div><div><data>{{ i182.h184 }} </data><sc-if value="{{ i182.c185 }}" hint-placeholder-val="{{ false }}"><b>{{ i182.h186 }}</b></sc-if></div><div>{{ i182.h187 }}</div><div>{{ i182.h188 }}</div></div></sc-for></div></div><sc-if value="{{ detail.c189 }}" hint-placeholder-val="{{ false }}"></sc-if><sc-if value="{{ detail.nc189 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty">No activity matches your search or date range.</div></sc-if></section></sc-if></div><aside class="wd-side"><section class="dv-card wd-card"><div class="dv-between"><h2 class="wg-h3">Preview</h2><small class="wd-small">Default settings: 1920x1080</small></div><x-import component-from-global-scope="DV2.C.WidgetPreview" w="{{ detail.h190 }}"></x-import></section><section class="dv-card wd-card"><div class="dv-between"><h2 class="wg-h3">Pending Request</h2><button type="button" class="wd-link" onClick="{{ detail.h191 }}">View All</button></div><div class="wd-pend"><sc-for list="{{ detail.L192 }}" as="i193" hint-placeholder-count="1"><div class="wd-pend__row"><div><b>{{ i193.h194 }}</b><small>{{ i193.h195 }}</small></div><div class="wg-acts"><button type="button" class="wg-act wg-act--no" aria-label="{{ i193.h196 }}" onClick="{{ i193.h197 }}"><x-import component-from-global-scope="DV2.C.Icon" name="x" size="{{ i193.h198 }}"></x-import></button><button type="button" class="wg-act wg-act--ok" aria-label="{{ i193.h199 }}" onClick="{{ i193.h200 }}"><x-import component-from-global-scope="DV2.C.Icon" name="check" size="{{ i193.h201 }}"></x-import></button></div></div></sc-for><sc-if value="{{ detail.c202 }}" hint-placeholder-val="{{ false }}"></sc-if><sc-if value="{{ detail.nc202 }}" hint-placeholder-val="{{ false }}"><p class="wg-sub" style="padding: 12px 16px">No pending requests for this widget.</p></sc-if></div></section></aside></div></main></div><sc-if value="{{ detail.c203 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" class-name="wb-md wd-dmodal" title="{{ detail.h204 }}" width="{{ detail.h205 }}" on-close="{{ detail.h206 }}" footer="{{ detail.h207 }}"><p class="wb-md__sub"><data>Where this dealer runs the {{ detail.h208 }} widget</data></p><div class="wd-dstats"><span><small><x-import component-from-global-scope="DV2.C.Icon" name="play" size="{{ detail.h209 }}"></x-import> Playlist</small><b>{{ detail.h210 }}</b></span><span><small><x-import component-from-global-scope="DV2.C.Icon" name="tv" size="{{ detail.h211 }}"></x-import> Screens</small><b>{{ detail.h212 }}</b></span></div><section class="dv-card wg-tablecard"><h3 class="wg-h3"><data>Playlist Running {{ detail.h213 }}</data></h3><div class="dv-table"><div role="table" aria-label="Playlists"><div role="row" class="dv-tr dv-th wd-pcols"><div style="text-align: center">#</div><div>Playlist</div><div>Screen Count</div><div>Status</div></div><sc-for list="{{ detail.L214 }}" as="i215" hint-placeholder-count="1"><div role="row" class="dv-tr wd-pcols"><div style="text-align: center">{{ i215.h216 }}</div><div>{{ i215.h217 }}</div><div>{{ i215.h218 }}</div><div><span class="{{ i215.h219 }}">{{ i215.h220 }}</span></div></div></sc-for></div></div></section><small class="wd-small"><data>Showing {{ detail.h221 }} of {{ detail.h222 }} playlists</data></small></x-import></div></sc-if><sc-if value="{{ detail.c223 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov" onMouseDown="{{ detail.h224 }}"><x-import component-from-global-scope="DV2.C.Modal" class-name="wb-md wd-addm" title="{{ detail.h225 }}" width="{{ detail.h226 }}" on-close="{{ detail.h227 }}" footer="{{ detail.h228 }}"><p class="wb-md__sub">Select dealers to give this widget</p><div class="wb-md__field wd-afield"><span class="wb-md__label">Dealers</span><div class="wd-adrop"><div class="{{ detail.h229 }}" onClick="{{ detail.h230 }}"><sc-if value="{{ detail.c231 }}" hint-placeholder-val="{{ false }}"><input autoFocus="{{ true }}" value="{{ detail.h232 }}" onChange="{{ detail.h233 }}" placeholder="Search dealers..." aria-label="Search dealers"></sc-if><sc-if value="{{ detail.nc231 }}" hint-placeholder-val="{{ false }}"><span class="{{ detail.h234 }}">{{ detail.h235 }}</span></sc-if><button type="button" aria-label="{{ detail.h236 }}" aria-expanded="{{ detail.h237 }}" onClick="{{ detail.h238 }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ detail.h239 }}" size="{{ detail.h240 }}"></x-import></button></div><sc-if value="{{ detail.c241 }}" hint-placeholder-val="{{ false }}"><div class="wd-dlist" role="listbox" aria-multiselectable="true"><sc-for list="{{ detail.L242 }}" as="i243" hint-placeholder-count="1"><button type="button" role="option" aria-selected="{{ i243.h244 }}" class="{{ i243.h245 }}" onClick="{{ i243.h246 }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i243.h247 }}" size="{{ i243.h248 }}"></x-import><span>{{ i243.h249 }}</span></button></sc-for><sc-if value="{{ detail.c250 }}" hint-placeholder-val="{{ false }}"></sc-if><sc-if value="{{ detail.nc250 }}" hint-placeholder-val="{{ false }}"><small class="wd-dempty">No dealers match.</small></sc-if></div></sc-if></div></div></x-import></div></sc-if><sc-if value="{{ detail.c251 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Confirm" kind="{{ detail.h252 }}" title="{{ detail.h253 }}" ok-label="{{ detail.h254 }}" danger="{{ detail.h255 }}" on-ok="{{ detail.h256 }}" on-close="{{ detail.h257 }}">{{ detail.h258 }}</x-import></sc-if><x-import component-from-global-scope="DV2.C.Toast" t="{{ detail.h259 }}"></x-import></div></div>
+</sc-if>
+<sc-if value="{{ hasNotice }}" hint-placeholder-val="{{ false }}"><div role="status" style="position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 1000; padding: 10px 16px; border-radius: 4px; background: #091635; color: #ffffff; font-size: 14px; line-height: 20px">{{ notice }}</div></sc-if>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+// The page logic itself is the app's own (widgets.js). These functions only compute what the markup above shows.
+const __UNITLESS = /* @__PURE__ */ new Set(["zIndex", "opacity", "flex", "flexGrow", "flexShrink", "fontWeight", "lineHeight", "order", "zoom", "strokeWidth", "strokeDasharray", "strokeDashoffset", "strokeOpacity", "fillOpacity", "gridRow", "gridColumn", "gridRowStart", "gridRowEnd", "gridColumnStart", "gridColumnEnd", "gridArea", "aspectRatio", "WebkitLineClamp", "columnCount", "scale"]);
+const __px = (k, x) => x == null || x === false ? "" : typeof x === "number" && x !== 0 && !k.startsWith("--") && !__UNITLESS.has(k) ? x + "px" : x;
+const __st = (o) => Object.keys(o || {}).map((k) => {
+  const x = __px(k, o[k]);
+  return x === "" ? "" : (k.startsWith("--") ? k : k.replace(/[A-Z]/g, (m) => "-" + m.toLowerCase())) + ": " + x;
+}).filter(Boolean).join("; ");
+const BUILD = {
+  list: function(v, $s) {
+    const { NTV, Toast, DealerNav, FilterBy, FilterChips, DateRangePicker, CatTag, Confirm, WIcon, WStat } = $s, React = window.React;
+    const $o = {};
+    $o.c1 = !!v.isWidget;
+    if ($o.c1) {
+      $o.h2 = v.total;
+      $o.h3 = ["Enabled", v.enabledN, "var(--success-main)"];
+      $o.h4 = ["Disabled", v.disabledN, "var(--danger-main)"];
+    } else {
+      $o.h5 = v.pendingN;
+      $o.h6 = ["Needs review"];
+      $o.h7 = v.approvedN;
+      $o.h8 = v.declinedN;
+    }
+    $o.nc1 = !$o.c1;
+    $o.h9 = v.tabItems;
+    $o.h10 = v.tab;
+    $o.h11 = v.setTab;
+    $o.c12 = !!v.isWidget;
+    if ($o.c12) {
+      $o.h13 = v.filterGroups;
+      $o.h14 = v.filters;
+      $o.h15 = v.setFilters;
+      $o.h16 = v.q;
+      $o.h17 = v.setQ;
+      $o.h18 = {
+        width: "500px",
+        maxWidth: "100%"
+      };
+      $o.h19 = v.view;
+      $o.h20 = v.setView;
+      $o.h21 = v.filterGroups;
+      $o.h22 = v.filters;
+      $o.h23 = v.setFilters;
+      $o.c24 = !!v.isGrid;
+      if ($o.c24) {
+        $o.L25 = (v.cats || []).map((_c) => {
+          const $o2 = {};
+          $o2.h27 = "wg-cat" + (_c.on ? " is-on" : "");
+          $o2.h28 = _c.pick;
+          $o2.h29 = _c.label;
+          $o2.h30 = _c.count;
+          return $o2;
+        });
+        $o.L31 = (v.widgets || []).map((_w) => {
+          const $o2 = {};
+          $o2.h33 = "wg-card" + (_w.on ? "" : " is-off");
+          $o2.h34 = __px("--wc", _w.w.color);
+          $o2.h35 = _w.w.icon;
+          $o2.h36 = 124;
+          $o2.h37 = "wg-status" + (_w.on ? " is-on" : "");
+          $o2.h38 = _w.on ? "Enabled" : "Disabled";
+          $o2.h39 = _w.w;
+          $o2.h40 = 40;
+          $o2.h41 = _w.name;
+          $o2.h42 = _w.cat;
+          $o2.h43 = _w.desc;
+          $o2.h44 = _w.dealers;
+          $o2.h45 = _w.manage;
+          $o2.h46 = _w.manage?.nav;
+          $o2.h47 = 12;
+          return $o2;
+        });
+        $o.c48 = !!v.noMatch;
+        if ($o.c48) {
+        }
+      } else {
+        $o.L49 = (v.widgets || []).map((_w) => {
+          const $o2 = {};
+          $o2.h51 = _w.n;
+          $o2.h52 = _w.w;
+          $o2.h53 = 22;
+          $o2.h54 = _w.manage;
+          $o2.h55 = _w.manage?.nav;
+          $o2.h56 = _w.name;
+          $o2.h57 = _w.cat;
+          $o2.h58 = _w.desc;
+          $o2.h59 = _w.desc;
+          $o2.h60 = _w.dealers;
+          $o2.h61 = _w.on;
+          $o2.h62 = (_w.on ? "Disable " : "Enable ") + _w.name;
+          $o2.h63 = _w.toggle;
+          return $o2;
+        });
+        $o.c64 = !!v.noMatch;
+        if ($o.c64) {
+        }
+      }
+      $o.nc24 = !$o.c24;
+      $o.h65 = v.shownN;
+      $o.h66 = v.matchN;
+      $o.c67 = !!v.more;
+      if ($o.c67) {
+        $o.h68 = v.showMore;
+      }
+    } else {
+      $o.h69 = v.rfilterGroups;
+      $o.h70 = v.rfilters;
+      $o.h71 = v.setRfilters;
+      $o.h72 = v.range;
+      $o.h73 = v.setRange;
+      $o.h74 = v.today;
+      $o.h75 = v.rq;
+      $o.h76 = v.setRq;
+      $o.h77 = {
+        width: "500px",
+        maxWidth: "100%"
+      };
+      $o.h78 = v.exportIt;
+      $o.h79 = !v.canApproveAll;
+      $o.h80 = v.approveAll;
+      $o.h81 = v.rfilterGroups;
+      $o.h82 = v.rfilters;
+      $o.h83 = v.setRfilters;
+      $o.h84 = v.reqTitle;
+      $o.L85 = (v.requests || []).map((_r) => {
+        const $o2 = {};
+        $o2.h87 = _r.n;
+        $o2.h88 = _r.dealer;
+        $o2.h89 = _r.w;
+        $o2.h90 = 22;
+        $o2.h91 = _r.w.name;
+        $o2.h92 = _r.cat;
+        $o2.h93 = _r.date;
+        $o2.h94 = "wg-st wg-st--" + _r.status.toLowerCase();
+        $o2.h95 = _r.status;
+        $o2.h96 = !_r.pending;
+        $o2.h97 = "Decline " + _r.dealer;
+        $o2.h98 = _r.decline;
+        $o2.h99 = 9;
+        $o2.h100 = !_r.pending;
+        $o2.h101 = "Approve " + _r.dealer;
+        $o2.h102 = _r.approve;
+        $o2.h103 = 10;
+        return $o2;
+      });
+      $o.c104 = !!v.rNoMatch;
+      if ($o.c104) {
+      }
+      $o.h105 = v.rShownN;
+      $o.h106 = v.rMatchN;
+      $o.c107 = !!v.rMore;
+      if ($o.c107) {
+        $o.h108 = v.rShowMore;
+      }
+    }
+    $o.nc12 = !$o.c12;
+    $o.c109 = !!v.modal;
+    if ($o.c109) {
+      $o.h110 = v.modal.kind;
+      $o.h111 = v.modal.title;
+      $o.h112 = v.modal.okLabel;
+      $o.h113 = v.modal.danger;
+      $o.h114 = v.modal.ok;
+      $o.h115 = v.closeModal;
+      $o.h116 = v.modal.body;
+    }
+    $o.h117 = v.toast;
+    return $o;
+  },
+  detail: function(v, $s) {
+    const { NTV, Toast, DealerNav, DateRangePicker, CatTag, Confirm, WStat, WidgetPreview, Row, Txt, Sel, Num } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = -1;
+    $o.h2 = v.crumbs;
+    $o.h3 = __px("background", "color-mix(in srgb, " + v.w.color + " 12%, white)");
+    $o.h4 = __px("color", v.w.color);
+    $o.h5 = v.w.icon;
+    $o.h6 = 26;
+    $o.h7 = v.w.name;
+    $o.h8 = v.w.cat;
+    $o.h9 = "wg-status wd-status" + (v.w.on ? " is-on" : "");
+    $o.h10 = v.w.on ? "Enabled" : "Disabled";
+    $o.h11 = v.w.desc;
+    $o.h12 = v.access;
+    $o.h13 = v.w.on ? "Enabled" : "Disabled";
+    $o.h14 = v.w.on;
+    $o.h15 = v.w.on ? "Disable widget" : "Enable widget";
+    $o.h16 = v.toggleOn;
+    $o.h17 = v.openAdd;
+    $o.h18 = v.w.dealers;
+    $o.h19 = v.pendingN;
+    $o.h20 = v.oldest;
+    $o.h21 = v.review;
+    $o.h22 = v.tabItems;
+    $o.h23 = v.tab;
+    $o.h24 = v.setTab;
+    $o.c25 = !!v.isDealers;
+    if ($o.c25) {
+      $o.h26 = v.q;
+      $o.h27 = v.setQ;
+      $o.h28 = {
+        width: "500px"
+      };
+      $o.h29 = v.exportIt("dealers");
+      $o.L30 = (v.dealers || []).map((_d) => {
+        const $o2 = {};
+        $o2.h32 = _d.open;
+        $o2.h33 = "See where " + _d.name + " runs it";
+        $o2.h34 = _d.n;
+        $o2.h35 = _d.name;
+        $o2.h36 = _d.pl;
+        $o2.h37 = _d.sc;
+        $o2.h38 = _d.date;
+        $o2.h39 = "Remove " + _d.name;
+        $o2.h40 = _d.remove;
+        $o2.h41 = 10;
+        return $o2;
+      });
+      $o.c42 = !!v.dealers.length;
+      if ($o.c42) {
+      } else {
+      }
+      $o.nc42 = !$o.c42;
+      $o.h43 = v.dShown;
+      $o.h44 = v.dTotal;
+      $o.c45 = !!v.dMore;
+      if ($o.c45) {
+        $o.h46 = v.showMore;
+      }
+    }
+    $o.c47 = !!v.isSettings;
+    if ($o.c47) {
+      $o.c48 = !!v.editing;
+      if ($o.c48) {
+      } else {
+        $o.h49 = 14;
+      }
+      $o.nc48 = !$o.c48;
+      $o.c50 = !!v.editing;
+      if ($o.c50) {
+        $o.h51 = v.discard;
+        $o.h52 = v.save;
+      } else {
+        $o.h53 = v.startEdit;
+      }
+      $o.nc50 = !$o.c50;
+      $o.h54 = "wd-sets" + (v.editing ? " is-edit" : "");
+      ((p) => {
+        $o.c55 = !!p.edit;
+        if ($o.c55) {
+          $o.h56 = p.f.value;
+          $o.h57 = p.f.set;
+          $o.h58 = p.label;
+          $o.h59 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h60 = __px("width", p.w || "200px");
+          $o.h61 = p.f.value;
+        }
+        $o.nc55 = !$o.c55;
+      })({ "f": v.f.name, "edit": v.editing, "label": "Display Name" });
+      ((p) => {
+        $o.c62 = !!p.edit;
+        if ($o.c62) {
+          $o.h63 = p.f.value;
+          $o.h64 = p.options;
+          $o.h65 = p.f.set;
+          $o.h66 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h67 = __px("width", p.w || "200px");
+          $o.h68 = p.f.value;
+        }
+        $o.nc62 = !$o.c62;
+      })({ "f": v.f.cat, "edit": v.editing, "options": v.cats });
+      $o.c69 = !!v.editing;
+      if ($o.c69) {
+        $o.h70 = v.f.desc.value;
+        $o.h71 = v.f.desc.set;
+        $o.h72 = String(v.f.desc.value).length;
+      } else {
+        $o.h73 = v.f.desc.value;
+      }
+      $o.nc69 = !$o.c69;
+      ((p) => {
+        $o.c74 = !!p.edit;
+        if ($o.c74) {
+          $o.h75 = __px("width", p.w || "100px");
+          $o.h76 = p.f.value;
+          $o.h77 = p.f.set;
+          $o.h78 = p.label;
+          $o.h79 = () => p.f.set(String((parseInt(p.f.value, 10) || 0) + 1));
+          $o.h80 = 8;
+          $o.h81 = () => p.f.set(String(Math.max(0, (parseInt(p.f.value, 10) || 0) - 1)));
+          $o.h82 = 8;
+        } else {
+          $o.h83 = __px("width", p.w || "100px");
+          $o.h84 = p.f.value;
+        }
+        $o.nc74 = !$o.c74;
+      })({ "f": v.f.duration, "edit": v.editing, "label": "Default duration" });
+      ((p) => {
+        $o.c85 = !!p.edit;
+        if ($o.c85) {
+          $o.h86 = p.f.value;
+          $o.h87 = p.options;
+          $o.h88 = p.f.set;
+          $o.h89 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h90 = __px("width", p.w || "200px");
+          $o.h91 = p.f.value;
+        }
+        $o.nc85 = !$o.c85;
+      })({ "f": v.f.durationU, "edit": v.editing, "options": ["Seconds", "Minutes"], "w": "120px" });
+      ((p) => {
+        $o.c92 = !!p.edit;
+        if ($o.c92) {
+          $o.h93 = p.f.value;
+          $o.h94 = p.options;
+          $o.h95 = p.f.set;
+          $o.h96 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h97 = __px("width", p.w || "200px");
+          $o.h98 = p.f.value;
+        }
+        $o.nc92 = !$o.c92;
+      })({ "f": v.f.transition, "edit": v.editing, "options": ["Fade", "Slide", "Zoom", "None"] });
+      ((p) => {
+        $o.c99 = !!p.edit;
+        if ($o.c99) {
+          $o.h100 = p.f.value;
+          $o.h101 = p.options;
+          $o.h102 = p.f.set;
+          $o.h103 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h104 = __px("width", p.w || "200px");
+          $o.h105 = p.f.value;
+        }
+        $o.nc99 = !$o.c99;
+      })({ "f": v.f.fit, "edit": v.editing, "options": ["Fill screen", "Fit inside", "Stretch"] });
+      ((p) => {
+        $o.c106 = !!p.edit;
+        if ($o.c106) {
+          $o.h107 = __px("width", p.w || "100px");
+          $o.h108 = p.f.value;
+          $o.h109 = p.f.set;
+          $o.h110 = p.label;
+          $o.h111 = () => p.f.set(String((parseInt(p.f.value, 10) || 0) + 1));
+          $o.h112 = 8;
+          $o.h113 = () => p.f.set(String(Math.max(0, (parseInt(p.f.value, 10) || 0) - 1)));
+          $o.h114 = 8;
+        } else {
+          $o.h115 = __px("width", p.w || "100px");
+          $o.h116 = p.f.value;
+        }
+        $o.nc106 = !$o.c106;
+      })({ "f": v.f.refresh, "edit": v.editing, "label": "Default refresh rate" });
+      ((p) => {
+        $o.c117 = !!p.edit;
+        if ($o.c117) {
+          $o.h118 = p.f.value;
+          $o.h119 = p.options;
+          $o.h120 = p.f.set;
+          $o.h121 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h122 = __px("width", p.w || "200px");
+          $o.h123 = p.f.value;
+        }
+        $o.nc117 = !$o.c117;
+      })({ "f": v.f.refreshU, "edit": v.editing, "options": ["Minutes", "Hours"], "w": "117px" });
+      ((p) => {
+        $o.c124 = !!p.edit;
+        if ($o.c124) {
+          $o.h125 = __px("width", p.w || "100px");
+          $o.h126 = p.f.value;
+          $o.h127 = p.f.set;
+          $o.h128 = p.label;
+          $o.h129 = () => p.f.set(String((parseInt(p.f.value, 10) || 0) + 1));
+          $o.h130 = 8;
+          $o.h131 = () => p.f.set(String(Math.max(0, (parseInt(p.f.value, 10) || 0) - 1)));
+          $o.h132 = 8;
+        } else {
+          $o.h133 = __px("width", p.w || "100px");
+          $o.h134 = p.f.value;
+        }
+        $o.nc124 = !$o.c124;
+      })({ "f": v.f.floor, "edit": v.editing, "label": "Minimum refresh" });
+      ((p) => {
+        $o.c135 = !!p.edit;
+        if ($o.c135) {
+          $o.h136 = p.f.value;
+          $o.h137 = p.options;
+          $o.h138 = p.f.set;
+          $o.h139 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h140 = __px("width", p.w || "200px");
+          $o.h141 = p.f.value;
+        }
+        $o.nc135 = !$o.c135;
+      })({ "f": v.f.floorU, "edit": v.editing, "options": ["Minutes", "Hours"], "w": "117px" });
+      $o.h142 = v.approval;
+      $o.h143 = !v.editing;
+      $o.h144 = v.setApproval;
+      ((p) => {
+        $o.c145 = !!p.edit;
+        if ($o.c145) {
+          $o.h146 = p.f.value;
+          $o.h147 = p.options;
+          $o.h148 = p.f.set;
+          $o.h149 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h150 = __px("width", p.w || "200px");
+          $o.h151 = p.f.value;
+        }
+        $o.nc145 = !$o.c145;
+      })({ "f": v.f.fallback, "edit": v.editing, "options": ["Last known good", "Hide the widget", "Show a placeholder"] });
+      ((p) => {
+        $o.c152 = !!p.edit;
+        if ($o.c152) {
+          $o.h153 = __px("width", p.w || "100px");
+          $o.h154 = p.f.value;
+          $o.h155 = p.f.set;
+          $o.h156 = p.label;
+          $o.h157 = () => p.f.set(String((parseInt(p.f.value, 10) || 0) + 1));
+          $o.h158 = 8;
+          $o.h159 = () => p.f.set(String(Math.max(0, (parseInt(p.f.value, 10) || 0) - 1)));
+          $o.h160 = 8;
+        } else {
+          $o.h161 = __px("width", p.w || "100px");
+          $o.h162 = p.f.value;
+        }
+        $o.nc152 = !$o.c152;
+      })({ "f": v.f.timeout, "edit": v.editing, "label": "Load timeout" });
+      ((p) => {
+        $o.c163 = !!p.edit;
+        if ($o.c163) {
+          $o.h164 = p.f.value;
+          $o.h165 = p.options;
+          $o.h166 = p.f.set;
+          $o.h167 = {
+            width: p.w || "200px"
+          };
+        } else {
+          $o.h168 = __px("width", p.w || "200px");
+          $o.h169 = p.f.value;
+        }
+        $o.nc163 = !$o.c163;
+      })({ "f": v.f.timeoutU, "edit": v.editing, "options": ["Seconds", "Minutes"], "w": "117px" });
+      $o.h170 = v.cache;
+      $o.h171 = !v.editing;
+      $o.h172 = v.setCache;
+    }
+    $o.c173 = !!v.isActivity;
+    if ($o.c173) {
+      $o.h174 = v.range;
+      $o.h175 = v.setRange;
+      $o.h176 = v.today;
+      $o.h177 = v.aq;
+      $o.h178 = v.setAq;
+      $o.h179 = {
+        width: "500px"
+      };
+      $o.h180 = v.exportIt("activity");
+      $o.L181 = (v.acts || []).map((_a) => {
+        const $o2 = {};
+        $o2.h183 = _a.n;
+        $o2.h184 = _a.verb;
+        $o2.c185 = !!_a.who;
+        if ($o2.c185) {
+          $o2.h186 = _a.who;
+        }
+        $o2.h187 = _a.admin;
+        $o2.h188 = _a.date;
+        return $o2;
+      });
+      $o.c189 = !!v.acts.length;
+      if ($o.c189) {
+      } else {
+      }
+      $o.nc189 = !$o.c189;
+    }
+    $o.h190 = v.w;
+    $o.h191 = v.review;
+    $o.L192 = (v.pending || []).map((_p) => {
+      const $o2 = {};
+      $o2.h194 = _p.dealer;
+      $o2.h195 = _p.date;
+      $o2.h196 = "Decline " + _p.dealer;
+      $o2.h197 = _p.decline;
+      $o2.h198 = 9;
+      $o2.h199 = "Approve " + _p.dealer;
+      $o2.h200 = _p.approve;
+      $o2.h201 = 10;
+      return $o2;
+    });
+    $o.c202 = !!v.pending.length;
+    if ($o.c202) {
+    } else {
+    }
+    $o.nc202 = !$o.c202;
+    $o.c203 = !!v.dealer;
+    if ($o.c203) {
+      $o.h204 = v.dealer.name;
+      $o.h205 = 900;
+      $o.h206 = v.dealer.close;
+      $o.h207 = /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("button", { type: "button", className: "ntv-btn ntv-btn--danger ntv-btn--xl wd-remove", onClick: v.dealer.remove }, /* @__PURE__ */ React.createElement(NTV.Icon, { name: "trash", size: 14 }), /* @__PURE__ */ React.createElement("span", { className: "ntv-btn__label" }, "Remove from widget")), /* @__PURE__ */ React.createElement(NTV.Button, { variant: "primary", tone: "neutral", size: "xl", onClick: v.dealer.close }, "Close"));
+      $o.h208 = v.w.name;
+      $o.h209 = 12;
+      $o.h210 = v.dealer.pl;
+      $o.h211 = 12;
+      $o.h212 = v.dealer.sc;
+      $o.h213 = v.w.name;
+      $o.L214 = (v.dealer.rows || []).map((_r) => {
+        const $o2 = {};
+        $o2.h216 = _r.n;
+        $o2.h217 = _r.name;
+        $o2.h218 = _r.sc;
+        $o2.h219 = "wg-st " + (_r.on ? "wg-st--approved" : "wg-st--declined");
+        $o2.h220 = _r.on ? "Online" : "Offline";
+        return $o2;
+      });
+      $o.h221 = v.dealer.rows.length;
+      $o.h222 = v.dealer.rows.length;
+    }
+    $o.c223 = !!v.add;
+    if ($o.c223) {
+      $o.h224 = (e) => {
+        if (!e.target.closest(".wd-adrop")) v.add.close();
+      };
+      $o.h225 = "Add Dealer to " + v.w.name;
+      $o.h226 = 500;
+      $o.h227 = v.add.cancel;
+      $o.h228 = /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(NTV.Button, { variant: "primary", tone: "neutral", size: "xl", onClick: v.add.cancel }, "Cancel"), /* @__PURE__ */ React.createElement(NTV.Button, { variant: "primary", size: "xl", disabled: !v.add.count, onClick: v.add.go }, "Add (" + v.add.count + ") Dealers"));
+      $o.h229 = "wd-dsel" + (v.add.open ? " is-open" : "");
+      $o.h230 = v.add.open ? void 0 : v.add.toggleOpen;
+      $o.c231 = !!v.add.open;
+      if ($o.c231) {
+        $o.h232 = v.add.q;
+        $o.h233 = v.add.setQ;
+      } else {
+        $o.h234 = v.add.count ? "is-val" : "";
+        $o.h235 = v.add.count ? v.add.sel.join(", ") : "Search dealers...";
+      }
+      $o.nc231 = !$o.c231;
+      $o.h236 = v.add.open ? "Hide dealers" : "Show dealers";
+      $o.h237 = v.add.open;
+      $o.h238 = (e) => {
+        e.stopPropagation();
+        v.add.toggleOpen();
+      };
+      $o.h239 = v.add.open ? "angle-up" : "angle-down";
+      $o.h240 = 14;
+      $o.c241 = !!v.add.open;
+      if ($o.c241) {
+        $o.L242 = (v.add.opts || []).map((_o) => {
+          const $o2 = {};
+          $o2.h244 = _o.on;
+          $o2.h245 = "wd-dopt" + (_o.on ? " is-on" : "");
+          $o2.h246 = _o.pick;
+          $o2.h247 = _o.on ? "square-check-solid" : "square";
+          $o2.h248 = 14;
+          $o2.h249 = _o.d;
+          return $o2;
+        });
+        $o.c250 = !!v.add.opts.length;
+        if ($o.c250) {
+        } else {
+        }
+        $o.nc250 = !$o.c250;
+      }
+    }
+    $o.c251 = !!v.modal;
+    if ($o.c251) {
+      $o.h252 = v.modal.kind;
+      $o.h253 = v.modal.title;
+      $o.h254 = v.modal.okLabel;
+      $o.h255 = v.modal.danger;
+      $o.h256 = v.modal.ok;
+      $o.h257 = v.closeModal;
+      $o.h258 = v.modal.body;
+    }
+    $o.h259 = v.toast;
+    return $o;
+  }
+};
+
+class Component extends DCLogic {
+componentDidMount() {
+this.live = true;
+this.start = () => { if (!this.live || this.app || !window.DV2) return; this.app = window.DV2.host(this, {"role":"admin","start":"detail","arrive":{"id":"w1"}}); this.app.mount(); this.forceUpdate(); };
+window.addEventListener('dv2-ready', this.start);
+this.start();
+}
+componentWillUnmount() { this.live = false; window.removeEventListener('dv2-ready', this.start); if (this.app) this.app.unmount(); }
+renderVals() { return this.app ? this.app.vals(BUILD) : { ready: false, hasNotice: false }; }
+}
+</script>
+</body>
+</html>
+<!-- generated 42e560fcf940 -->

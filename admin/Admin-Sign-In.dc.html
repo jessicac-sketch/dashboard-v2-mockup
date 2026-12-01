@@ -1,0 +1,478 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--primary-main:#091635;--primary-800:#1a2643;--primary-700:#3b455e;--primary-600:#586176;--primary-500:#777f90;--primary-400:#9ba0ac;--primary-300:#c9ccd2;--primary-100:#e6e7ea;--primary-050:#f3f3f5;--primary-030:#fafafa;--white:#ffffff;--fg-primary:#091635;--fg-secondary:#586176;--fg-disabled:#5b6478;--bg-app:#fafafa;--bg-surface:#ffffff;--bg-disabled:#e5e7eb;--border:#e5e7eb;--accent-main:#d10334;--accent-500:#ee2913;--accent-300:#ffc28d;--accent-050:#ffebdc;--accent-030:#fff2e8;--nav-hover:#fd790233;--gradient-rose:#c41e5c;--gradient-red:#e8342a;--gradient-orange:#ff6b00;--danger-main:#e73535;--danger-600:#b82a2a;--danger-200:#f9d0d0;--danger-050:#fdf1f1;--success-main:#3adb30;--success-600:#1e7019;--success-050:#e3fae1;--warning-main:#ffa500;--warning-600:#875700;--warning-500:#af7100;--warning-200:#ffd485;--warning-050:#fff2db;--info-main:#095af3;--info-800:#03235d;--info-600:#0854e3;--info-400:#709ff8;--info-100:#dce8fd;--info-050:#eef4fe;--info-030:#f6f9fe;--teal-main:#26a69a;--teal-100:#d2edea;--hot-pink:#8e0064;--red-orange:#ff5900;--primary-30:#fafafa;--primary-200:#d8dadf;--primary-900:#0b1837;--primary-950:#060f24;--black:#000000;--accent-30:#fff2e8;--accent-50:#ffebdc;--accent-100:#ffe3cd;--accent-200:#ffd3b0;--accent-400:#fd7902;--accent-600:#cb0333;--danger-030:#fef8f8;--danger-100:#fbe1e1;--danger-300:#f7bdbd;--danger-500:#e83e3e;--success-400:#31b828;--warning-300:#ffc150;--teal-050:#e9f6f5;--teal-400:#3fb0a6;--teal-600:#196d65;--purple-main:#3926a6;--purple-050:#f4f3fa;--purple-600:#6152b8;--red-orange-main:#ff5900;--red-orange-050:#fff1e9;--red-orange-600:#ac3c00;--hot-pink-main:#8e0064;--hot-pink-050:#f9f1f7;--hot-pink-600:#a53383;--chart-1:#095af3;--chart-2:#c99eef;--chart-3:#32e080;--chart-4:#f6284e;--chart-5:#ffae00;--chart-6:#ffbf88;--status-online:#3adb30;--status-pending:#ff9d00;--status-offline:#f23a55;--status-inactive:#646c80;--status-unassigned:#9ba0ac;--fg-faint:#9ba0ac;--fg-toggle-view:#d10334;--bg-active:#091635;--bg-filter-option:#ffebdc;--bg-toggle-view:#fff2e8;--bg-toggle-view-fab:#091635;--container-border:#e5e7eb;--container-mid-surface:#ffffff;--state-lock:#f3f4f6;--state-outline:#9ba0ac;--list-bg:#ffffff;--list-border:#f3f3f5;--accent-action:#d10334;--shadow-card:2px 2px 32px 0 #d0d2da40;--shadow-soft:0 0 10px 0 #0000000d;--shadow-raised:0 6px 10px 0 #0000000d;--shadow-focus:0 0 10px 0 #d10334;--shadow-pop:2px 2px 32px 0 #d0d2da40;--size-1:4px;--size-2:8px;--size-2h:10px;--size-3:12px;--size-4:16px;--size-5:20px;--size-8:32px;--size-16:64px;--size-24:96px;--size-32:128px;--rem-half:2px;--rem-1:4px;--rem-1-half:6px;--rem-2:8px;--rem-2-half:10px;--rem-3:12px;--rem-4:16px;--rem-5:20px;--rem-6:24px;--rem-8:32px;--rem-10:40px;--rem-12:48px;--rem-16:64px;--global-padding:20px;--global-gap:20px;--card-padding:20px;--card-gap:16px;--card-text-gap:4px;--table-padding:20px;--table-cell-padding-x:16px;--table-gap:16px;--modal-padding:20px;--modal-gap:20px;--related-item-gap:8px;--component-stack-gap:16px;--group-separation-gap:24px;--section-spacing:32px;--radius-xs:4px;--radius-sm:6px;--radius-md:8px;--radius-lg:10px;--radius-pill:999px;--radius-full:9999px;--gradient-button:linear-gradient(90deg, #c41e5c -20%, #e8342a 78%, #ff6b00 144%);--gradient-button-hover:linear-gradient(40deg, #a00558 0%, #ef060f 50%, #d10334 100%);--gradient-brand:linear-gradient(135deg, #ff8500 15%, #f4310c 53%, #d10334 85%);--font-sans:"Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;--text-h1:700 40px/54px var(--font-sans);--text-h2:700 36px/52px var(--font-sans);--text-h3:700 32px/46px var(--font-sans);--text-h4:700 28px/42px var(--font-sans);--text-h5:700 24px/38px var(--font-sans);--text-h6:500 20px/32px var(--font-sans);--text-body-l:600 16px/24px var(--font-sans);--text-body:400 14px/24px var(--font-sans);--text-body-s:400 12px/20px var(--font-sans);--text-body-xs:600 10px/12px var(--font-sans);--text-body-xxs:600 8px/8px var(--font-sans);--text-btn-label-s:600 12px/16px var(--font-sans);--text-btn-label:600 14px/20px var(--font-sans);--text-display:700 44px/60px var(--font-sans);--text-p:400 14px/24px var(--font-sans);--text-p-bold:700 14px/24px var(--font-sans);--text-p-s:400 12px/20px var(--font-sans);--text-p-s-bold:700 12px/20px var(--font-sans);--text-p-xs:600 10px/12px var(--font-sans);--text-p-xxs:400 8px/8px var(--font-sans);--text-button-s:600 12px/16px var(--font-sans);--text-button-m:600 14px/20px var(--font-sans);--text-button-l:600 16px/24px var(--font-sans);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Super Admin · Sign In</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="dashboard.css">
+<script src="dashboard.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #fafafa; color: #091635; font-family: Nunito, system-ui, sans-serif">
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ is_signin }}" hint-placeholder-val="{{ true }}">
+<div class="pg-login" style="display: contents"><div class="ntv-root lg-page"><main class="lg-card" aria-labelledby="lg-title"><x-import component-from-global-scope="DV2.C.Logo" height="{{ signin.h1 }}"></x-import><div><h1 id="lg-title" class="lg-h1">Sign in</h1><p class="lg-sub">Choose a view to continue. This is a prototype — no password needed.</p></div><div class="lg-options"><sc-for list="{{ signin.L2 }}" as="i3" hint-placeholder-count="1"><button type="button" class="lg-option" onClick="{{ i3.h4 }}"><x-import component-from-global-scope="DV2.C.IconTile" icon="{{ i3.h5 }}" tone="{{ i3.h6 }}"></x-import><span class="lg-option__body"><span class="lg-option__title"><data>Sign in as {{ i3.h7 }}</data><sc-if value="{{ i3.c8 }}" hint-placeholder-val="{{ false }}"><span class="lg-option__last">Last used</span></sc-if></span><span class="lg-option__who"><data>{{ i3.h9 }} · {{ i3.h10 }}</data></span><span class="lg-option__text">{{ i3.h11 }}</span></span><x-import component-from-global-scope="DV2.C.Icon" name="angle-right" size="{{ i3.h12 }}"></x-import></button></sc-for></div></main><div aria-hidden="true" style="display: none"><a data-go="DealerDashboard.dc.html" href="DealerDashboard.dc.html" tabIndex="-1">Dealer</a><a data-go="AdminDashboard.dc.html" href="AdminDashboard.dc.html" tabIndex="-1">Admin</a></div></div></div>
+</sc-if>
+<sc-if value="{{ is_admin }}" hint-placeholder-val="{{ false }}">
+<div class="pg-admin-dash" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="dashboard"></x-import></div><div class="dv-scroll" style="flex: 1 1 0; min-height: 0; overflow-y: auto"><main class="ad-main"><div class="ad-head"><div><h1 class="ad-h1">Welcome Admin!</h1><p class="ad-sub">This is your N-Compass Dashboard. Have a take a look!</p></div><p class="ad-date">{{ admin.h1 }}</p></div><div class="ad-grid"><div class="ad-left"><section class="ad-kpis" aria-label="Totals"><sc-for list="{{ admin.L2 }}" as="i3" hint-placeholder-count="1"><button type="button" class="{{ i3.h4 }}" aria-pressed="{{ i3.h5 }}" onClick="{{ i3.h6 }}"><span class="ad-kpi__head"><span class="ad-tile"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i3.h7 }}" size="{{ i3.h8 }}"></x-import></span><span class="ad-kpi__title">{{ i3.h9 }}</span></span><span class="ad-kpi__row"><span class="ad-kpi__value">{{ i3.h10 }}</span><span class="ad-kpi__weeks"><span><b>{{ i3.h11 }}</b>This Week</span><span><b>{{ i3.h12 }}</b>Last Week</span></span></span></button></sc-for></section><section class="ad-card ad-chart" aria-label="Growth and downturn"><div class="ad-chart__head"><span class="ad-active">Active: <b>{{ admin.h13 }}</b></span><div class="ad-chart__tools"><span class="ad-legend"><span><i style="background: var(--success-main,#3adb30)"></i>Growth</span><span><i style="background: #ff7a00"></i>Downturn</span></span><div class="ad-sel"><x-import component-from-global-scope="DV2.C.Select" size="s" options="{{ admin.h14 }}" value="{{ admin.h15 }}" on-change="{{ admin.h16 }}"></x-import></div><div class="ad-sel"><x-import component-from-global-scope="DV2.C.Select" size="s" options="{{ admin.h17 }}" value="{{ admin.h18 }}" on-change="{{ admin.h19 }}"></x-import></div><div class="ad-sel"><x-import component-from-global-scope="DV2.C.Select" size="s" options="{{ admin.h20 }}" value="{{ admin.h21 }}" on-change="{{ admin.h22 }}"></x-import></div></div></div><div class="ad-plot" onMouseLeave="{{ admin.h23 }}"><svg viewBox="0 0 1400 380" width="100%" role="img" aria-label="Growth and downturn per month" style="display: block; overflow: visible"><sc-for list="{{ admin.L24 }}" as="i25" hint-placeholder-count="1"><line x1="40" x2="1400" y1="{{ i25.h26 }}" y2="{{ i25.h27 }}" stroke="#eef0f3" strokeDasharray="4 4"></line></sc-for><sc-for list="{{ admin.L28 }}" as="i29" hint-placeholder-count="1"><line x1="{{ i29.h30 }}" x2="{{ i29.h31 }}" y1="10" y2="330" stroke="#eef0f3" strokeDasharray="4 4"></line></sc-for><sc-if value="{{ admin.c32 }}" hint-placeholder-val="{{ false }}"><path d="{{ admin.h33 }}" fill="none" stroke="var(--success-main,#3adb30)" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"></path><path d="{{ admin.h34 }}" fill="none" stroke="#ff7a00" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"></path></sc-if><sc-if value="{{ admin.nc32 }}" hint-placeholder-val="{{ false }}"><sc-for list="{{ admin.L35 }}" as="i36" hint-placeholder-count="1"><g><rect x="{{ i36.h37 }}" y="{{ i36.h38 }}" width="12" height="{{ i36.h39 }}" rx="2" fill="var(--success-main,#3adb30)"></rect><rect x="{{ i36.h40 }}" y="{{ i36.h41 }}" width="12" height="{{ i36.h42 }}" rx="2" fill="#ff7a00"></rect></g></sc-for></sc-if><sc-if value="{{ admin.c43 }}" hint-placeholder-val="{{ false }}"><circle cx="{{ admin.h44 }}" cy="{{ admin.h45 }}" r="5" fill="#fff" stroke="var(--success-main,#3adb30)" strokeWidth="2"></circle><circle cx="{{ admin.h46 }}" cy="{{ admin.h47 }}" r="5" fill="#fff" stroke="#ff7a00" strokeWidth="2"></circle></sc-if><sc-for list="{{ admin.L48 }}" as="i49" hint-placeholder-count="1"><rect x="{{ i49.h50 }}" y="10" width="{{ i49.h51 }}" height="330" fill="transparent" onMouseEnter="{{ i49.h52 }}" style="cursor: pointer"></rect></sc-for></svg><sc-for list="{{ admin.L53 }}" as="i54" hint-placeholder-count="1"><span class="ad-ax-y" style="top: {{ i54.h55 }}">{{ i54.h56 }}</span></sc-for><sc-for list="{{ admin.L57 }}" as="i58" hint-placeholder-count="1"><span class="ad-ax-x" style="left: {{ i58.h59 }}">{{ i58.h60 }}</span></sc-for><sc-if value="{{ admin.c61 }}" hint-placeholder-val="{{ false }}"><div class="ad-tip" style="left: {{ admin.h62 }}; top: {{ admin.h63 }}"><p>Comparison</p><div><span><i style="background: var(--success-main,#3adb30)"></i>{{ admin.h64 }}</span><span>{{ admin.h65 }}</span></div><div><span><i style="background: #ff7a00"></i>{{ admin.h66 }}</span><span>{{ admin.h67 }}</span></div></div></sc-if></div></section></div><section class="ad-card ad-recent" aria-label="Recent Activity"><div class="ad-card__head"><span class="ad-tile"><x-import component-from-global-scope="DV2.C.Icon" name="{{ admin.h68 }}" size="{{ admin.h69 }}"></x-import></span><h2 class="ad-h2">Recent Activity</h2></div><div class="ad-recent__bar"><span>Recent Most Activity</span><button type="button" class="ad-link" onClick="{{ admin.h70 }}">See More</button></div><div class="ad-recent__list"><sc-for list="{{ admin.L71 }}" as="i72" hint-placeholder-count="1"><div class="ad-act"><span class="ad-fab" aria-hidden="true"><x-import component-from-global-scope="DV2.C.Icon" name="user" size="{{ i72.h73 }}"></x-import></span><span class="ad-act__text"><span>{{ i72.h74 }}</span><small>{{ i72.h75 }}</small></span></div></sc-for></div></section><div class="ad-bottom"><section class="ad-card ad-pi" aria-label="Raspberry Pi Versions"><div class="ad-card__head"><span class="ad-tile"><x-import component-from-global-scope="DV2.C.Icon" name="{{ admin.h76 }}" size="{{ admin.h77 }}"></x-import></span><h2 class="ad-h2">Raspberry Pi Versions</h2></div><div class="ad-pi__body"><div class="ad-pi__chart"><svg viewBox="0 0 120 120" width="140" height="140" role="img" aria-label="Players by Raspberry Pi version"><g transform="rotate(-90 60 60)"><sc-for list="{{ admin.L78 }}" as="i79" hint-placeholder-count="1"><circle cx="60" cy="60" r="44" fill="none" stroke="{{ i79.h80 }}" strokeWidth="32" strokeDasharray="{{ i79.h81 }}" strokeDashoffset="{{ i79.h82 }}"></circle></sc-for></g></svg><span class="ad-pi__total">{{ admin.h83 }}</span></div><div class="ad-pi__legend"><sc-for list="{{ admin.L84 }}" as="i85" hint-placeholder-count="1"><div><span><i style="background: {{ i85.h86 }}"></i>{{ i85.h87 }}</span><b>{{ i85.h88 }}</b></div></sc-for></div></div></section><section class="ad-card ad-stats" aria-label="Total Installations"><div class="ad-card__head"><span class="ad-tile"><x-import component-from-global-scope="DV2.C.Icon" name="{{ admin.h89 }}" size="{{ admin.h90 }}"></x-import></span><h2 class="ad-h2">Total Installations</h2></div><span class="ad-big">{{ admin.h91 }}</span><div class="ad-statgrid"><div><b>{{ admin.h92 }}</b><span>Current Month</span></div><div><b>{{ admin.h93 }}</b><span>Upcoming Month</span></div><div><b>{{ admin.h94 }}</b><span>Last Month</span></div><div><b>{{ admin.h95 }}</b><span>Last 3 Months</span></div></div></section><section class="ad-card ad-stats" aria-label="Total Users"><div class="ad-card__head"><span class="ad-tile"><x-import component-from-global-scope="DV2.C.Icon" name="{{ admin.h96 }}" size="{{ admin.h97 }}"></x-import></span><h2 class="ad-h2">Total Users</h2></div><span class="ad-big">{{ admin.h98 }}</span><div class="ad-statgrid"><div><b>{{ admin.h99 }}</b><span>Super Admin(s)</span></div><div><b>{{ admin.h100 }}</b><span>Dealer Admin(s)</span></div><div><b>{{ admin.h101 }}</b><span>Dealer(s)</span></div><div><b>{{ admin.h102 }}</b><span>Sub-Dealer(s)</span></div></div></section></div><section class="ad-card ad-top" aria-label="Top Dealers"><div class="ad-card__head"><span class="ad-tile"><x-import component-from-global-scope="DV2.C.Icon" name="{{ admin.h103 }}" size="{{ admin.h104 }}"></x-import></span><h2 class="ad-h2">Top Dealers</h2></div><ol class="ad-top__list"><sc-for list="{{ admin.L105 }}" as="i106" hint-placeholder-count="1"><li><a href="AdminDealerDetail.dc.html" onClick="{{ i106.h107 }}" data-nav="{{ i106.h108 }}"><data>{{ i106.h109 }}. {{ i106.h110 }}</data></a><span class="{{ i106.h111 }}">{{ i106.h112 }}<x-import component-from-global-scope="DV2.C.Icon" name="arrow-up-right" size="{{ i106.h113 }}"></x-import></span></li></sc-for></ol></section></div></main></div><x-import component-from-global-scope="DV2.C.Toast" t="{{ admin.h114 }}"></x-import></div></div>
+</sc-if>
+<sc-if value="{{ is_dealer }}" hint-placeholder-val="{{ false }}">
+<div class="pg-dashboard" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="dashboard"></x-import></div><div class="dv-scroll" style="flex: 1 1 0; min-height: 0; overflow-y: auto; scrollbar-gutter: stable"><main style="display: flex; flex-direction: column; gap: 20px; padding: 20px; box-sizing: border-box"><div style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px"><div><h1 style="margin: 0; font-size: 24px; line-height: 38px; font-weight: 700">Welcome Dealer!</h1><p style="margin: 0; font-size: 14px; line-height: 24px">This is your dealer overview account</p></div><p style="margin: 0; font-size: 14px; line-height: 24px; font-weight: 700">Tuesday, November 10, 2026</p></div><section aria-label="Summary" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px"><div class="db-card" style="display: flex; flex-direction: column; gap: 16px"><div style="display: flex; align-items: center; gap: 16px"><x-import component-from-global-scope="DV2.C.IconTile" icon="house-laptop" tone="danger"></x-import><h2 style="margin: 0; font-size: 20px; line-height: 32px; font-weight: 700">Welcome, Ibanez Lighting!</h2></div><p style="margin: 0; font-size: 12px; line-height: 20px; color: var(--fg-secondary)"><strong style="color: var(--accent-action)">N-Compass TV’s</strong> dealers are in <strong style="color: var(--accent-action)">33</strong> states and <strong style="color: var(--accent-action)">90</strong> markets with over <strong style="color: var(--accent-action)">1,700</strong> locations and growing. Our commitment is to serving our dealers with this unsurpassed business opportunity.</p></div><sc-for list="{{ dealer.L1 }}" as="i2" hint-placeholder-count="1"><a href="{{ i2.h3 }}" class="db-card db-link" style="display: flex; flex-direction: column; justify-content: space-between; gap: 16px"><div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px"><div style="display: flex; align-items: center; gap: 16px"><x-import component-from-global-scope="DV2.C.IconTile" icon="{{ i2.h4 }}" tone="{{ i2.h5 }}"></x-import><div><p style="margin: 0; font-size: 20px; line-height: 32px; font-weight: 700">{{ i2.h6 }}</p><p style="margin: 0; font-size: 12px; line-height: 20px; font-weight: 500; color: var(--fg-secondary)">{{ i2.h7 }}</p></div></div><p style="margin: 0; font-size: 28px; line-height: 42px; font-weight: 700">{{ i2.h8 }}</p></div><div style="display: flex; align-items: center; justify-content: space-between; font-size: 12px; line-height: 20px"><span style="display: inline-flex; align-items: center; gap: 10px">Last Week <x-import component-from-global-scope="DV2.C.Trend" direction="down">-8.3%</x-import></span><span style="display: inline-flex; align-items: center; gap: 10px">This Week <x-import component-from-global-scope="DV2.C.Trend" direction="up">+8.3%</x-import></span></div></a></sc-for></section><section aria-label="Charts" class="db-card" style="display: flex; flex-direction: column; gap: 12px"><div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px"><div><h2 style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 700">Network Growth</h2><p style="margin: 0; font-size: 12px; line-height: 20px; color: var(--fg-secondary)">Screens, Hosts and Advertisers on your network · this month updates live</p></div><div style="display: flex; align-items: center; gap: 24px"><div class="db-legend"><sc-for list="{{ dealer.L9 }}" as="i10" hint-placeholder-count="1"><span class="db-legend__item"><span class="db-dot" style="background: {{ i10.h11 }}"></span>{{ i10.h12 }}</span></sc-for></div><div class="db-range" aria-label="Chart type"><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ dealer.h13 }}" value="{{ dealer.h14 }}" on-change="{{ dealer.h15 }}"></x-import></div><div class="db-range" aria-label="Date range"><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ dealer.h16 }}" value="{{ dealer.h17 }}" on-change="{{ dealer.h18 }}"></x-import></div></div></div><div style="position: relative" onMouseLeave="{{ dealer.h19 }}"><svg viewBox="0 0 1200 300" role="img" aria-label="Network growth line chart: screens, hosts and advertisers by month" style="width: 100%; height: auto; display: block; overflow: visible"><sc-for list="{{ dealer.L20 }}" as="i21" hint-placeholder-count="1"><line x1="40" x2="1190" y1="{{ i21.h22 }}" y2="{{ i21.h23 }}" stroke="var(--container-border)" strokeDasharray="3 4"></line></sc-for><sc-if value="{{ dealer.c24 }}" hint-placeholder-val="{{ false }}"><sc-for list="{{ dealer.L25 }}" as="i26" hint-placeholder-count="1"><line x1="{{ i26.h27 }}" x2="{{ i26.h28 }}" y1="20" y2="260" stroke="var(--container-border)" strokeDasharray="3 4"></line></sc-for></sc-if><sc-if value="{{ dealer.c29 }}" hint-placeholder-val="{{ false }}"><rect x="{{ dealer.h30 }}" y="20" width="{{ dealer.h31 }}" height="240" fill="var(--primary-050)"></rect></sc-if><sc-if value="{{ dealer.c32 }}" hint-placeholder-val="{{ false }}"><sc-for list="{{ dealer.L33 }}" as="i34" hint-placeholder-count="1"><path d="{{ i34.h35 }}" fill="{{ i34.h36 }}" opacity="{{ i34.h37 }}"></path></sc-for></sc-if><sc-if value="{{ dealer.c38 }}" hint-placeholder-val="{{ false }}"><g class="db-anno-band"><rect x="{{ dealer.h39 }}" y="20" width="{{ dealer.h40 }}" height="240" fill="var(--primary-050)"></rect><rect x="{{ dealer.h41 }}" y="0" width="{{ dealer.h42 }}" height="18" rx="3" fill="var(--fg-secondary)"></rect><text x="{{ dealer.h43 }}" y="13" textAnchor="middle" class="db-anno-text">{{ dealer.h44 }}</text></g></sc-if><sc-for list="{{ dealer.L45 }}" as="i46" hint-placeholder-count="1"><g><path d="{{ i46.h47 }}" fill="none" stroke="{{ i46.h48 }}" strokeWidth="4" strokeLinejoin="round" strokeLinecap="round"></path><path d="{{ i46.h49 }}" fill="none" stroke="{{ i46.h50 }}" strokeWidth="4" strokeDasharray="2 8" strokeLinecap="round"></path></g></sc-for><sc-if value="{{ dealer.c51 }}" hint-placeholder-val="{{ false }}"><g class="db-anno" pointerEvents="none"><line x1="60" x2="1180" y1="{{ dealer.h52 }}" y2="{{ dealer.h53 }}" stroke="var(--accent-action)" strokeWidth="1.5" strokeDasharray="6 4"></line><rect x="{{ dealer.h54 }}" y="{{ dealer.h55 }}" width="{{ dealer.h56 }}" height="20" rx="3" fill="var(--accent-action)"></rect><text x="{{ dealer.h57 }}" y="{{ dealer.h58 }}" textAnchor="middle" class="db-anno-text">{{ dealer.h59 }}</text><sc-if value="{{ dealer.c60 }}" hint-placeholder-val="{{ false }}"><line x1="{{ dealer.h61 }}" x2="{{ dealer.h62 }}" y1="20" y2="260" stroke="var(--fg-primary)" strokeWidth="1.5" strokeDasharray="6 4"></line><rect x="{{ dealer.h63 }}" y="{{ dealer.h64 }}" width="{{ dealer.h65 }}" height="20" rx="3" fill="var(--fg-primary)"></rect><text x="{{ dealer.h66 }}" y="{{ dealer.h67 }}" textAnchor="middle" class="db-anno-text">{{ dealer.h68 }}</text></sc-if><sc-if value="{{ dealer.c69 }}" hint-placeholder-val="{{ false }}"><circle cx="{{ dealer.h70 }}" cy="{{ dealer.h71 }}" r="7" fill="var(--bg-surface)" stroke="{{ dealer.h72 }}" strokeWidth="3"></circle></sc-if><sc-for list="{{ dealer.L73 }}" as="i74" hint-placeholder-count="1"><g><circle cx="{{ i74.h75 }}" cy="{{ i74.h76 }}" r="6" fill="{{ i74.h77 }}" stroke="var(--bg-surface)" strokeWidth="2"></circle><rect x="{{ i74.h78 }}" y="{{ i74.h79 }}" width="{{ i74.h80 }}" height="22" rx="3" fill="{{ i74.h81 }}"></rect><text x="{{ i74.h82 }}" y="{{ i74.h83 }}" textAnchor="middle" class="db-anno-text">{{ i74.h84 }}</text></g></sc-for></g></sc-if><sc-if value="{{ dealer.c85 }}" hint-placeholder-val="{{ false }}"><line x1="{{ dealer.h86 }}" x2="{{ dealer.h87 }}" y1="20" y2="260" stroke="var(--fg-faint)" strokeWidth="1"></line><sc-for list="{{ dealer.L88 }}" as="i89" hint-placeholder-count="1"><circle cx="{{ i89.h90 }}" cy="{{ i89.h91 }}" r="5" fill="var(--bg-surface)" stroke="{{ i89.h92 }}" strokeWidth="2"></circle></sc-for></sc-if><sc-for list="{{ dealer.L93 }}" as="i94" hint-placeholder-count="1"><rect x="{{ i94.h95 }}" y="20" width="{{ i94.h96 }}" height="250" fill="transparent" onMouseEnter="{{ i94.h97 }}" style="cursor: pointer"></rect></sc-for></svg><sc-for list="{{ dealer.L98 }}" as="i99" hint-placeholder-count="1"><span class="ax-y" style="top: {{ i99.h100 }}; width: 2.6%">{{ i99.h101 }}</span></sc-for><sc-for list="{{ dealer.L102 }}" as="i103" hint-placeholder-count="1"><span class="ax-x" style="left: {{ i103.h104 }}; font-weight: {{ i103.h105 }}">{{ i103.h106 }}</span></sc-for><sc-if value="{{ dealer.c107 }}" hint-placeholder-val="{{ false }}"><div class="db-tip" style="left: {{ dealer.h108 }}; transform: {{ dealer.h109 }}"><p style="margin: 0 0 6px; font-weight: 600">{{ dealer.h110 }}</p><sc-for list="{{ dealer.L111 }}" as="i112" hint-placeholder-count="1"><div class="db-tip__row"><span><span class="db-dot" style="background: {{ i112.h113 }}"></span>{{ i112.h114 }}</span><strong>{{ i112.h115 }}</strong></div></sc-for></div></sc-if></div></section><section aria-label="Status" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px"><div class="db-card" style="display: flex; flex-direction: column; gap: 16px"><div><h2 style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 700">Screen Status</h2><p style="margin: 0; font-size: 12px; line-height: 20px; color: var(--fg-secondary)">82 assigned licenses, right now</p></div><div style="border: 1px solid var(--container-border); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 12px"><div style="display: flex; align-items: baseline; justify-content: space-between"><p style="margin: 0"><span style="font-size: 36px; line-height: 44px; font-weight: 700; color: var(--success-600)">90%</span><data>{{ dealer.h116 }}</data><span style="font-size: 14px">Online (74 of 82)</span></p></div><div aria-hidden="true" style="display: flex; height: 6px; border-radius: 999px; overflow: hidden; gap: 2px"><span style="flex: 74; background: var(--status-online)"></span><span style="flex: 6; background: var(--status-offline)"></span><span style="flex: 2; background: var(--status-pending)"></span></div><div><sc-for list="{{ dealer.L117 }}" as="i118" hint-placeholder-count="1"><a href="DealerLicenses.dc.html" onClick="{{ i118.h119 }}" class="db-row" data-nav="{{ i118.h120 }}"><span><span class="db-dot" style="background: {{ i118.h121 }}"></span>{{ i118.h122 }}</span><strong>{{ i118.h123 }}</strong></a></sc-for></div><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"><sc-for list="{{ dealer.L124 }}" as="i125" hint-placeholder-count="1"><a href="DealerLicenses.dc.html" onClick="{{ i125.h126 }}" class="db-link" style="border: 1px solid var(--container-border); border-radius: var(--radius-md); padding: 12px 16px" data-nav="{{ i125.h127 }}"><p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px; color: var(--fg-secondary)"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i125.h128 }}" size="{{ i125.h129 }}"></x-import>{{ i125.h130 }}</p><p style="margin: 4px 0 0; font-size: 20px; line-height: 28px; font-weight: 700">{{ i125.h131 }}</p></a></sc-for></div></div></div><div class="db-card" style="display: flex; flex-direction: column; gap: 16px"><div><h2 style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 700">Hosts</h2><p style="margin: 0; font-size: 12px; line-height: 20px; color: var(--fg-secondary)">43 Venue Partners · +4 this month</p></div><div style="flex: 1 1 auto; border: 1px solid var(--container-border); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0"><span style="font-size: 36px; line-height: 44px; font-weight: 700">40</span><data>{{ dealer.h132 }}</data><span style="font-size: 14px">active Hosts</span></p><div aria-hidden="true" style="display: flex; height: 6px; border-radius: 999px; overflow: hidden; gap: 2px"><span style="flex: 40; background: var(--success-main)"></span><span style="flex: 3; background: var(--danger-main)"></span></div><div style="flex: 1 1 auto"><sc-for list="{{ dealer.L133 }}" as="i134" hint-placeholder-count="1"><a href="DealerHosts.dc.html" onClick="{{ i134.h135 }}" class="db-row" data-nav="{{ i134.h136 }}"><span><span class="db-dot" style="background: {{ i134.h137 }}"></span>{{ i134.h138 }}</span><strong>{{ i134.h139 }}</strong></a></sc-for></div><a href="DealerHosts.dc.html" class="db-act" style="align-self: flex-start; height: 32px; font-size: 14px">View Hosts <x-import component-from-global-scope="DV2.C.Icon" name="angle-right" size="{{ dealer.h140 }}"></x-import></a></div></div><div class="db-card" style="display: flex; flex-direction: column; gap: 16px"><div><h2 style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 700">Content</h2><p style="margin: 0; font-size: 12px; line-height: 20px; color: var(--fg-secondary)">Average items per Ad license, by source</p></div><div style="border: 1px solid var(--container-border); border-radius: var(--radius-md); padding: 16px; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0"><span style="font-size: 36px; line-height: 44px; font-weight: 700">13</span><data>{{ dealer.h141 }}</data><span style="font-size: 14px">items per Ad license</span></p><div aria-hidden="true" style="display: flex; height: 6px; border-radius: 999px; overflow: hidden; gap: 2px"><span style="flex: 9; background: var(--purple-main)"></span><span style="flex: 1; background: var(--teal-main)"></span><span style="flex: 1; background: var(--info-main)"></span><span style="flex: 1; background: var(--success-400)"></span><span style="flex: 1; background: var(--hot-pink-main)"></span></div><div><sc-for list="{{ dealer.L142 }}" as="i143" hint-placeholder-count="1"><a href="DealerMedia.dc.html" onClick="{{ i143.h144 }}" class="db-row" data-nav="{{ i143.h145 }}"><span><span class="db-dot" style="background: {{ i143.h146 }}"></span>{{ i143.h147 }}</span><strong>{{ i143.h148 }}</strong></a></sc-for></div></div><p style="margin: 0; display: flex; justify-content: space-between; font-size: 12px; line-height: 20px; color: var(--fg-secondary)"><span>Avg main show playlist</span><strong style="color: var(--fg-primary)">3m 2s</strong></p></div><div class="db-card" style="display: flex; flex-direction: column; gap: 16px"><div><h2 style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 700">Needs your attention</h2><p style="margin: 0; font-size: 12px; line-height: 20px; color: var(--fg-secondary)">Issues to fix, most urgent first.</p></div><sc-for list="{{ dealer.L149 }}" as="i150" hint-placeholder-count="1"><div style="display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid var(--container-border); border-radius: var(--radius-md)"><span style="flex: none; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: var(--radius-md); background: var(--danger-050); color: var(--danger-main)"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i150.h151 }}" size="{{ i150.h152 }}"></x-import></span><div style="flex: 1 1 auto; min-width: 0"><p style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 600">{{ i150.h153 }}</p><p style="margin: 0; font-size: 10px; line-height: 15px; color: var(--fg-secondary)">{{ i150.h154 }}</p></div><a href="{{ i150.h155 }}" onClick="{{ i150.h156 }}" class="db-act" data-nav="{{ i150.h157 }}"><data>{{ i150.h158 }} </data><x-import component-from-global-scope="DV2.C.Icon" name="angle-right" size="{{ i150.h159 }}"></x-import></a></div></sc-for></div></section></main></div></div></div>
+</sc-if>
+<sc-if value="{{ is_guest }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Raw" node="{{ guest }}"></x-import></sc-if>
+<sc-if value="{{ hasNotice }}" hint-placeholder-val="{{ false }}"><div role="status" style="position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 1000; padding: 10px 16px; border-radius: 4px; background: #091635; color: #ffffff; font-size: 14px; line-height: 20px">{{ notice }}</div></sc-if>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+// The page logic itself is the app's own (dashboard.js). These functions only compute what the markup above shows.
+const HOOKS = {};
+const __UNITLESS = /* @__PURE__ */ new Set(["zIndex", "opacity", "flex", "flexGrow", "flexShrink", "fontWeight", "lineHeight", "order", "zoom", "strokeWidth", "strokeDasharray", "strokeDashoffset", "strokeOpacity", "fillOpacity", "gridRow", "gridColumn", "gridRowStart", "gridRowEnd", "gridColumnStart", "gridColumnEnd", "gridArea", "aspectRatio", "WebkitLineClamp", "columnCount", "scale"]);
+const __px = (k, x) => x == null || x === false ? "" : typeof x === "number" && x !== 0 && !k.startsWith("--") && !__UNITLESS.has(k) ? x + "px" : x;
+const __st = (o) => Object.keys(o || {}).map((k) => {
+  const x = __px(k, o[k]);
+  return x === "" ? "" : (k.startsWith("--") ? k : k.replace(/[A-Z]/g, (m) => "-" + m.toLowerCase())) + ": " + x;
+}).filter(Boolean).join("; ");
+const BUILD = {
+  signin: function(v, $s, $hk) {
+    const { NTV } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = 36;
+    $o.L2 = (v.options || []).map((_o) => {
+      const $o2 = {};
+      $o2.h4 = _o.pick;
+      $o2.h5 = _o.icon;
+      $o2.h6 = _o.tone;
+      $o2.h7 = _o.title;
+      $o2.c8 = !!_o.last;
+      if ($o2.c8) {
+      }
+      $o2.h9 = _o.who;
+      $o2.h10 = _o.role;
+      $o2.h11 = _o.text;
+      $o2.h12 = v.i16;
+      return $o2;
+    });
+    return $o;
+  },
+  admin: function(v, $s, $hk) {
+    const { NTV, Toast, DealerNav, Tile } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = v.today;
+    $o.L2 = (v.cards || []).map((_c) => {
+      const $o2 = {};
+      $o2.h4 = "ad-card ad-kpi" + (_c.on ? " is-on" : "");
+      $o2.h5 = _c.on;
+      $o2.h6 = _c.pick;
+      (({
+        icon,
+        size
+      }) => {
+        $o2.h7 = icon;
+        $o2.h8 = size || 14;
+      })({ "icon": _c.icon });
+      $o2.h9 = _c.title;
+      $o2.h10 = _c.value;
+      $o2.h11 = _c.week;
+      $o2.h12 = _c.last;
+      return $o2;
+    });
+    $o.h13 = v.active.toLocaleString("en-US");
+    $o.h14 = v.monthOptions;
+    $o.h15 = v.month;
+    $o.h16 = v.setMonth;
+    $o.h17 = v.yearOptions;
+    $o.h18 = v.year;
+    $o.h19 = v.setYear;
+    $o.h20 = v.graphOptions;
+    $o.h21 = v.graph;
+    $o.h22 = v.setGraph;
+    $o.h23 = v.clearHover;
+    $o.L24 = (v.ticks || []).map((_t) => {
+      const $o2 = {};
+      $o2.h26 = _t.y;
+      $o2.h27 = _t.y;
+      return $o2;
+    });
+    $o.L28 = (v.months || []).map((_m) => {
+      const $o2 = {};
+      $o2.h30 = _m.x;
+      $o2.h31 = _m.x;
+      return $o2;
+    });
+    $o.c32 = !!v.isLine;
+    if ($o.c32) {
+      $o.h33 = v.growthPath;
+      $o.h34 = v.downPath;
+    } else {
+      $o.L35 = (v.months || []).map((_m) => {
+        const $o2 = {};
+        $o2.h37 = _m.bx1;
+        $o2.h38 = _m.gy;
+        $o2.h39 = _m.gh;
+        $o2.h40 = _m.bx2;
+        $o2.h41 = _m.dy;
+        $o2.h42 = _m.dh;
+        return $o2;
+      });
+    }
+    $o.nc32 = !$o.c32;
+    $o.c43 = !!(v.tip.show && v.isLine);
+    if ($o.c43) {
+      $o.h44 = v.tip.x;
+      $o.h45 = v.tip.gy;
+      $o.h46 = v.tip.x;
+      $o.h47 = v.tip.dy;
+    }
+    $o.L48 = (v.months || []).map((_m) => {
+      const $o2 = {};
+      $o2.h50 = _m.hx;
+      $o2.h51 = v.stepW;
+      $o2.h52 = _m.hover;
+      return $o2;
+    });
+    $o.L53 = (v.ticks || []).map((_t) => {
+      const $o2 = {};
+      $o2.h55 = __px("top", _t.tp);
+      $o2.h56 = _t.label;
+      return $o2;
+    });
+    $o.L57 = (v.months || []).map((_m) => {
+      const $o2 = {};
+      $o2.h59 = __px("left", _m.xp);
+      $o2.h60 = _m.label;
+      return $o2;
+    });
+    $o.c61 = !!v.tip.show;
+    if ($o.c61) {
+      $o.h62 = __px("left", v.tip.left);
+      $o.h63 = __px("top", v.tip.top);
+      $o.h64 = v.tip.month;
+      $o.h65 = v.tip.g;
+      $o.h66 = v.tip.month;
+      $o.h67 = v.tip.d;
+    }
+    (({
+      icon,
+      size
+    }) => {
+      $o.h68 = icon;
+      $o.h69 = size || 14;
+    })({ "icon": "clapperboard-play" });
+    $o.h70 = v.seeMore;
+    $o.L71 = (v.activity || []).map((_a) => {
+      const $o2 = {};
+      $o2.h73 = v.i10;
+      $o2.h74 = _a.text;
+      $o2.h75 = _a.at;
+      return $o2;
+    });
+    (({
+      icon,
+      size
+    }) => {
+      $o.h76 = icon;
+      $o.h77 = size || 14;
+    })({ "icon": "raspberry-pi" });
+    $o.L78 = (v.pi || []).map((_p) => {
+      const $o2 = {};
+      $o2.h80 = _p.color;
+      $o2.h81 = _p.dash;
+      $o2.h82 = _p.off;
+      return $o2;
+    });
+    $o.h83 = v.piTotal;
+    $o.L84 = (v.pi || []).map((_p) => {
+      const $o2 = {};
+      $o2.h86 = __px("background", _p.color);
+      $o2.h87 = _p.label;
+      $o2.h88 = _p.n;
+      return $o2;
+    });
+    (({
+      icon,
+      size
+    }) => {
+      $o.h89 = icon;
+      $o.h90 = size || 14;
+    })({ "icon": "download" });
+    $o.h91 = v.installs.total;
+    $o.h92 = v.installs.cur;
+    $o.h93 = v.installs.next;
+    $o.h94 = v.installs.last;
+    $o.h95 = v.installs.last3;
+    (({
+      icon,
+      size
+    }) => {
+      $o.h96 = icon;
+      $o.h97 = size || 14;
+    })({ "icon": "users" });
+    $o.h98 = v.users.total;
+    $o.h99 = v.users.superAdmins;
+    $o.h100 = v.users.dealerAdmins;
+    $o.h101 = v.users.dealers;
+    $o.h102 = v.users.subDealers;
+    (({
+      icon,
+      size
+    }) => {
+      $o.h103 = icon;
+      $o.h104 = size || 14;
+    })({ "icon": "buildings" });
+    $o.L105 = (v.topDealers || []).map((_d) => {
+      const $o2 = {};
+      $o2.h107 = _d.open;
+      $o2.h108 = _d.openNav;
+      $o2.h109 = _d.n;
+      $o2.h110 = _d.name;
+      $o2.h111 = _d.up ? "is-up" : "is-down";
+      $o2.h112 = _d.pct;
+      $o2.h113 = v.i10;
+      return $o2;
+    });
+    $o.h114 = v.toast;
+    return $o;
+  },
+  dealer: function(v, $s, $hk) {
+    const { s, NTV, DealerNav } = $s, React = window.React;
+    const $o = {};
+    $o.L1 = (v.kpis || []).map((_k, $index) => {
+      const $o2 = {};
+      $o2.h3 = _k?.href;
+      $o2.h4 = _k?.icon;
+      $o2.h5 = _k?.tone;
+      $o2.h6 = _k?.title;
+      $o2.h7 = _k?.desc;
+      $o2.h8 = _k?.value;
+      return $o2;
+    });
+    $o.L9 = (v.growth?.series || []).map((_s) => {
+      const $o2 = {};
+      $o2.h11 = __px("background", _s.color);
+      $o2.h12 = _s.label;
+      return $o2;
+    });
+    $o.h13 = v.chartTypeOptions;
+    $o.h14 = v.chartType;
+    $o.h15 = v.setChartType;
+    $o.h16 = v.rangeOptions;
+    $o.h17 = v.range;
+    $o.h18 = v.setRange;
+    $o.h19 = v.clearHover;
+    $o.L20 = (v.growth?.grid || []).map((_g, $index) => {
+      const $o2 = {};
+      $o2.h22 = _g?.y;
+      $o2.h23 = _g?.y;
+      return $o2;
+    });
+    $o.c24 = !!!v.growth?.column;
+    if ($o.c24) {
+      $o.L25 = (v.growth?.ticks || []).map((_t, $index) => {
+        const $o2 = {};
+        $o2.h27 = _t?.x;
+        $o2.h28 = _t?.x;
+        return $o2;
+      });
+    }
+    $o.c29 = !!(v.growth?.column && v.tip?.show);
+    if ($o.c29) {
+      $o.h30 = v.tip.x - v.growth.step / 2;
+      $o.h31 = v.growth.step;
+    }
+    $o.c32 = !!v.growth?.column;
+    if ($o.c32) {
+      $o.L33 = (v.growth.bars || []).map((_b) => {
+        const $o2 = {};
+        $o2.h35 = _b.d;
+        $o2.h36 = _b.color;
+        $o2.h37 = _b.live ? 0.45 : 1;
+        return $o2;
+      });
+    }
+    $o.c38 = !!v.growth?.anno;
+    if ($o.c38) {
+      $o.h39 = v.growth.anno.band.x;
+      $o.h40 = v.growth.anno.band.w;
+      $o.h41 = v.growth.anno.band.x + v.growth.anno.band.w - v.growth.anno.band.tw;
+      $o.h42 = v.growth.anno.band.tw;
+      $o.h43 = v.growth.anno.band.x + v.growth.anno.band.w - v.growth.anno.band.tw / 2;
+      $o.h44 = v.growth.anno.band.text;
+    }
+    $o.L45 = ((v.growth?.column ? [] : v.growth?.series || []) || []).map((_s) => {
+      const $o2 = {};
+      $o2.h47 = _s.line;
+      $o2.h48 = _s.color;
+      $o2.h49 = _s.live;
+      $o2.h50 = _s.color;
+      return $o2;
+    });
+    $o.c51 = !!v.growth?.anno;
+    if ($o.c51) {
+      $o.h52 = v.growth.anno.yLine.y;
+      $o.h53 = v.growth.anno.yLine.y;
+      $o.h54 = v.growth.anno.yLine.bx;
+      $o.h55 = v.growth.anno.yLine.by;
+      $o.h56 = v.growth.anno.yLine.w;
+      $o.h57 = v.growth.anno.yLine.bx + v.growth.anno.yLine.w / 2;
+      $o.h58 = v.growth.anno.yLine.by + 14;
+      $o.h59 = v.growth.anno.yLine.text;
+      $o.c60 = !!v.growth.anno.xLine;
+      if ($o.c60) {
+        $o.h61 = v.growth.anno.xLine.x;
+        $o.h62 = v.growth.anno.xLine.x;
+        $o.h63 = v.growth.anno.xLine.bx;
+        $o.h64 = v.growth.anno.xLine.by;
+        $o.h65 = v.growth.anno.xLine.w;
+        $o.h66 = v.growth.anno.xLine.bx + v.growth.anno.xLine.w / 2;
+        $o.h67 = v.growth.anno.xLine.by + 14;
+        $o.h68 = v.growth.anno.xLine.text;
+      }
+      $o.c69 = !!v.growth.anno.jumpPt;
+      if ($o.c69) {
+        $o.h70 = v.growth.anno.jumpPt.x;
+        $o.h71 = v.growth.anno.jumpPt.y;
+        $o.h72 = v.growth.anno.jumpPt.color;
+      }
+      $o.L73 = (v.growth.anno.points || []).map((_p) => {
+        const $o2 = {};
+        $o2.h75 = _p.x;
+        $o2.h76 = _p.y;
+        $o2.h77 = _p.color;
+        $o2.h78 = _p.bx;
+        $o2.h79 = _p.by;
+        $o2.h80 = _p.w;
+        $o2.h81 = _p.color;
+        $o2.h82 = _p.bx + _p.w / 2;
+        $o2.h83 = _p.by + 15;
+        $o2.h84 = _p.text;
+        return $o2;
+      });
+    }
+    $o.c85 = !!(v.tip?.show && !v.growth?.column);
+    if ($o.c85) {
+      $o.h86 = v.tip.x;
+      $o.h87 = v.tip.x;
+      $o.L88 = (v.tip.rows || []).map((_r) => {
+        const $o2 = {};
+        $o2.h90 = v.tip.x;
+        $o2.h91 = _r.y;
+        $o2.h92 = _r.color;
+        return $o2;
+      });
+    }
+    $o.L93 = (v.growth?.ticks || []).map((_t, $index) => {
+      const $o2 = {};
+      $o2.h95 = _t?.hx;
+      $o2.h96 = v.growth?.step;
+      $o2.h97 = _t?.hover;
+      return $o2;
+    });
+    $o.L98 = (v.growth?.grid || []).map((_g, $index) => {
+      const $o2 = {};
+      $o2.h100 = __px("top", `${s(_g?.tp)}`);
+      $o2.h101 = _g?.label;
+      return $o2;
+    });
+    $o.L102 = (v.growth?.ticks || []).map((_t, $index) => {
+      const $o2 = {};
+      $o2.h104 = __px("left", `${s(_t?.xp)}`);
+      $o2.h105 = __px("fontWeight", _t?.live ? "700" : void 0);
+      $o2.h106 = _t?.m;
+      return $o2;
+    });
+    $o.c107 = !!v.tip?.show;
+    if ($o.c107) {
+      $o.h108 = __px("left", v.tip.left);
+      $o.h109 = __px("transform", v.tip.flip ? "translateX(calc(-100% - 12px))" : "translateX(12px)");
+      $o.h110 = v.tip.month;
+      $o.L111 = (v.tip.rows || []).map((_r) => {
+        const $o2 = {};
+        $o2.h113 = __px("background", _r.color);
+        $o2.h114 = _r.label;
+        $o2.h115 = _r.v;
+        return $o2;
+      });
+    }
+    $o.h116 = " ";
+    $o.L117 = (v.statusRows || []).map((_r, $index) => {
+      const $o2 = {};
+      $o2.h119 = _r?.go;
+      $o2.h120 = _r?.goNav;
+      $o2.h121 = __px("background", `${s(_r?.color)}`);
+      $o2.h122 = _r?.label;
+      $o2.h123 = _r?.n;
+      return $o2;
+    });
+    $o.L124 = (v.netRows || []).map((_r, $index) => {
+      const $o2 = {};
+      $o2.h126 = _r?.go;
+      $o2.h127 = _r?.goNav;
+      $o2.h128 = _r?.icon;
+      $o2.h129 = v.i14;
+      $o2.h130 = _r?.label;
+      $o2.h131 = _r?.n;
+      return $o2;
+    });
+    $o.h132 = " ";
+    $o.L133 = (v.hostRows || []).map((_r, $index) => {
+      const $o2 = {};
+      $o2.h135 = _r?.go;
+      $o2.h136 = _r?.goNav;
+      $o2.h137 = __px("background", `${s(_r?.color)}`);
+      $o2.h138 = _r?.label;
+      $o2.h139 = _r?.n;
+      return $o2;
+    });
+    $o.h140 = v.i12;
+    $o.h141 = " ";
+    $o.L142 = (v.contentRows || []).map((_r, $index) => {
+      const $o2 = {};
+      $o2.h144 = _r?.go;
+      $o2.h145 = _r?.goNav;
+      $o2.h146 = __px("background", `${s(_r?.color)}`);
+      $o2.h147 = _r?.label;
+      $o2.h148 = _r?.n;
+      return $o2;
+    });
+    $o.L149 = (v.alerts || []).map((_a, $index) => {
+      const $o2 = {};
+      $o2.h151 = _a?.icon;
+      $o2.h152 = v.i14;
+      $o2.h153 = _a?.title;
+      $o2.h154 = _a?.sub;
+      $o2.h155 = _a?.href;
+      $o2.h156 = _a?.go;
+      $o2.h157 = _a?.goNav;
+      $o2.h158 = _a?.cta;
+      $o2.h159 = v.i10;
+      return $o2;
+    });
+    return $o;
+  }
+};
+
+class Component extends DCLogic {
+componentDidMount() {
+this.live = true;
+this.start = () => { if (!this.live || this.app || !window.DV2) return; this.app = window.DV2.host(this, {"role":"admin","start":"signin"}); this.app.mount(); this.forceUpdate(); };
+window.addEventListener('dv2-ready', this.start);
+this.start();
+}
+componentWillUnmount() { this.live = false; window.removeEventListener('dv2-ready', this.start); if (this.app) this.app.unmount(); }
+renderVals() { return this.app ? this.app.vals(BUILD) : { ready: false, hasNotice: false, is_guest: false }; }
+}
+</script>
+</body>
+</html>
+<!-- generated 36cca237ad1b -->

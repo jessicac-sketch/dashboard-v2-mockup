@@ -1,0 +1,608 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--primary-main:#091635;--primary-800:#1a2643;--primary-700:#3b455e;--primary-600:#586176;--primary-500:#777f90;--primary-400:#9ba0ac;--primary-300:#c9ccd2;--primary-100:#e6e7ea;--primary-050:#f3f3f5;--primary-030:#fafafa;--white:#ffffff;--fg-primary:#091635;--fg-secondary:#586176;--fg-disabled:#5b6478;--bg-app:#fafafa;--bg-surface:#ffffff;--bg-disabled:#e5e7eb;--border:#e5e7eb;--accent-main:#d10334;--accent-500:#ee2913;--accent-300:#ffc28d;--accent-050:#ffebdc;--accent-030:#fff2e8;--nav-hover:#fd790233;--gradient-rose:#c41e5c;--gradient-red:#e8342a;--gradient-orange:#ff6b00;--danger-main:#e73535;--danger-600:#b82a2a;--danger-200:#f9d0d0;--danger-050:#fdf1f1;--success-main:#3adb30;--success-600:#1e7019;--success-050:#e3fae1;--warning-main:#ffa500;--warning-600:#875700;--warning-500:#af7100;--warning-200:#ffd485;--warning-050:#fff2db;--info-main:#095af3;--info-800:#03235d;--info-600:#0854e3;--info-400:#709ff8;--info-100:#dce8fd;--info-050:#eef4fe;--info-030:#f6f9fe;--teal-main:#26a69a;--teal-100:#d2edea;--hot-pink:#8e0064;--red-orange:#ff5900;--primary-30:#fafafa;--primary-200:#d8dadf;--primary-900:#0b1837;--primary-950:#060f24;--black:#000000;--accent-30:#fff2e8;--accent-50:#ffebdc;--accent-100:#ffe3cd;--accent-200:#ffd3b0;--accent-400:#fd7902;--accent-600:#cb0333;--danger-030:#fef8f8;--danger-100:#fbe1e1;--danger-300:#f7bdbd;--danger-500:#e83e3e;--success-400:#31b828;--warning-300:#ffc150;--teal-050:#e9f6f5;--teal-400:#3fb0a6;--teal-600:#196d65;--purple-main:#3926a6;--purple-050:#f4f3fa;--purple-600:#6152b8;--red-orange-main:#ff5900;--red-orange-050:#fff1e9;--red-orange-600:#ac3c00;--hot-pink-main:#8e0064;--hot-pink-050:#f9f1f7;--hot-pink-600:#a53383;--chart-1:#095af3;--chart-2:#c99eef;--chart-3:#32e080;--chart-4:#f6284e;--chart-5:#ffae00;--chart-6:#ffbf88;--status-online:#3adb30;--status-pending:#ff9d00;--status-offline:#f23a55;--status-inactive:#646c80;--status-unassigned:#9ba0ac;--fg-faint:#9ba0ac;--fg-toggle-view:#d10334;--bg-active:#091635;--bg-filter-option:#ffebdc;--bg-toggle-view:#fff2e8;--bg-toggle-view-fab:#091635;--container-border:#e5e7eb;--container-mid-surface:#ffffff;--state-lock:#f3f4f6;--state-outline:#9ba0ac;--list-bg:#ffffff;--list-border:#f3f3f5;--accent-action:#d10334;--shadow-card:2px 2px 32px 0 #d0d2da40;--shadow-soft:0 0 10px 0 #0000000d;--shadow-raised:0 6px 10px 0 #0000000d;--shadow-focus:0 0 10px 0 #d10334;--shadow-pop:2px 2px 32px 0 #d0d2da40;--size-1:4px;--size-2:8px;--size-2h:10px;--size-3:12px;--size-4:16px;--size-5:20px;--size-8:32px;--size-16:64px;--size-24:96px;--size-32:128px;--rem-half:2px;--rem-1:4px;--rem-1-half:6px;--rem-2:8px;--rem-2-half:10px;--rem-3:12px;--rem-4:16px;--rem-5:20px;--rem-6:24px;--rem-8:32px;--rem-10:40px;--rem-12:48px;--rem-16:64px;--global-padding:20px;--global-gap:20px;--card-padding:20px;--card-gap:16px;--card-text-gap:4px;--table-padding:20px;--table-cell-padding-x:16px;--table-gap:16px;--modal-padding:20px;--modal-gap:20px;--related-item-gap:8px;--component-stack-gap:16px;--group-separation-gap:24px;--section-spacing:32px;--radius-xs:4px;--radius-sm:6px;--radius-md:8px;--radius-lg:10px;--radius-pill:999px;--radius-full:9999px;--gradient-button:linear-gradient(90deg, #c41e5c -20%, #e8342a 78%, #ff6b00 144%);--gradient-button-hover:linear-gradient(40deg, #a00558 0%, #ef060f 50%, #d10334 100%);--gradient-brand:linear-gradient(135deg, #ff8500 15%, #f4310c 53%, #d10334 85%);--font-sans:"Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;--text-h1:700 40px/54px var(--font-sans);--text-h2:700 36px/52px var(--font-sans);--text-h3:700 32px/46px var(--font-sans);--text-h4:700 28px/42px var(--font-sans);--text-h5:700 24px/38px var(--font-sans);--text-h6:500 20px/32px var(--font-sans);--text-body-l:600 16px/24px var(--font-sans);--text-body:400 14px/24px var(--font-sans);--text-body-s:400 12px/20px var(--font-sans);--text-body-xs:600 10px/12px var(--font-sans);--text-body-xxs:600 8px/8px var(--font-sans);--text-btn-label-s:600 12px/16px var(--font-sans);--text-btn-label:600 14px/20px var(--font-sans);--text-display:700 44px/60px var(--font-sans);--text-p:400 14px/24px var(--font-sans);--text-p-bold:700 14px/24px var(--font-sans);--text-p-s:400 12px/20px var(--font-sans);--text-p-s-bold:700 12px/20px var(--font-sans);--text-p-xs:600 10px/12px var(--font-sans);--text-p-xxs:400 8px/8px var(--font-sans);--text-button-s:600 12px/16px var(--font-sans);--text-button-m:600 14px/20px var(--font-sans);--text-button-l:600 16px/24px var(--font-sans);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Super Admin · Create Widget</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="widgets.css">
+<script src="widgets.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.cw .cw-types{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:12px;flex:1}
+.cw .cw-type{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--container-border);border-radius:var(--radius-lg);background:var(--bg-surface);cursor:pointer;text-align:left;font-family:var(--font-sans);color:var(--fg-primary);min-height:72px;box-sizing:border-box}
+.cw .cw-type:hover{border-color:var(--primary-400)}
+.cw .cw-type.is-on{border:2px solid var(--accent-action);padding:13px}
+.cw .cw-type b{display:block;font-size:14px;line-height:20px}
+.cw .cw-type small{display:block;font-size:12px;line-height:16px;color:var(--fg-secondary)}
+.cw .cw-ico{width:40px;height:40px;flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:8px}
+.cw .cw-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cw .cw-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cw .cw-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cw .cw-radios{display:flex;gap:24px;height:40px;align-items:center}
+.cw .cw-file{display:flex;align-items:center;gap:12px;height:56px;padding-right:8px;border:1px solid var(--fg-secondary);border-radius:var(--radius-sm);overflow:hidden;background:var(--bg-surface)}
+.cw .cw-file .ntv-imgslot{width:56px;height:56px;flex:none;padding:0}
+.cw .cw-file__txt{flex:1;min-width:0;font:600 14px/20px var(--font-sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cw .cw-file__txt.is-empty{font-weight:400;color:var(--primary-400)}
+.cw .cw-color{display:flex;align-items:center;gap:8px}
+.cw .cw-color > :first-child{flex:1;min-width:0}
+.cw .cw-swatch{width:40px;height:40px;flex:none;border-radius:var(--radius-sm);border:1px solid var(--container-border);box-sizing:border-box}
+.cw .cw-hint{display:flex;align-items:center;gap:6px;margin:0;font-size:12px;line-height:16px;color:var(--info-main);font-style:italic}
+.cw .cw-err{margin:0;font-size:12px;line-height:16px;color:var(--danger-main)}
+.cw .cw-row{display:flex;align-items:center;gap:12px;font:600 14px/20px var(--font-sans)}
+.cw .cw-empty{display:flex;flex-direction:column;align-items:center;gap:12px;padding:40px 20px;border:1px dashed var(--primary-200);border-radius:var(--radius-lg);background:var(--bg-app);text-align:center}
+.cw .cw-thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.cw .cw-thumb{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/10;background:var(--primary-100)}
+.cw .cw-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.cw .cw-thumb .cw-x{position:absolute;top:6px;right:6px}
+.cw .cw-thumb span{position:absolute;left:6px;bottom:6px;font-size:11px;font-weight:700;color:#fff;background:#091635cc;border-radius:4px;padding:2px 6px}
+.cw .cw-sec{font-size:16px;line-height:24px;font-weight:700;margin:0}
+.cw .cw-sub{font-size:14px;line-height:20px;color:var(--fg-secondary);margin:0}
+.cw .cw-code textarea{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.cw .cw-sum{display:grid;grid-template-columns:160px minmax(0,1fr);row-gap:12px;column-gap:16px;margin:0;font-size:14px;line-height:20px}
+.cw .cw-sum dt{color:var(--fg-secondary)}
+.cw .cw-sum dd{margin:0;font-weight:600;word-break:break-all}
+.cw .cw-pv{position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg);overflow:hidden;background:#0b1837;color:#fff;display:flex;flex-direction:column}
+.cw .cw-pv__url{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center}
+.cw .cw-pv__url small{color:#c9ccd2;word-break:break-all}
+.cw .cw-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:0 24px 24px}
+.cw .cw-day{border-radius:8px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;font-weight:700}
+.cw .cw-live{position:absolute;top:16px;left:16px;background:var(--danger-main);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;padding:4px 8px;border-radius:4px}
+.ss{position:relative;width:100%}
+.ss__in{width:100%;height:40px;box-sizing:border-box;padding:8px 40px 8px 14px;border:1px solid var(--fg-secondary);border-radius:var(--radius-sm);background:var(--bg-surface);font:400 14px/24px var(--font-sans);color:var(--fg-primary);outline:none;text-overflow:ellipsis}
+.ss__in::placeholder{color:var(--fg-secondary);opacity:1}
+.ss__in:hover,.ss__in:focus,.ss.is-open .ss__in{border-color:var(--accent-action)}
+.ss__chev{position:absolute;right:0;top:0;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;background:transparent;color:var(--fg-secondary);cursor:pointer}
+.ss.is-open .ss__chev{color:var(--accent-action)}
+.ss__menu{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);max-height:220px;overflow-y:auto;padding:4px 0;box-sizing:border-box;background:var(--list-bg,#fff);border:1px solid var(--container-border);border-radius:var(--radius-sm);box-shadow:var(--shadow-card)}
+.ss__opt{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:40px;padding:8px 14px;border:0;background:transparent;text-align:left;font:400 14px/20px var(--font-sans);color:var(--fg-secondary);cursor:pointer}
+.ss__opt span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ss__opt small{flex:none;font-size:12px;line-height:20px;color:var(--fg-secondary)}
+.ss__opt.is-hi{background:var(--primary-050)}
+.ss__opt.is-sel{color:var(--accent-action);font-weight:600}
+.ss__none{margin:0;padding:8px 14px;font:400 14px/20px var(--font-sans);color:var(--fg-secondary)}
+.cw .cw-group{display:flex;flex-direction:column;gap:16px}
+.cw .cw-group__head{display:flex;flex-direction:column;gap:2px}
+.cw .cw-tile{display:flex;flex-direction:column;border:1px solid var(--container-border);border-radius:var(--radius-lg);overflow:hidden;background:var(--bg-surface)}
+.cw .cw-tile__img{height:132px;background:var(--primary-050);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cw .cw-tile__img img{width:100%;height:100%;object-fit:cover;display:block}
+.cw .cw-tile__ph{display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--primary-400);font-size:12px}
+.cw .cw-tile__body{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px}
+.cw .cw-tile__meta{display:flex;flex-direction:column;min-width:0}
+.cw .cw-tile__meta b{font-size:14px;line-height:20px}
+.cw .cw-tile__meta small{font-size:12px;line-height:16px;color:var(--fg-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cw .cw-tile__acts{display:flex;align-items:center;gap:8px;flex:none}
+.cw .cw-tile__size{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 14px 14px;font-size:13px;font-weight:600;color:var(--fg-secondary)}
+.cw .cw-tile--row{flex-direction:row;align-items:stretch}
+.cw .cw-tile--row .cw-tile__img{width:160px;height:auto;min-height:96px;flex:none}
+.cw .cw-tile--row .cw-tile__body{flex:1;min-width:0;flex-direction:column;align-items:flex-start;justify-content:center}
+.cw .cw-cin{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px 0 6px;box-sizing:border-box;border:1px solid var(--fg-secondary);border-radius:var(--radius-sm);background:var(--bg-surface);cursor:text}
+.cw .cw-cin:focus-within{border-color:var(--accent-action)}
+.cw .cw-cin__sw{position:relative;width:28px;height:28px;flex:none;border-radius:4px;border:1px solid var(--container-border);box-sizing:border-box;overflow:hidden;cursor:pointer}
+.cw .cw-cin__sw input{position:absolute;inset:-6px;width:calc(100% + 12px);height:calc(100% + 12px);opacity:0;cursor:pointer;border:0;padding:0}
+.cw .cw-cin__tx{flex:1;min-width:0;border:0;outline:0;background:transparent;font:400 14px/20px var(--font-sans);color:var(--fg-primary);text-transform:uppercase}
+.cw .cw-cin__pct{width:44px;border:0;border-left:1px solid var(--container-border);outline:0;background:transparent;padding-left:10px;font:400 14px/20px var(--font-sans);color:var(--fg-primary);text-align:right}
+.cw .cw-cin__unit{font-size:14px;color:var(--fg-secondary)}
+.cw .cw-f{display:flex;flex-direction:column;min-width:0}
+.cw .cw-f .dv-field{margin:0}
+.cw .cw-codearea{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;min-height:280px}
+.cw .cw-f .ss,.cw .cw-f .ntv-select{width:100%}
+.cw .cw-ov{position:fixed;inset:0;z-index:300;background:rgba(9,22,53,.45);display:flex;align-items:center;justify-content:center}
+</style>
+</helmet>
+<div class="cw" style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #fafafa; color: #091635; font-family: Nunito, system-ui, sans-serif">
+<div class="pg-widgets" style="display: contents"><div class="ntv-root" style="height: 1080px; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)">
+<div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="content" active-item="Widgets"></x-import></div>
+<div class="dv-scroll" style="flex: 1; min-height: 0; overflow-y: auto">
+<main class="dv-main" style="display: flex; flex-direction: column; gap: 20px; padding: 20px; box-sizing: border-box">
+<x-import component-from-global-scope="DV2.C.Breadcrumbs" items="{{ crumbs }}"></x-import>
+<div class="dv-between dv-page-head" style="height: 40px"><h1 class="dv-h1">Create Widget</h1></div>
+<section class="dv-card" aria-label="Progress"><x-import component-from-global-scope="DV2.C.Stepper" steps="{{ steps }}" current="{{ step }}" css="{{ full }}"></x-import></section>
+
+<sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; gap: 20px; align-items: stretch">
+<section class="dv-card" style="flex: 999 1 900px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div><h2 class="dv-h3">Feed Type</h2><p class="dv-sub">Choose what this widget shows on screen.</p></div>
+<div class="cw-types" role="radiogroup" aria-label="Feed type">
+<sc-for list="{{ types }}" as="ty" hint-placeholder-count="9">
+<button type="button" role="radio" aria-checked="{{ ty.checked }}" class="{{ ty.cls }}" onClick="{{ ty.pick }}"><span class="cw-ico" style="{{ ty.tile }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ ty.icon }}" size="{{ i18 }}"></x-import></span><span><b>{{ ty.name }}</b><small>{{ ty.desc }}</small></span></button>
+</sc-for>
+</div>
+</section>
+<section class="dv-card" style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div><h2 class="dv-h3">Feed Details</h2><p class="dv-sub">Name the feed and choose the dealer it belongs to.</p></div>
+<label class="cw-f"><span class="dv-label">Feed Title *</span><input class="dv-field" placeholder="Ex. F.054 General Weather" value="{{ title }}" onChange="{{ set.title }}" aria-label="Feed Title"></label>
+<label class="cw-f"><span class="dv-label">Feed Description</span><textarea class="dv-field" rows="{{ i2 }}" placeholder="Ex. Weather for the Odessa showroom" value="{{ desc }}" onChange="{{ set.desc }}"></textarea></label>
+<div class="cw-f"><span class="dv-label">Select Dealer Business Name *</span><div class="{{ ss.cls }}">
+<input class="ss__in" role="combobox" aria-expanded="{{ ss.expanded }}" aria-autocomplete="list" aria-label="Dealer business name" placeholder="Enter Dealer Business Name" autocomplete="off" value="{{ ss.text }}" onFocus="{{ ss.open }}" onClick="{{ ss.open }}" onBlur="{{ ss.close }}" onChange="{{ ss.type }}" onKeyDown="{{ ss.key }}">
+<button type="button" class="ss__chev" tabindex="-1" aria-hidden="true" onMouseDown="{{ ss.toggle }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ ss.chev }}" size="{{ i14 }}"></x-import></button>
+<sc-if value="{{ ss.isOpen }}" hint-placeholder-val="{{ false }}"><div class="ss__menu" role="listbox" aria-label="Dealers" onMouseDown="{{ ss.hold }}">
+<sc-for list="{{ ss.opts }}" as="o" hint-placeholder-count="5"><button type="button" role="option" tabindex="-1" aria-selected="{{ o.sel }}" class="{{ o.cls }}" onMouseEnter="{{ o.hi }}" onClick="{{ o.pick }}"><span>{{ o.name }}</span><small>{{ o.meta }}</small></button></sc-for>
+<sc-if value="{{ ss.none }}" hint-placeholder-val="{{ false }}"><p class="ss__none">No dealers found</p></sc-if>
+</div></sc-if>
+</div></div>
+</section>
+</div>
+</sc-if>
+
+<sc-if value="{{ s2or3 }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; gap: 20px; align-items: flex-start">
+<div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+
+<sc-if value="{{ s2 }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ hasSrc }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">{{ srcLabel }}</h2><p class="dv-sub">{{ srcHelp }}</p></div>
+<div class="cw-radios">
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-src" label="{{ srcGenLabel }}" checked="{{ isGen }}" on-change="{{ srcGen }}"></x-import>
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-src" label="Existing Feed URL" checked="{{ isExt }}" on-change="{{ srcExt }}"></x-import>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ f.url }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">{{ s2Title }}</h2><p class="dv-sub">{{ s2Sub }}</p></div>
+<label class="cw-f"><span class="dv-label">Feed URL *</span><input class="dv-field" placeholder="{{ urlPh }}" value="{{ url }}" onChange="{{ set.url }}" aria-label="Feed URL"><sc-if value="{{ urlBad }}" hint-placeholder-val="{{ false }}"><span class="cw-err">Enter a full URL that starts with https://</span></sc-if></label>
+</section>
+</sc-if>
+
+<sc-if value="{{ f.weather }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Location</h2><p class="dv-sub">Where the forecast comes from and how temperatures are shown.</p></div>
+<div class="cw-grid3">
+<div class="cw-f"><span class="dv-label">Region</span><div class="cw-radios">
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-region" label="United States" checked="{{ wx.isUs }}" on-change="{{ wx.us }}"></x-import>
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-region" label="Canada" checked="{{ wx.isCa }}" on-change="{{ wx.ca }}"></x-import>
+</div></div>
+<div class="cw-f"><span class="dv-label">Unit</span><div class="cw-radios">
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-unit" label="°F" checked="{{ wx.isF }}" on-change="{{ wx.f }}"></x-import>
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-unit" label="°C" checked="{{ wx.isC }}" on-change="{{ wx.c }}"></x-import>
+</div></div>
+<label class="cw-f"><span class="dv-label">Zip Code *</span><input class="dv-field" placeholder="Ex. 79701" value="{{ v.zip }}" onChange="{{ set.zip }}" aria-label="Zip Code"></label>
+</div>
+<sc-if value="{{ wx.isCa }}" hint-placeholder-val="{{ false }}">
+<p class="cw-hint"><x-import component-from-global-scope="DV2.C.Icon" name="circle-info" size="{{ i14 }}"></x-import>Search Location, Latitude and Longitude are available only for Canadian feed generation.</p>
+<div class="cw-grid3">
+<label class="cw-f"><span class="dv-label">Search Location</span><input class="dv-field" placeholder="Ex. Toronto, ON" value="{{ v.location }}" onChange="{{ set.location }}" aria-label="Search Location"></label>
+<label class="cw-f"><span class="dv-label">Latitude</span><input class="dv-field" placeholder="Ex. 43.6532" value="{{ v.lat }}" onChange="{{ set.lat }}" aria-label="Latitude"></label>
+<label class="cw-f"><span class="dv-label">Longitude</span><input class="dv-field" placeholder="Ex. -79.3832" value="{{ v.lng }}" onChange="{{ set.lng }}" aria-label="Longitude"></label>
+</div>
+</sc-if>
+</section>
+
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Images</h2><p class="dv-sub">Background fills the whole widget. Header and footer sit above and below the forecast.</p></div>
+<div class="cw-grid3">
+<sc-for list="{{ wxFiles }}" as="fi" hint-placeholder-count="3">
+<div class="cw-tile">
+<div class="cw-tile__img">
+<sc-if value="{{ fi.has }}" hint-placeholder-val="{{ false }}"><img src="{{ fi.src }}" alt=""></sc-if>
+<sc-if value="{{ fi.none }}" hint-placeholder-val="{{ true }}"><span class="cw-tile__ph"><x-import component-from-global-scope="DV2.C.Icon" name="image" size="{{ i28 }}"></x-import><small>No image</small></span></sc-if>
+</div>
+<div class="cw-tile__body">
+<div class="cw-tile__meta"><b>{{ fi.label }}</b><small>{{ fi.name }}</small></div>
+<div class="cw-tile__acts">
+<sc-if value="{{ fi.has }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.IconButton" icon="trash" label="{{ fi.removeLabel }}" variant="secondary" size="m" on-click="{{ fi.clear }}"></x-import></sc-if>
+<x-import component-from-global-scope="DV2.C.Button" variant="secondary" tone="neutral" size="m" icon-right="upload" on-click="{{ fi.pick }}">{{ fi.btn }}</x-import>
+</div>
+</div>
+<sc-if value="{{ fi.hasSize }}" hint-placeholder-val="{{ false }}">
+<div class="cw-tile__size"><span>Height (px)</span><input class="dv-field" type="number" value="{{ fi.size }}" onChange="{{ fi.setSize }}" style="width: 120px" aria-label="{{ fi.sizeLabel }}"></div>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Forecast Style</h2><p class="dv-sub">How the daily forecast boxes look.</p></div>
+<div class="cw-grid4">
+<div class="cw-f"><span class="dv-label">Days to Display</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ dayOpts }}" value="{{ v.days }}" on-change="{{ set.days }}" css="{{ full }}"></x-import></div>
+<div class="cw-f"><span class="dv-label">Font Family</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ fonts }}" value="{{ v.font }}" on-change="{{ set.font }}" css="{{ full }}"></x-import></div>
+<div class="cw-f"><span class="dv-label">Box Background Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.box }}"><input type="color" aria-label="Pick box background color" value="{{ cv.boxColor }}" onChange="{{ set.boxColor }}"></span><input class="cw-cin__tx" aria-label="Box background color" value="{{ v.boxColor }}" onChange="{{ set.boxColor }}"></label></div>
+<div class="cw-f"><span class="dv-label">Days Font Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.days }}"><input type="color" aria-label="Pick days font color" value="{{ cv.daysColor }}" onChange="{{ set.daysColor }}"></span><input class="cw-cin__tx" aria-label="Days font color" value="{{ v.daysColor }}" onChange="{{ set.daysColor }}"></label></div>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ f.news }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Feed Source</h2><p class="dv-sub">Headlines are pulled from this RSS feed and shown one at a time.</p></div>
+<label class="cw-f"><span class="dv-label">RSS Feed URL *</span><input class="dv-field" placeholder="https://example.com/feed.xml" value="{{ v.rss }}" onChange="{{ set.rss }}" aria-label="RSS Feed URL"><sc-if value="{{ rssBad }}" hint-placeholder-val="{{ false }}"><span class="cw-err">Enter a full URL that starts with https://</span></sc-if></label>
+<div class="cw-grid3">
+<label class="cw-f"><span class="dv-label">Results</span><input class="dv-field" type="number" value="{{ v.results }}" onChange="{{ set.results }}" aria-label="Results"></label>
+<label class="cw-f"><span class="dv-label">Transition Time (seconds)</span><input class="dv-field" type="number" value="{{ v.trans }}" onChange="{{ set.trans }}" aria-label="Transition Time"></label>
+<label class="cw-f"><span class="dv-label">Loop Cycle</span><input class="dv-field" type="number" value="{{ v.loop }}" onChange="{{ set.loop }}" aria-label="Loop Cycle"></label>
+</div>
+</section>
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Appearance</h2><p class="dv-sub">Background, text and position of the headline.</p></div>
+<div class="cw-grid2">
+<div class="cw-tile cw-tile--row">
+<div class="cw-tile__img">
+<sc-if value="{{ nsFile.has }}" hint-placeholder-val="{{ false }}"><img src="{{ nsFile.src }}" alt=""></sc-if>
+<sc-if value="{{ nsFile.none }}" hint-placeholder-val="{{ true }}"><span class="cw-tile__ph"><x-import component-from-global-scope="DV2.C.Icon" name="image" size="{{ i28 }}"></x-import></span></sc-if>
+</div>
+<div class="cw-tile__body"><div class="cw-tile__meta"><b>Background Image</b><small>{{ nsFile.name }}</small></div>
+<div class="cw-tile__acts"><sc-if value="{{ nsFile.has }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.IconButton" icon="trash" label="Remove Background Image" variant="secondary" size="m" on-click="{{ nsFile.clear }}"></x-import></sc-if><x-import component-from-global-scope="DV2.C.Button" variant="secondary" tone="neutral" size="m" icon-right="upload" on-click="{{ nsFile.pick }}">{{ nsFile.btn }}</x-import></div></div>
+</div>
+<div class="cw-grid2" style="align-content: start">
+<div class="cw-f"><span class="dv-label">Background Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.nBg }}"><input type="color" aria-label="Pick background color" value="{{ cv.nBg }}" onChange="{{ set.nBg }}"></span><input class="cw-cin__tx" aria-label="Background color" value="{{ v.nBg }}" onChange="{{ set.nBg }}"></label></div>
+<div class="cw-f"><span class="dv-label">Font Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.nFont }}"><input type="color" aria-label="Pick font color" value="{{ cv.nFont }}" onChange="{{ set.nFont }}"></span><input class="cw-cin__tx" aria-label="Font color" value="{{ v.nFont }}" onChange="{{ set.nFont }}"></label></div>
+</div>
+</div>
+<div class="cw-grid3">
+<label class="cw-f"><span class="dv-label">Font Size</span><input class="dv-field" type="number" value="{{ v.nSize }}" onChange="{{ set.nSize }}" aria-label="Font Size"></label>
+<label class="cw-f"><span class="dv-label">Offset Left (px)</span><input class="dv-field" type="number" value="{{ v.offL }}" onChange="{{ set.offL }}" aria-label="Offset Left"></label>
+<label class="cw-f"><span class="dv-label">Offset Top (px)</span><input class="dv-field" type="number" value="{{ v.offT }}" onChange="{{ set.offT }}" aria-label="Offset Top"></label>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ f.slide }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Slide Feed Global Settings</h2><p class="dv-sub">Applies to every slide in this feed.</p></div>
+<div class="cw-grid2">
+<div class="cw-tile cw-tile--row">
+<div class="cw-tile__img">
+<sc-if value="{{ slFile.has }}" hint-placeholder-val="{{ false }}"><img src="{{ slFile.src }}" alt=""></sc-if>
+<sc-if value="{{ slFile.none }}" hint-placeholder-val="{{ true }}"><span class="cw-tile__ph"><x-import component-from-global-scope="DV2.C.Icon" name="image" size="{{ i28 }}"></x-import></span></sc-if>
+</div>
+<div class="cw-tile__body"><div class="cw-tile__meta"><b>Banner Image</b><small>{{ slFile.name }}</small></div>
+<div class="cw-tile__acts"><sc-if value="{{ slFile.has }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.IconButton" icon="trash" label="Remove Banner Image" variant="secondary" size="m" on-click="{{ slFile.clear }}"></x-import></sc-if><x-import component-from-global-scope="DV2.C.Button" variant="secondary" tone="neutral" size="m" icon-right="upload" on-click="{{ slFile.pick }}">{{ slFile.btn }}</x-import></div></div>
+</div>
+<div class="cw-grid2" style="align-content: start">
+<div class="cw-f"><span class="dv-label">Font Family</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ fonts }}" value="{{ v.sFont }}" on-change="{{ set.sFont }}" css="{{ full }}"></x-import></div>
+<div class="cw-f"><span class="dv-label">Text Alignment</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ aligns }}" value="{{ v.align }}" on-change="{{ set.align }}" css="{{ full }}"></x-import></div>
+</div>
+</div>
+<div class="cw-grid4">
+<div class="cw-f"><span class="dv-label">Headline Background</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.hlBg }}"><input type="color" aria-label="Pick headline background color" value="{{ cv.hlBg }}" onChange="{{ set.hlBg }}"></span><input class="cw-cin__tx" aria-label="Headline background color" value="{{ v.hlBg }}" onChange="{{ set.hlBg }}"></label></div>
+<div class="cw-f"><span class="dv-label">Headline Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.hlColor }}"><input type="color" aria-label="Pick headline color" value="{{ cv.hlColor }}" onChange="{{ set.hlColor }}"></span><input class="cw-cin__tx" aria-label="Headline color" value="{{ v.hlColor }}" onChange="{{ set.hlColor }}"></label></div>
+<div class="cw-f"><span class="dv-label">Font Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.sColor }}"><input type="color" aria-label="Pick font color" value="{{ cv.sColor }}" onChange="{{ set.sColor }}"></span><input class="cw-cin__tx" aria-label="Font color" value="{{ v.sColor }}" onChange="{{ set.sColor }}"></label></div>
+<div class="cw-f"><span class="dv-label">Overlay and Transparency</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.overlay }}"><input type="color" aria-label="Pick overlay color" value="{{ cv.overlay }}" onChange="{{ set.overlay }}"></span><input class="cw-cin__tx" aria-label="Overlay color" value="{{ v.overlay }}" onChange="{{ set.overlay }}"><input class="cw-cin__pct" type="number" min="0" max="100" aria-label="Overlay transparency percent" value="{{ v.opacity }}" onChange="{{ set.opacity }}"><span class="cw-cin__unit">%</span></label></div>
+</div>
+<div class="cw-row"><x-import component-from-global-scope="DV2.C.Switch" checked="{{ v.anim }}" on-change="{{ set.anim }}" label="Slide Image Animation"></x-import><span>Slide Image Animation</span></div>
+</section>
+<section class="dv-card cw-group">
+<div class="dv-between"><div class="cw-group__head"><h2 class="dv-h3">Slides</h2><p class="dv-sub">{{ slideCount }}</p></div><sc-if value="{{ hasSlides }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="secondary" tone="neutral" size="xl" icon-right="image-circle-plus" on-click="{{ addImages }}">Add Images</x-import></sc-if></div>
+<sc-if value="{{ noSlides }}" hint-placeholder-val="{{ true }}">
+<div class="cw-empty"><b style="font-size: 16px">Add images to get started.</b><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="image-circle-plus" on-click="{{ addImages }}">Add Images</x-import></div>
+</sc-if>
+<sc-if value="{{ hasSlides }}" hint-placeholder-val="{{ false }}">
+<div class="cw-thumbs">
+<sc-for list="{{ slides }}" as="sl" hint-placeholder-count="3"><div class="cw-thumb"><img src="{{ sl.src }}" alt="{{ sl.name }}"><span>{{ sl.n }}</span><div class="cw-x"><x-import component-from-global-scope="DV2.C.IconButton" icon="x" label="{{ sl.label }}" variant="danger" size="s" on-click="{{ sl.remove }}"></x-import></div></div></sc-for>
+</div>
+</sc-if>
+</section>
+</sc-if>
+
+<sc-if value="{{ f.asset }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">{{ s2Title }}</h2><p class="dv-sub">{{ s2Sub }}</p></div>
+<div class="cw-grid2">
+<div class="cw-tile cw-tile--row">
+<div class="cw-tile__img">
+<sc-if value="{{ asFile.has }}" hint-placeholder-val="{{ false }}"><img src="{{ asFile.src }}" alt=""></sc-if>
+<sc-if value="{{ asFile.none }}" hint-placeholder-val="{{ true }}"><span class="cw-tile__ph"><x-import component-from-global-scope="DV2.C.Icon" name="{{ asFile.icon }}" size="{{ i28 }}"></x-import></span></sc-if>
+</div>
+<div class="cw-tile__body"><div class="cw-tile__meta"><b>{{ assetLabel }}</b><small>{{ asFile.name }}</small></div>
+<div class="cw-tile__acts"><sc-if value="{{ asFile.has }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.IconButton" icon="trash" label="Remove file" variant="secondary" size="m" on-click="{{ asFile.clear }}"></x-import></sc-if><x-import component-from-global-scope="DV2.C.Button" variant="secondary" tone="neutral" size="m" icon-right="folder" on-click="{{ asFile.pick }}">{{ asFile.btn }}</x-import></div></div>
+</div>
+<div class="cw-f"><span class="dv-label">Fit</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ fits }}" value="{{ v.fit }}" on-change="{{ set.fit }}" css="{{ full }}"></x-import></div>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ f.script }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Script</h2><p class="dv-sub">Add the code that will run in the screen zone.</p></div>
+<label class="cw-f"><span class="dv-label">HTML, CSS and JavaScript *</span><textarea class="dv-field cw-codearea" rows="{{ i12 }}" value="{{ v.code }}" onChange="{{ set.code }}"></textarea></label>
+<p class="cw-hint" style="color: #b45309"><x-import component-from-global-scope="DV2.C.Icon" name="triangle-exclamation" size="{{ i14 }}"></x-import>Scripts run on the dealer's screens. Only add code from a trusted source.</p>
+</section>
+</sc-if>
+</sc-if>
+
+<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Feed Summary</h2><p class="dv-sub">Check the details before saving.</p></div>
+<dl class="cw-sum">
+<sc-for list="{{ summary }}" as="r" hint-placeholder-count="6"><dt>{{ r.k }}</dt><dd>{{ r.v }}</dd></sc-for>
+</dl>
+</section>
+</sc-if>
+</div>
+
+<section class="dv-card cw-group" style="flex: none; width: 640px; position: sticky; top: 0">
+<div class="cw-group__head"><h2 class="dv-h3">Live Preview</h2><p class="dv-sub">Updates as you change the settings.</p></div>
+<div class="cw-pv" style="{{ pvStyle }}">
+<sc-if value="{{ pv.wx }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ pvHdr.has }}" hint-placeholder-val="{{ false }}"><img src="{{ pvHdr.src }}" alt="" style="{{ pvHdr.style }}"></sc-if>
+<div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between">
+<div style="padding: 16px 20px 0; display: flex; justify-content: space-between; align-items: center"><b style="font-size: 20px">{{ pvTitle }}</b><span style="font-size: 14px">{{ pvPlace }}</span></div>
+<div style="padding: 0 20px; display: flex; align-items: baseline; gap: 10px"><b style="font-size: 64px; line-height: 1">{{ pvTemp }}</b><span style="font-size: 16px">Partly Cloudy</span></div>
+<div class="cw-days"><sc-for list="{{ pvDays }}" as="dy" hint-placeholder-count="4"><div class="cw-day" style="{{ dy.style }}"><span>{{ dy.d }}</span><x-import component-from-global-scope="DV2.C.Icon" name="cloud" size="{{ i18 }}"></x-import><span>{{ dy.t }}</span></div></sc-for></div>
+</div>
+<sc-if value="{{ pvFtr.has }}" hint-placeholder-val="{{ false }}"><img src="{{ pvFtr.src }}" alt="" style="{{ pvFtr.style }}"></sc-if>
+</sc-if>
+<sc-if value="{{ pv.news }}" hint-placeholder-val="{{ false }}">
+<div style="{{ pvNewsStyle }}"><b style="display: block; margin-bottom: 8px">{{ pvHeadline }}</b><span style="display: block; font-size: 0.5em">{{ pvNewsMeta }}</span></div>
+</sc-if>
+<sc-if value="{{ pv.slide }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ pvHasSlide }}" hint-placeholder-val="{{ false }}"><img src="{{ pvSlide }}" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"></sc-if>
+<div style="{{ pvOverlay }}"></div>
+<div style="{{ pvSlideText }}"><span style="{{ pvHlStyle }}">Fall Sales Event</span><p style="margin: 8px 0 0; font-size: 14px">Up to 20% off selected models this weekend.</p></div>
+</sc-if>
+<sc-if value="{{ pv.asset }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ asFile.has }}" hint-placeholder-val="{{ false }}"><img src="{{ asFile.src }}" alt="" style="{{ pvAssetStyle }}"></sc-if>
+<sc-if value="{{ asFile.none }}" hint-placeholder-val="{{ true }}"><div class="cw-pv__url"><x-import component-from-global-scope="DV2.C.Icon" name="{{ asFile.icon }}" size="{{ i48 }}"></x-import><small>Pick a file to preview it here.</small></div></sc-if>
+</sc-if>
+<sc-if value="{{ pv.url }}" hint-placeholder-val="{{ false }}">
+<sc-if value="{{ pv.isLive }}" hint-placeholder-val="{{ false }}"><span class="cw-live">LIVE</span></sc-if>
+<div class="cw-pv__url"><x-import component-from-global-scope="DV2.C.Icon" name="globe-www" size="{{ i48 }}"></x-import><b style="font-size: 18px">{{ pvTitle }}</b><small>{{ pvLoads }}</small></div>
+</sc-if>
+<sc-if value="{{ pv.script }}" hint-placeholder-val="{{ false }}">
+<div class="cw-pv__url"><x-import component-from-global-scope="DV2.C.Icon" name="code" size="{{ i48 }}"></x-import><b style="font-size: 18px">{{ pvTitle }}</b><small>Custom script runs here on the screen.</small></div>
+</sc-if>
+</div>
+</section>
+</div>
+</sc-if>
+
+<div style="display: flex; justify-content: flex-end; gap: 12px">
+<sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}"><a href="Admin-Widgets.dc.html" class="ntv-btn ntv-btn--primary ntv-btn--neutral ntv-btn--xl" style="min-width: 100px; text-decoration: none; color: var(--primary-main)">Cancel</a></sc-if>
+<sc-if value="{{ notS1 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" on-click="{{ back }}" css="{{ w100 }}">Back</x-import></sc-if>
+<sc-if value="{{ notS3 }}" hint-placeholder-val="{{ true }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="arrow-right-long" disabled="{{ blocked }}" on-click="{{ next }}" css="{{ w100 }}">Next</x-import></sc-if>
+<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" on-click="{{ save }}">Save Widget</x-import></sc-if>
+</div>
+</main>
+</div>
+</div></div>
+
+<sc-if value="{{ done }}" hint-placeholder-val="{{ false }}">
+<div class="cw-ov">
+<x-import component-from-global-scope="DV2.C.StatusModal" status="success" title="Widget Created" width="{{ w460 }}" actions="{{ doneActions }}">{{ doneText }}</x-import>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = this.fresh();
+  }
+  fresh() {
+    return {
+      step: 0, type: '', src: 'gen', title: '', desc: '', dealer: '', url: '', done: false, dq: null, dOpen: false, dHi: 0,
+      v: {
+        region: 'US', unit: 'F', location: '', lat: '', lng: '',
+        bgImg: 'images/vast-empty-mountain.jpg', hdrImg: '', ftrImg: '',
+        boxColor: '#FFFFFF', daysColor: '#000000', font: 'Helvetica',
+        hdrSize: '500', ftrSize: '500', days: '4', zip: '',
+        nBgImg: '', nBg: '#768FB4', nFont: '#000000', nSize: '44', offL: '10', offT: '23',
+        rss: '', results: '3', trans: '8', loop: '9',
+        banner: '', sFont: 'Helvetica', align: 'Left', hlBg: '#D10334', hlColor: '#FFFFFF',
+        overlay: '#091635', opacity: '40', sColor: '#FFFFFF', anim: true,
+        asset: '', fit: 'Fill screen',
+        code: '<div class="hello">Hello from NTV360</div>\n<style>\n  .hello { font: 700 64px sans-serif; color: #fff; }\n</style>'
+      },
+      slides: []
+    };
+  }
+  renderVals() {
+    const s = this.state, v = s.v, t = s.type;
+    const React = window.React;
+    const up = (patch) => this.setState({ v: Object.assign({}, this.state.v, patch) });
+    const val = (e) => (e && e.target ? e.target.value : e);
+    const top = ['title', 'desc', 'dealer', 'url'];
+    const set = {};
+    top.concat(Object.keys(v)).forEach((k) => {
+      set[k] = top.indexOf(k) !== -1 ? (e) => this.setState({ [k]: val(e) }) : (e) => up({ [k]: val(e) });
+    });
+    const defs = [
+      ['weather', 'Weather', 'Generated forecast or an existing weather screen', 'cloud', '#17AAA3'],
+      ['rss', 'RSS', 'Headlines from any RSS or Atom feed', 'rss', '#FF7900'],
+      ['news', 'News', 'Current news display or an existing news screen', 'newspaper', '#0866C2'],
+      ['live', 'Live Stream', 'Play a live stream from a URL', 'video', '#E73535'],
+      ['slide', 'Slide', 'Rotating images with headlines', 'presentation-screen', '#6855D9'],
+      ['filler', 'Filler', 'Default content from a shared folder or URL', 'rectangle-history', '#586176'],
+      ['image', 'Image Asset', 'A single image from the Media Library', 'image', '#17AAA3'],
+      ['video', 'Video Asset', 'A single video from the Media Library', 'film', '#FF7900'],
+      ['script', 'Script', 'Custom HTML, CSS and JavaScript', 'code', '#091635']
+    ];
+    const names = {};
+    defs.forEach((d) => { names[d[0]] = d[1]; });
+    const types = defs.map((d) => ({
+      name: d[1], desc: d[2], icon: d[3],
+      tile: 'background: color-mix(in srgb, ' + d[4] + ' 12%, white); color: ' + d[4],
+      checked: t === d[0] ? 'true' : 'false',
+      cls: 'cw-type' + (t === d[0] ? ' is-on' : ''),
+      pick: () => this.setState(this.state.type === d[0] ? {} : { type: d[0], src: 'gen' })
+    }));
+    const hasSrc = t === 'weather' || t === 'news';
+    const ext = hasSrc && s.src === 'ext';
+    const mode = !t ? '' : ext ? 'url' : (t === 'live' || t === 'filler') ? 'url' : t === 'weather' ? 'weather' : (t === 'news' || t === 'rss') ? 'news' : t === 'slide' ? 'slide' : (t === 'image' || t === 'video') ? 'asset' : 'script';
+    const isUrl = (u) => /^https?:\/\/\S+\.\S+/.test((u || '').trim());
+    const urlBad = !!s.url.trim() && !isUrl(s.url);
+    const rssBad = !!v.rss.trim() && !isUrl(v.rss);
+    const dn = parseInt(v.days, 10);
+    const daysBad = !(dn >= 1 && dn <= 5);
+    const ok1 = !!t && !!s.title.trim() && !!s.dealer;
+    const ok2 = mode === 'url' ? isUrl(s.url)
+      : mode === 'weather' ? !!v.zip.trim() && !daysBad
+      : mode === 'news' ? isUrl(v.rss)
+      : mode === 'slide' ? s.slides.length > 0
+      : mode === 'asset' ? !!v.asset
+      : mode === 'script' ? !!v.code.trim() : false;
+    const blocked = s.step === 0 ? !ok1 : !ok2;
+    const dealerList = [['d1', 'Ibanez Lighting Inc.', '001-IBNLI'], ['d2', '483-Sunset Park Miami', 'JSD-DLR'], ['d3', 'Waffle Inc.', 'DRK-PSY'], ['d4', 'Bebedor Inc.', 'YNKN-BRGR'], ['d5', 'Yunken Burger', 'RNLD'], ['d6', 'Subway Surfer', '487-FL'], ['d7', 'Heartstarter', 'NN-HS'], ['d8', 'Seraph Skin', 'SERAPH']].map((d) => ({ id: d[0], name: d[1], meta: d[2] }));
+    const picked = dealerList.filter((d) => d.id === s.dealer)[0];
+    const dealerName = picked ? picked.name + ' (' + picked.meta + ')' : '';
+    const q = (s.dq || '').trim().toLowerCase();
+    const matches = dealerList.filter((d) => !q || (d.name + ' ' + d.meta).toLowerCase().indexOf(q) !== -1);
+    const openDd = () => { if (!this.state.dOpen) this.setState({ dOpen: true, dHi: Math.max(0, dealerList.indexOf(picked)) }); };
+    const closeDd = () => this.setState({ dOpen: false, dq: null });
+    const choose = (d) => this.setState({ dealer: d.id, dOpen: false, dq: null });
+    const ss = {
+      cls: 'ss' + (s.dOpen ? ' is-open' : ''), expanded: s.dOpen ? 'true' : 'false', isOpen: s.dOpen,
+      text: s.dOpen && s.dq !== null ? s.dq : (picked ? picked.name : (s.dq || '')),
+      chev: s.dOpen ? 'angle-up' : 'angle-down', none: matches.length === 0,
+      open: openDd, close: closeDd,
+      type: (e) => this.setState({ dq: e.target.value, dHi: 0, dOpen: true, dealer: '' }),
+      toggle: (e) => { e.preventDefault(); if (this.state.dOpen) closeDd(); else { const inp = e.currentTarget.parentNode.querySelector('input'); if (inp) inp.focus(); openDd(); } },
+      hold: (e) => e.preventDefault(),
+      key: (e) => {
+        const hi = this.state.dHi;
+        if (e.key === 'ArrowDown') { e.preventDefault(); if (!this.state.dOpen) openDd(); else this.setState({ dHi: Math.min(matches.length - 1, hi + 1) }); }
+        if (e.key === 'ArrowUp') { e.preventDefault(); this.setState({ dHi: Math.max(0, hi - 1) }); }
+        if (e.key === 'Enter' && this.state.dOpen) { e.preventDefault(); if (matches[hi]) choose(matches[hi]); }
+        if (e.key === 'Escape' && this.state.dOpen) { e.stopPropagation(); closeDd(); }
+      },
+      opts: matches.map((d, i) => ({ name: d.name, meta: d.meta, sel: d.id === s.dealer ? 'true' : 'false', cls: 'ss__opt' + (i === s.dHi ? ' is-hi' : '') + (d.id === s.dealer ? ' is-sel' : ''), hi: () => this.setState({ dHi: i }), pick: () => choose(d) }))
+    };
+    const base = (p) => (p || '').split('/').pop();
+    const fileField = (label, key, sample, sizeKey) => ({
+      label, has: !!v[key], none: !v[key], src: v[key] || undefined, btn: v[key] ? 'Replace' : 'Upload',
+      hasSize: !!sizeKey, size: sizeKey ? v[sizeKey] : '', sizeLabel: label + ' height in pixels', setSize: sizeKey ? (e) => up({ [sizeKey]: val(e) }) : null,
+      name: v[key] ? base(v[key]) : 'No file chosen',
+      txtCls: 'cw-file__txt' + (v[key] ? '' : ' is-empty'),
+      removeLabel: 'Remove ' + label, pickLabel: 'Choose ' + label,
+      pick: () => up({ [key]: sample }), clear: () => up({ [key]: '' })
+    });
+    const lib = ['images/sample/comet-meadow.jpg', 'images/sample/starlit-river.jpg', 'images/sample/moonlight-garden.jpg', 'images/sample/telescope.jpg', 'images/sample/jungle-colors.jpg', 'images/sample/cosmic-pond.jpg'];
+    const isVideo = t === 'video';
+    const asFile = {
+      has: !!v.asset, none: !v.asset, src: v.asset || undefined, btn: v.asset ? 'Change' : 'Choose from Library', icon: isVideo ? 'film' : 'image',
+      name: v.asset ? (isVideo ? base(v.asset).replace('.jpg', '.mp4') : base(v.asset)) : 'No file chosen',
+      txtCls: 'cw-file__txt' + (v.asset ? '' : ' is-empty'),
+      pick: () => up({ asset: isVideo ? 'images/sample/beyond-the-blue.jpg' : 'images/sample/vintage-tea-set.jpg' }), clear: () => up({ asset: '' })
+    };
+    const srcLine = hasSrc ? (ext ? 'Existing Feed URL' : (t === 'weather' ? 'Generated Weather Feed' : 'Generated News Feed')) : '';
+    const step2 = {
+      url: ['Feed URL', t === 'live' ? 'Paste the URL of the live stream.' : t === 'filler' ? 'Paste the URL of the folder or page that holds the filler content, such as a Google Drive folder.' : 'Paste the URL of the feed that was already built in another system.'],
+      weather: ['Weather Feed Content', 'A generated feed that displays today’s weather and the coming days.'],
+      news: ['News Feed Content', 'Headlines are pulled from the RSS feed and shown one at a time.'],
+      slide: ['Slide Feed Content', 'Set the look for every slide, then add the images.'],
+      asset: [isVideo ? 'Video Asset' : 'Image Asset', 'Pick the file from the Media Library.'],
+      script: ['Script', 'Add the code that will run in the screen zone.']
+    }[mode] || ['', ''];
+    const unit = v.unit === 'F' ? '°F' : '°C';
+    const temps = v.unit === 'F' ? [72, 75, 68, 66, 70] : [22, 24, 20, 19, 21];
+    const nDays = daysBad ? 4 : dn;
+    const summary = [
+      { k: 'Feed Type', v: names[t] || '—' },
+      hasSrc ? { k: 'Source', v: srcLine } : null,
+      { k: 'Feed Title', v: s.title || '—' },
+      { k: 'Description', v: s.desc || '—' },
+      { k: 'Dealer', v: dealerName || '—' },
+      mode === 'url' ? { k: 'Feed URL', v: s.url } : null,
+      mode === 'weather' ? { k: 'Region / Unit', v: (v.region === 'US' ? 'United States' : 'Canada') + ' · ' + unit } : null,
+      mode === 'weather' ? { k: 'Zip Code', v: v.zip } : null,
+      mode === 'weather' ? { k: 'Days to Display', v: String(nDays) } : null,
+      mode === 'news' ? { k: 'RSS Feed URL', v: v.rss } : null,
+      mode === 'news' ? { k: 'Results / Timing', v: v.results + ' results · ' + v.trans + ' s transition · loop ' + v.loop } : null,
+      mode === 'slide' ? { k: 'Slides', v: s.slides.length + ' image(s) · animation ' + (v.anim ? 'on' : 'off') } : null,
+      mode === 'asset' ? { k: 'File', v: asFile.name + ' · ' + v.fit } : null,
+      mode === 'script' ? { k: 'Script', v: v.code.split('\n').length + ' line(s)' } : null
+    ].filter(Boolean);
+    let pvStyle = 'background: #0b1837';
+    if (mode === 'weather' && v.bgImg) pvStyle = 'background: #0b1837 url(' + v.bgImg + ') center/cover';
+    if (mode === 'news') pvStyle = v.nBgImg ? 'background: ' + v.nBg + ' url(' + v.nBgImg + ') center/cover' : 'background: ' + v.nBg;
+    const ov = parseInt(v.opacity, 10);
+    const ovHex = Math.round(Math.max(0, Math.min(100, isNaN(ov) ? 40 : ov)) * 2.55).toString(16).padStart(2, '0');
+    const swatch = (c) => 'background: ' + c;
+    const hex = (c) => (/^#[0-9a-fA-F]{6}$/.test(c || '') ? c.toLowerCase() : '#000000');
+    const again = () => this.setState(this.fresh());
+    const goList = () => { const a = document.querySelector('a[href="Admin-Widgets.dc.html"]'); if (a) a.click(); else this.setState({ done: false }); };
+    const C = window.DV2 && window.DV2.C;
+    const doneActions = C && React ? [
+      React.createElement(C.Button, { key: 'a', variant: 'primary', tone: 'neutral', size: 'xl', onClick: again }, 'Create Another'),
+      React.createElement(C.Button, { key: 'b', variant: 'primary', size: 'xl', onClick: goList }, 'Back to Widgets')
+    ] : null;
+    return {
+      i2: 2, i4: 4, i12: 12, i14: 14, i18: 18, i28: 28, i48: 48, w460: 460,
+      full: { width: '100%' }, w120: { width: '120px' }, s2or3: s.step >= 1,
+      dayOpts: ['1', '2', '3', '4', '5'],
+      cv: { boxColor: hex(v.boxColor), daysColor: hex(v.daysColor), nBg: hex(v.nBg), nFont: hex(v.nFont), hlBg: hex(v.hlBg), hlColor: hex(v.hlColor), sColor: hex(v.sColor), overlay: hex(v.overlay) },
+      pvHasSlide: s.slides.length > 0,
+      pvHdr: { has: !!v.hdrImg, src: v.hdrImg, style: 'display: block; width: 100%; object-fit: cover; flex: none; height: ' + Math.max(16, Math.min(80, Math.round((parseInt(v.hdrSize, 10) || 0) / 8))) + 'px' },
+      pvFtr: { has: !!v.ftrImg, src: v.ftrImg, style: 'display: block; width: 100%; object-fit: cover; flex: none; height: ' + Math.max(16, Math.min(80, Math.round((parseInt(v.ftrSize, 10) || 0) / 8))) + 'px' }, w90: { width: '90px', flex: 'none' }, w100: { minWidth: '100px' },
+      crumbs: [{ label: 'Widgets', href: 'Admin-Widgets.dc.html' }, { label: 'Create Widget' }],
+      steps: ['Feed Information', 'Feed Content', 'Preview and Save'], step: s.step,
+      s1: s.step === 0, s2: s.step === 1, s3: s.step === 2, notS1: s.step !== 0, notS3: s.step !== 2,
+      types, hasSrc,
+      srcLabel: (t === 'weather' ? 'Weather' : 'News') + ' Source',
+      srcGenLabel: t === 'weather' ? 'Generated Weather Feed' : 'Generated News Feed',
+      isGen: s.src === 'gen', isExt: s.src === 'ext',
+      srcGen: () => this.setState({ src: 'gen' }), srcExt: () => this.setState({ src: 'ext' }),
+      srcHelp: s.src === 'ext' ? 'Use a feed that was already built in another system by pasting its URL below.' : (t === 'weather' ? 'Build a new feed that displays the current weather and forecast.' : 'Build a new feed that displays current news headlines from an RSS feed.'),
+      title: s.title, desc: s.desc, dealer: s.dealer, url: s.url, v, set,
+      ss,
+      fonts: ['Helvetica', 'Arial', 'Nunito', 'Poppins', 'Roboto', 'Georgia'],
+      aligns: ['Left', 'Center', 'Right'],
+      fits: ['Fill screen', 'Fit to screen', 'Stretch'],
+      f: { url: mode === 'url', weather: mode === 'weather', news: mode === 'news', slide: mode === 'slide', asset: mode === 'asset', script: mode === 'script' },
+      s2Title: step2[0], s2Sub: step2[1],
+      urlPh: t === 'live' ? 'https://example.com/screens/live/' : t === 'filler' ? 'https://drive.google.com/drive/folders/…' : 'https://example.com/widgets/feed',
+      urlBad, rssBad, daysBad,
+      urlErr: urlBad ? 'Enter a full URL that starts with https://' : undefined,
+      rssErr: rssBad ? 'Enter a full URL that starts with https://' : undefined,
+      daysErr: daysBad ? 'Enter 1 to 5' : undefined,
+      wx: {
+        isUs: v.region === 'US', isCa: v.region === 'CA', isF: v.unit === 'F', isC: v.unit === 'C',
+        us: () => up({ region: 'US' }), ca: () => up({ region: 'CA' }),
+        f: () => up({ unit: 'F' }), c: () => up({ unit: 'C' })
+      },
+      wxFiles: [
+        fileField('Background Image', 'bgImg', 'images/vast-empty-mountain.jpg'),
+        fileField('Header Image', 'hdrImg', 'images/sample/starlit-river.jpg', 'hdrSize'),
+        fileField('Footer Image', 'ftrImg', 'images/sample/moonlight-garden.jpg', 'ftrSize')
+      ],
+      nsFile: fileField('Background Image', 'nBgImg', 'images/sample/cosmic-pond.jpg'),
+      slFile: fileField('Banner Image', 'banner', 'images/sample/starlens.jpg'),
+      asFile, assetLabel: (isVideo ? 'Video' : 'Image') + ' *',
+      sw: { overlay: swatch(v.overlay), box: swatch(v.boxColor), days: swatch(v.daysColor), nBg: swatch(v.nBg), nFont: swatch(v.nFont), hlBg: swatch(v.hlBg), hlColor: swatch(v.hlColor), sColor: swatch(v.sColor) },
+      noSlides: s.slides.length === 0, hasSlides: s.slides.length > 0,
+      slideCount: s.slides.length ? s.slides.length + (s.slides.length === 1 ? ' image' : ' images') + ' in this feed' : 'No images yet',
+      slides: s.slides.map((x, i) => ({ src: x.src, name: x.name, n: '#' + (i + 1), label: 'Remove ' + x.name, remove: () => this.setState({ slides: this.state.slides.filter((y) => y.id !== x.id) }) })),
+      addImages: () => {
+        const cur = this.state.slides;
+        const add = [0, 1, 2].map((i) => { const p = lib[(cur.length + i) % lib.length]; return { id: Date.now() + '-' + i, src: p, name: base(p) }; });
+        this.setState({ slides: cur.concat(add) });
+      },
+      summary,
+      pv: { wx: mode === 'weather', news: mode === 'news', slide: mode === 'slide', asset: mode === 'asset', url: mode === 'url', isLive: t === 'live', script: mode === 'script' },
+      pvStyle, pvTitle: s.title || names[t] || '', pvLoads: 'Loads from ' + s.url,
+      pvPlace: v.region === 'CA' ? (v.location || 'Toronto, ON') : 'ZIP ' + (v.zip || '79701'),
+      pvTemp: temps[0] + unit,
+      pvDays: ['Tue', 'Wed', 'Thu', 'Fri', 'Sat'].slice(0, nDays).map((d, i) => ({ d, t: temps[i] + '°', style: 'background: ' + v.boxColor + '; color: ' + v.daysColor + '; font-family: ' + v.font })),
+      pvNewsStyle: 'position: absolute; left: ' + (parseInt(v.offL, 10) || 0) + 'px; top: ' + (parseInt(v.offT, 10) || 0) + 'px; right: 24px; color: ' + v.nFont + '; font-size: ' + Math.min(80, parseInt(v.nSize, 10) || 44) + 'px; line-height: 1.2; font-weight: 700',
+      pvHeadline: 'Local dealership hosts community car show this Saturday',
+      pvNewsMeta: 'Headline 1 of ' + v.results + ' · changes every ' + v.trans + ' seconds',
+      pvSlide: s.slides[0] ? s.slides[0].src : '',
+      pvOverlay: 'position: absolute; inset: 0; background: ' + v.overlay + ovHex,
+      pvSlideText: 'position: absolute; left: 40px; right: 40px; bottom: 40px; color: ' + v.sColor + '; font-family: ' + v.sFont + '; text-align: ' + v.align.toLowerCase(),
+      pvHlStyle: 'display: inline-block; padding: 8px 14px; border-radius: 4px; font-size: 36px; font-weight: 800; background: ' + v.hlBg + '; color: ' + v.hlColor,
+      pvAssetStyle: 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: ' + (v.fit === 'Stretch' ? 'fill' : v.fit === 'Fit to screen' ? 'contain' : 'cover'),
+      blocked,
+      next: () => { if (!blocked) this.setState({ step: Math.min(2, this.state.step + 1) }); },
+      back: () => this.setState({ step: Math.max(0, this.state.step - 1) }),
+      save: () => this.setState({ done: true }),
+      done: s.done,
+      doneText: '“' + s.title + '” was added to the widget catalog for ' + dealerName + '.',
+      doneActions
+    };
+  }
+}
+</script>
+</body>
+</html>
