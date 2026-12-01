@@ -5,3 +5,29 @@ html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
 .nu-shell { height: 100vh !important; }
 /* Sign-in: centre the card in the window; scroll inside only if the window is very short */
 .lg-page { min-height: 0 !important; height: 100vh; overflow-y: auto; }
+
+/* Widget details: no Pending Request card under the preview */
+.wd-card:has(> .wd-pend) { display: none !important; }
+
+/* Widgets not in scope yet (RSS, Live Stream, Slide, Filler, Image Asset, Video Asset, Script):
+   kept on the page but greyed out and not clickable. nav.js also makes them inert for keyboard users. */
+.wg-card:has([data-nav*='"id":"w5"}']), .dv-tr:has([data-nav*='"id":"w5"}']),
+.wg-card:has([data-nav*='"id":"w26"}']), .dv-tr:has([data-nav*='"id":"w26"}']),
+.wg-card:has([data-nav*='"id":"w18"}']), .dv-tr:has([data-nav*='"id":"w18"}']),
+.wg-card:has([data-nav*='"id":"w27"}']), .dv-tr:has([data-nav*='"id":"w27"}']),
+.wg-card:has([data-nav*='"id":"w28"}']), .dv-tr:has([data-nav*='"id":"w28"}']),
+.wg-card:has([data-nav*='"id":"w29"}']), .dv-tr:has([data-nav*='"id":"w29"}']),
+.wg-card:has([data-nav*='"id":"w30"}']), .dv-tr:has([data-nav*='"id":"w30"}']) {
+  opacity: .45; filter: grayscale(1); cursor: not-allowed; user-select: none;
+}
+/* Nothing inside a greyed-out card or row reacts to the mouse (the card itself keeps the not-allowed cursor) */
+.wg-card:has([data-nav*='"id":"w5"}']) *, .dv-tr:has([data-nav*='"id":"w5"}']) *,
+.wg-card:has([data-nav*='"id":"w26"}']) *, .dv-tr:has([data-nav*='"id":"w26"}']) *,
+.wg-card:has([data-nav*='"id":"w18"}']) *, .dv-tr:has([data-nav*='"id":"w18"}']) *,
+.wg-card:has([data-nav*='"id":"w27"}']) *, .dv-tr:has([data-nav*='"id":"w27"}']) *,
+.wg-card:has([data-nav*='"id":"w28"}']) *, .dv-tr:has([data-nav*='"id":"w28"}']) *,
+.wg-card:has([data-nav*='"id":"w29"}']) *, .dv-tr:has([data-nav*='"id":"w29"}']) *,
+.wg-card:has([data-nav*='"id":"w30"}']) *, .dv-tr:has([data-nav*='"id":"w30"}']) * { pointer-events: none; }
+
+/* Widgets page: no "Enabled" status pill on the cards */
+.wg-card .wg-status { display: none !important; }

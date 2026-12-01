@@ -9,6 +9,8 @@
 <script src="./support.js"></script>
 <link rel="stylesheet" href="widgets.css">
 <script src="widgets.js"></script>
+<script src="weather-data.js"></script>
+<script src="news-data.js"></script>
 <link rel="stylesheet" href="fit.css">
 <script src="nav.js"></script>
 </head>
@@ -22,6 +24,8 @@ body{margin:0}
 .cw .cw-type{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--container-border);border-radius:var(--radius-lg);background:var(--bg-surface);cursor:pointer;text-align:left;font-family:var(--font-sans);color:var(--fg-primary);min-height:72px;box-sizing:border-box}
 .cw .cw-type:hover{border-color:var(--primary-400)}
 .cw .cw-type.is-on{border:2px solid var(--accent-action);padding:13px}
+.cw .cw-type.is-off,.cw .cw-type:disabled{opacity:.45;filter:grayscale(1);cursor:not-allowed;background:var(--bg-app)}
+.cw .cw-type.is-off:hover{border-color:var(--container-border)}
 .cw .cw-type b{display:block;font-size:14px;line-height:20px}
 .cw .cw-type small{display:block;font-size:12px;line-height:16px;color:var(--fg-secondary)}
 .cw .cw-ico{width:40px;height:40px;flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:8px}
@@ -97,6 +101,50 @@ body{margin:0}
 .cw .cw-codearea{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;min-height:280px}
 .cw .cw-f .ss,.cw .cw-f .ntv-select{width:100%}
 .cw .cw-ov{position:fixed;inset:0;z-index:300;background:rgba(9,22,53,.45);display:flex;align-items:center;justify-content:center}
+/* Weather template step */
+.cw .cw-filters{display:flex;flex-wrap:wrap;gap:12px}
+.cw .cw-tpl-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.cw .cw-tpl-search{display:flex;align-items:center;gap:8px;flex:1 1 220px;max-width:360px;height:36px;padding:0 12px;box-sizing:border-box;border:1px solid var(--fg-secondary);border-radius:var(--radius-sm);background:var(--bg-surface);color:var(--fg-secondary)}
+.cw .cw-tpl-search:focus-within{border-color:var(--accent-action)}
+.cw .cw-tpl-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:400 14px/20px var(--font-sans);color:var(--fg-primary)}
+.cw .cw-tpl-sel{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:var(--radius-sm);background:var(--accent-030);color:var(--accent-action);font-size:13px;line-height:18px}
+.cw .cw-tpl-sel b{font-weight:700}
+.cw .cw-pager{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.cw .cw-pager__btns{display:flex;align-items:center;gap:6px}
+.cw .cw-pg{min-width:32px;height:32px;padding:0 8px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--container-border);border-radius:var(--radius-sm);background:var(--bg-surface);font:600 13px/20px var(--font-sans);color:var(--fg-primary);cursor:pointer}
+.cw .cw-pg:hover:not(:disabled){border-color:var(--primary-400)}
+.cw .cw-pg:disabled{opacity:.4;cursor:default}
+.cw .cw-pg.is-on{background:var(--accent-action);border-color:var(--accent-action);color:#fff}
+.cw .cw-help{margin-top:4px;font-size:12px;line-height:16px;color:var(--fg-secondary)}
+.cw .cw-help.is-err{color:var(--danger-main)}
+.cw .dv-field.is-err{border-color:var(--danger-main)}
+.cw .cw-seg{display:inline-flex;border:1px solid var(--container-border);border-radius:var(--radius-sm);overflow:hidden;background:var(--bg-surface)}
+.cw .cw-seg button{border:0;border-right:1px solid var(--container-border);background:transparent;padding:0 14px;height:36px;font:600 13px/20px var(--font-sans);color:var(--fg-secondary);cursor:pointer}
+.cw .cw-seg button:last-child{border-right:0}
+.cw .cw-seg button:hover{color:var(--fg-primary);background:var(--primary-030)}
+.cw .cw-seg button.is-on{background:var(--accent-030);color:var(--accent-action)}
+.cw .cw-tpls{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.cw .cw-tpl{display:flex;flex-direction:column;padding:0;border:1px solid var(--container-border);border-radius:var(--radius-lg);overflow:hidden;background:var(--bg-surface);cursor:pointer;text-align:left;font-family:var(--font-sans);color:var(--fg-primary)}
+.cw .cw-tpl:hover{border-color:var(--primary-400)}
+.cw .cw-tpl.is-on{border-color:var(--accent-action);box-shadow:0 0 0 1px var(--accent-action)}
+.cw .cw-tpl:focus-visible{outline:2px solid var(--accent-action);outline-offset:2px}
+.cw .cw-tpl__foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px}
+.cw .cw-tpl__foot b{font-size:13px;line-height:18px;min-width:0}
+.cw .cw-tpl__tag{flex:none;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-secondary);border:1px solid var(--container-border);border-radius:4px;padding:1px 6px}
+.cw .cw-tpl.is-on .cw-tpl__tag{color:var(--accent-action);border-color:var(--accent-200)}
+.cw .cw-tpl__media{position:relative;display:block;aspect-ratio:251/140;container-type:inline-size;overflow:hidden;background:#0b1837}
+.cw .cw-tpl__media > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cw .cw-pv .cw-tpl__media{flex:1;aspect-ratio:auto}
+/* "Brought to you by" badge — sits over the weather provider's logo strip */
+.cw .cw-brand{position:absolute;right:1.2%;bottom:1.6%;height:9.5%;max-width:72%;display:flex;align-items:center;gap:2.2cqw;padding:0 2.4cqw;box-sizing:border-box;border-radius:1.2cqw;font-family:var(--font-sans);white-space:nowrap;overflow:hidden}
+.cw .cw-brand--light{background:#ffffff;color:#091635;box-shadow:0 0 0 1px #09163514}
+.cw .cw-brand--dark{background:#0b1530;color:#ffffff;box-shadow:0 0 0 1px #ffffff1f}
+.cw .cw-brand__by{font-size:2.3cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
+.cw .cw-brand__logo{height:70%;width:auto;display:block}
+.cw .cw-brand--dark .cw-brand__logo{background:#fff;border-radius:.8cqw;padding:.3cqw .8cqw;box-sizing:border-box}
+.cw .cw-brand__text{font-size:3.2cqw;font-weight:800;overflow:hidden;text-overflow:ellipsis}
+.cw .cw-brand__ph{height:70%;display:inline-flex;align-items:center;padding:0 1.6cqw;border:.25cqw dashed currentColor;border-radius:.8cqw;font-size:2.3cqw;font-weight:700;opacity:.75}
+.cw .cw-tpl-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;flex:1;padding:24px;text-align:center;color:#c9ccd2}
 </style>
 </helmet>
 <div class="cw" style="position: relative; width: 100%; height: 100vh; overflow: hidden; background: #fafafa; color: #091635; font-family: Nunito, system-ui, sans-serif">
@@ -105,7 +153,7 @@ body{margin:0}
 <div class="dv-scroll" style="flex: 1; min-height: 0; overflow-y: auto">
 <main class="dv-main" style="display: flex; flex-direction: column; gap: 20px; padding: 20px; box-sizing: border-box">
 <x-import component-from-global-scope="DV2.C.Breadcrumbs" items="{{ crumbs }}"></x-import>
-<div class="dv-between dv-page-head" style="height: 40px"><h1 class="dv-h1">Create Widget</h1></div>
+<div class="dv-between dv-page-head" style="height: 40px"><h1 class="dv-h1">{{ pageTitle }}</h1></div>
 <section class="dv-card" aria-label="Progress"><x-import component-from-global-scope="DV2.C.Stepper" steps="{{ steps }}" current="{{ step }}" css="{{ full }}"></x-import></section>
 
 <sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}">
@@ -114,7 +162,7 @@ body{margin:0}
 <div><h2 class="dv-h3">Feed Type</h2><p class="dv-sub">Choose what this widget shows on screen.</p></div>
 <div class="cw-types" role="radiogroup" aria-label="Feed type">
 <sc-for list="{{ types }}" as="ty" hint-placeholder-count="9">
-<button type="button" role="radio" aria-checked="{{ ty.checked }}" class="{{ ty.cls }}" onClick="{{ ty.pick }}"><span class="cw-ico" style="{{ ty.tile }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ ty.icon }}" size="{{ i18 }}"></x-import></span><span><b>{{ ty.name }}</b><small>{{ ty.desc }}</small></span></button>
+<button type="button" role="radio" aria-checked="{{ ty.checked }}" aria-disabled="{{ ty.offAria }}" disabled="{{ ty.off }}" class="{{ ty.cls }}" onClick="{{ ty.pick }}"><span class="cw-ico" style="{{ ty.tile }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ ty.icon }}" size="{{ i18 }}"></x-import></span><span><b>{{ ty.name }}</b><small>{{ ty.desc }}</small></span></button>
 </sc-for>
 </div>
 </section>
@@ -158,8 +206,8 @@ body{margin:0}
 
 <sc-if value="{{ f.weather }}" hint-placeholder-val="{{ false }}">
 <section class="dv-card cw-group">
-<div class="cw-group__head"><h2 class="dv-h3">Location</h2><p class="dv-sub">Where the forecast comes from and how temperatures are shown.</p></div>
-<div class="cw-grid3">
+<div class="cw-group__head"><h2 class="dv-h3">Location</h2><p class="dv-sub">Where the forecast comes from and how temperatures are shown. The look of the screen comes from the template you pick in the next step.</p></div>
+<div class="cw-grid4">
 <div class="cw-f"><span class="dv-label">Region</span><div class="cw-radios">
 <x-import component-from-global-scope="DV2.C.Radio" name="cw-region" label="United States" checked="{{ wx.isUs }}" on-change="{{ wx.us }}"></x-import>
 <x-import component-from-global-scope="DV2.C.Radio" name="cw-region" label="Canada" checked="{{ wx.isCa }}" on-change="{{ wx.ca }}"></x-import>
@@ -169,6 +217,7 @@ body{margin:0}
 <x-import component-from-global-scope="DV2.C.Radio" name="cw-unit" label="°C" checked="{{ wx.isC }}" on-change="{{ wx.c }}"></x-import>
 </div></div>
 <label class="cw-f"><span class="dv-label">Zip Code *</span><input class="dv-field" placeholder="Ex. 79701" value="{{ v.zip }}" onChange="{{ set.zip }}" aria-label="Zip Code"></label>
+<label class="cw-f"><span class="dv-label">Days to Display *</span><input class="{{ daysCls }}" type="number" min="1" max="5" step="1" inputmode="numeric" placeholder="1 to 5" value="{{ v.days }}" onChange="{{ set.days }}" aria-label="Days to Display" aria-describedby="cw-days-help" aria-invalid="{{ daysInvalid }}"><span id="cw-days-help" class="{{ daysHelpCls }}">{{ daysHelp }}</span></label>
 </div>
 <sc-if value="{{ wx.isCa }}" hint-placeholder-val="{{ false }}">
 <p class="cw-hint"><x-import component-from-global-scope="DV2.C.Icon" name="circle-info" size="{{ i14 }}"></x-import>Search Location, Latitude and Longitude are available only for Canadian feed generation.</p>
@@ -180,39 +229,6 @@ body{margin:0}
 </sc-if>
 </section>
 
-<section class="dv-card cw-group">
-<div class="cw-group__head"><h2 class="dv-h3">Images</h2><p class="dv-sub">Background fills the whole widget. Header and footer sit above and below the forecast.</p></div>
-<div class="cw-grid3">
-<sc-for list="{{ wxFiles }}" as="fi" hint-placeholder-count="3">
-<div class="cw-tile">
-<div class="cw-tile__img">
-<sc-if value="{{ fi.has }}" hint-placeholder-val="{{ false }}"><img src="{{ fi.src }}" alt=""></sc-if>
-<sc-if value="{{ fi.none }}" hint-placeholder-val="{{ true }}"><span class="cw-tile__ph"><x-import component-from-global-scope="DV2.C.Icon" name="image" size="{{ i28 }}"></x-import><small>No image</small></span></sc-if>
-</div>
-<div class="cw-tile__body">
-<div class="cw-tile__meta"><b>{{ fi.label }}</b><small>{{ fi.name }}</small></div>
-<div class="cw-tile__acts">
-<sc-if value="{{ fi.has }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.IconButton" icon="trash" label="{{ fi.removeLabel }}" variant="secondary" size="m" on-click="{{ fi.clear }}"></x-import></sc-if>
-<x-import component-from-global-scope="DV2.C.Button" variant="secondary" tone="neutral" size="m" icon-right="upload" on-click="{{ fi.pick }}">{{ fi.btn }}</x-import>
-</div>
-</div>
-<sc-if value="{{ fi.hasSize }}" hint-placeholder-val="{{ false }}">
-<div class="cw-tile__size"><span>Height (px)</span><input class="dv-field" type="number" value="{{ fi.size }}" onChange="{{ fi.setSize }}" style="width: 120px" aria-label="{{ fi.sizeLabel }}"></div>
-</sc-if>
-</div>
-</sc-for>
-</div>
-</section>
-
-<section class="dv-card cw-group">
-<div class="cw-group__head"><h2 class="dv-h3">Forecast Style</h2><p class="dv-sub">How the daily forecast boxes look.</p></div>
-<div class="cw-grid4">
-<div class="cw-f"><span class="dv-label">Days to Display</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ dayOpts }}" value="{{ v.days }}" on-change="{{ set.days }}" css="{{ full }}"></x-import></div>
-<div class="cw-f"><span class="dv-label">Font Family</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ fonts }}" value="{{ v.font }}" on-change="{{ set.font }}" css="{{ full }}"></x-import></div>
-<div class="cw-f"><span class="dv-label">Box Background Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.box }}"><input type="color" aria-label="Pick box background color" value="{{ cv.boxColor }}" onChange="{{ set.boxColor }}"></span><input class="cw-cin__tx" aria-label="Box background color" value="{{ v.boxColor }}" onChange="{{ set.boxColor }}"></label></div>
-<div class="cw-f"><span class="dv-label">Days Font Color</span><label class="cw-cin"><span class="cw-cin__sw" style="{{ sw.days }}"><input type="color" aria-label="Pick days font color" value="{{ cv.daysColor }}" onChange="{{ set.daysColor }}"></span><input class="cw-cin__tx" aria-label="Days font color" value="{{ v.daysColor }}" onChange="{{ set.daysColor }}"></label></div>
-</div>
-</section>
 </sc-if>
 
 <sc-if value="{{ f.news }}" hint-placeholder-val="{{ false }}">
@@ -225,6 +241,7 @@ body{margin:0}
 <label class="cw-f"><span class="dv-label">Loop Cycle</span><input class="dv-field" type="number" value="{{ v.loop }}" onChange="{{ set.loop }}" aria-label="Loop Cycle"></label>
 </div>
 </section>
+<sc-if value="{{ nsAppearance }}" hint-placeholder-val="{{ false }}">
 <section class="dv-card cw-group">
 <div class="cw-group__head"><h2 class="dv-h3">Appearance</h2><p class="dv-sub">Background, text and position of the headline.</p></div>
 <div class="cw-grid2">
@@ -247,6 +264,7 @@ body{margin:0}
 <label class="cw-f"><span class="dv-label">Offset Top (px)</span><input class="dv-field" type="number" value="{{ v.offT }}" onChange="{{ set.offT }}" aria-label="Offset Top"></label>
 </div>
 </section>
+</sc-if>
 </sc-if>
 
 <sc-if value="{{ f.slide }}" hint-placeholder-val="{{ false }}">
@@ -313,6 +331,68 @@ body{margin:0}
 </sc-if>
 </sc-if>
 
+<sc-if value="{{ sT }}" hint-placeholder-val="{{ false }}">
+<section class="dv-card cw-group">
+<div class="dv-between" style="flex-wrap: wrap; gap: 12px; align-items: flex-start">
+<div class="cw-group__head"><h2 class="dv-h3">Template *</h2><p class="dv-sub">{{ tplDesc }}</p></div>
+<sc-if value="{{ tplSelName }}" hint-placeholder-val="{{ false }}"><span class="cw-tpl-sel"><x-import component-from-global-scope="DV2.C.Icon" name="circle-check" size="{{ i14 }}"></x-import>Selected: <b>{{ tplSelName }}</b></span></sc-if>
+</div>
+<sc-if value="{{ tplFilters }}" hint-placeholder-val="{{ true }}">
+<div class="cw-tpl-tools">
+<label class="cw-tpl-search"><x-import component-from-global-scope="DV2.C.Icon" name="magnifying-glass" size="{{ i14 }}"></x-import><input type="search" placeholder="Search templates" value="{{ tplQ }}" onChange="{{ setTplQ }}" aria-label="Search templates"></label>
+<div class="cw-filters">
+<div class="cw-seg" role="group" aria-label="Template type"><sc-for list="{{ tplKinds }}" as="k" hint-placeholder-count="3"><button type="button" class="{{ k.cls }}" aria-pressed="{{ k.on }}" onClick="{{ k.pick }}">{{ k.label }}</button></sc-for></div>
+<div class="cw-seg" role="group" aria-label="Template theme"><sc-for list="{{ tplThemes }}" as="k" hint-placeholder-count="3"><button type="button" class="{{ k.cls }}" aria-pressed="{{ k.on }}" onClick="{{ k.pick }}">{{ k.label }}</button></sc-for></div>
+</div>
+</div>
+</sc-if>
+<div class="cw-tpls" role="radiogroup" aria-label="{{ tplAria }}">
+<sc-for list="{{ tpls }}" as="tp" hint-placeholder-count="6">
+<button type="button" role="radio" aria-checked="{{ tp.checked }}" class="{{ tp.cls }}" onClick="{{ tp.pick }}">
+<span class="cw-tpl__media"><img src="{{ tp.img }}" alt="" loading="lazy">
+<sc-if value="{{ showBrand }}" hint-placeholder-val="{{ true }}"><span class="{{ tp.brandCls }}"><span class="cw-brand__by">Brought to you by</span><sc-if value="{{ brand.logo }}" hint-placeholder-val="{{ false }}"><img class="cw-brand__logo" src="{{ brand.logoSrc }}" alt=""></sc-if><sc-if value="{{ brand.ph }}" hint-placeholder-val="{{ true }}"><span class="cw-brand__ph">{{ brand.phText }}</span></sc-if><sc-if value="{{ brand.text }}" hint-placeholder-val="{{ false }}"><span class="cw-brand__text">{{ brand.textVal }}</span></sc-if></span></sc-if>
+</span>
+<span class="cw-tpl__foot"><b>{{ tp.name }}</b><span class="cw-tpl__tag">{{ tp.theme }}</span></span>
+</button>
+</sc-for>
+</div>
+<sc-if value="{{ tplNone }}" hint-placeholder-val="{{ false }}"><div class="cw-empty" style="padding: 28px 20px"><b>{{ tplNoneText }}</b><span class="dv-sub">Try another name or clear the filters.</span></div></sc-if>
+<sc-if value="{{ tplPager.show }}" hint-placeholder-val="{{ true }}">
+<nav class="cw-pager" aria-label="Template pages">
+<span class="dv-sub">{{ tplPager.text }}</span>
+<div class="cw-pager__btns">
+<button type="button" class="cw-pg" onClick="{{ tplPager.prev }}" disabled="{{ tplPager.atFirst }}" aria-label="Previous page"><x-import component-from-global-scope="DV2.C.Icon" name="angle-left" size="{{ i14 }}"></x-import></button>
+<sc-for list="{{ tplPager.pages }}" as="pg" hint-placeholder-count="3"><button type="button" class="{{ pg.cls }}" aria-current="{{ pg.cur }}" onClick="{{ pg.go }}" aria-label="{{ pg.label }}">{{ pg.n }}</button></sc-for>
+<button type="button" class="cw-pg" onClick="{{ tplPager.next }}" disabled="{{ tplPager.atLast }}" aria-label="Next page"><x-import component-from-global-scope="DV2.C.Icon" name="angle-right" size="{{ i14 }}"></x-import></button>
+</div>
+</nav>
+</sc-if>
+</section>
+
+<sc-if value="{{ showBrand }}" hint-placeholder-val="{{ true }}">
+<section class="dv-card cw-group">
+<div class="cw-group__head"><h2 class="dv-h3">Brought to You By *</h2><p class="dv-sub">Shown in the corner of the weather screen, in place of the weather provider’s logo.</p></div>
+<div class="cw-radios">
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-brand" label="Logo" checked="{{ brand.isLogo }}" on-change="{{ brand.useLogo }}"></x-import>
+<x-import component-from-global-scope="DV2.C.Radio" name="cw-brand" label="Text" checked="{{ brand.isText }}" on-change="{{ brand.useText }}"></x-import>
+</div>
+<sc-if value="{{ brand.isLogo }}" hint-placeholder-val="{{ true }}">
+<div class="cw-tile cw-tile--row" style="max-width: 560px">
+<div class="cw-tile__img" style="background: var(--bg-app); padding: 12px; box-sizing: border-box">
+<sc-if value="{{ brand.logo }}" hint-placeholder-val="{{ false }}"><img src="{{ brand.logoSrc }}" alt="" style="object-fit: contain"></sc-if>
+<sc-if value="{{ brand.noLogo }}" hint-placeholder-val="{{ true }}"><span class="cw-tile__ph"><x-import component-from-global-scope="DV2.C.Icon" name="image" size="{{ i28 }}"></x-import><small>No logo</small></span></sc-if>
+</div>
+<div class="cw-tile__body"><div class="cw-tile__meta"><b>Logo</b><small>{{ brand.logoName }}</small><small>PNG or SVG with a transparent background works best.</small></div>
+<div class="cw-tile__acts"><sc-if value="{{ brand.logo }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.IconButton" icon="trash" label="Remove logo" variant="secondary" size="m" on-click="{{ brand.clearLogo }}"></x-import></sc-if><x-import component-from-global-scope="DV2.C.Button" variant="secondary" tone="neutral" size="m" icon-right="upload" on-click="{{ brand.pickLogo }}">{{ brand.logoBtn }}</x-import></div></div>
+</div>
+</sc-if>
+<sc-if value="{{ brand.isText }}" hint-placeholder-val="{{ false }}">
+<label class="cw-f" style="max-width: 560px"><span class="dv-label">Text *</span><input class="dv-field" placeholder="Ex. Ibanez Lighting Inc." maxlength="40" value="{{ brand.textVal }}" onChange="{{ brand.setText }}" aria-label="Brought to you by text"></label>
+</sc-if>
+</section>
+</sc-if>
+</sc-if>
+
 <sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}">
 <section class="dv-card cw-group">
 <div class="cw-group__head"><h2 class="dv-h3">Feed Summary</h2><p class="dv-sub">Check the details before saving.</p></div>
@@ -326,14 +406,13 @@ body{margin:0}
 <section class="dv-card cw-group" style="flex: none; width: 640px; position: sticky; top: 0">
 <div class="cw-group__head"><h2 class="dv-h3">Live Preview</h2><p class="dv-sub">Updates as you change the settings.</p></div>
 <div class="cw-pv" style="{{ pvStyle }}">
-<sc-if value="{{ pv.wx }}" hint-placeholder-val="{{ false }}">
-<sc-if value="{{ pvHdr.has }}" hint-placeholder-val="{{ false }}"><img src="{{ pvHdr.src }}" alt="" style="{{ pvHdr.style }}"></sc-if>
-<div style="flex: 1; display: flex; flex-direction: column; justify-content: space-between">
-<div style="padding: 16px 20px 0; display: flex; justify-content: space-between; align-items: center"><b style="font-size: 20px">{{ pvTitle }}</b><span style="font-size: 14px">{{ pvPlace }}</span></div>
-<div style="padding: 0 20px; display: flex; align-items: baseline; gap: 10px"><b style="font-size: 64px; line-height: 1">{{ pvTemp }}</b><span style="font-size: 16px">Partly Cloudy</span></div>
-<div class="cw-days"><sc-for list="{{ pvDays }}" as="dy" hint-placeholder-count="4"><div class="cw-day" style="{{ dy.style }}"><span>{{ dy.d }}</span><x-import component-from-global-scope="DV2.C.Icon" name="cloud" size="{{ i18 }}"></x-import><span>{{ dy.t }}</span></div></sc-for></div>
+<sc-if value="{{ pv.tpl }}" hint-placeholder-val="{{ false }}">
+<div class="cw-tpl__media"><img src="{{ pvTpl.img }}" alt="{{ pvTpl.name }}">
+<sc-if value="{{ showBrand }}" hint-placeholder-val="{{ true }}"><span class="{{ pvTpl.brandCls }}"><span class="cw-brand__by">Brought to you by</span><sc-if value="{{ brand.logo }}" hint-placeholder-val="{{ false }}"><img class="cw-brand__logo" src="{{ brand.logoSrc }}" alt=""></sc-if><sc-if value="{{ brand.ph }}" hint-placeholder-val="{{ true }}"><span class="cw-brand__ph">{{ brand.phText }}</span></sc-if><sc-if value="{{ brand.text }}" hint-placeholder-val="{{ false }}"><span class="cw-brand__text">{{ brand.textVal }}</span></sc-if></span></sc-if>
 </div>
-<sc-if value="{{ pvFtr.has }}" hint-placeholder-val="{{ false }}"><img src="{{ pvFtr.src }}" alt="" style="{{ pvFtr.style }}"></sc-if>
+</sc-if>
+<sc-if value="{{ pv.tplPick }}" hint-placeholder-val="{{ false }}">
+<div class="cw-tpl-empty"><x-import component-from-global-scope="DV2.C.Icon" name="{{ tplIcon }}" size="{{ i48 }}"></x-import><b style="font-size: 18px; color: #fff">{{ pvTitle }}</b><small>{{ pvTplHint }}</small></div>
 </sc-if>
 <sc-if value="{{ pv.news }}" hint-placeholder-val="{{ false }}">
 <div style="{{ pvNewsStyle }}"><b style="display: block; margin-bottom: 8px">{{ pvHeadline }}</b><span style="display: block; font-size: 0.5em">{{ pvNewsMeta }}</span></div>
@@ -360,10 +439,10 @@ body{margin:0}
 </sc-if>
 
 <div style="display: flex; justify-content: flex-end; gap: 12px">
-<sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}"><a href="Admin-Widgets.dc.html" class="ntv-btn ntv-btn--primary ntv-btn--neutral ntv-btn--xl" style="min-width: 100px; text-decoration: none; color: var(--primary-main)">Cancel</a></sc-if>
+<sc-if value="{{ s1 }}" hint-placeholder-val="{{ true }}"><a href="{{ cancelHref }}" class="ntv-btn ntv-btn--primary ntv-btn--neutral ntv-btn--xl" style="min-width: 100px; text-decoration: none; color: var(--primary-main)">Cancel</a></sc-if>
 <sc-if value="{{ notS1 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" on-click="{{ back }}" css="{{ w100 }}">Back</x-import></sc-if>
 <sc-if value="{{ notS3 }}" hint-placeholder-val="{{ true }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="arrow-right-long" disabled="{{ blocked }}" on-click="{{ next }}" css="{{ w100 }}">Next</x-import></sc-if>
-<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" on-click="{{ save }}">Save Widget</x-import></sc-if>
+<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" on-click="{{ save }}">{{ saveLabel }}</x-import></sc-if>
 </div>
 </main>
 </div>
@@ -371,7 +450,7 @@ body{margin:0}
 
 <sc-if value="{{ done }}" hint-placeholder-val="{{ false }}">
 <div class="cw-ov">
-<x-import component-from-global-scope="DV2.C.StatusModal" status="success" title="Widget Created" width="{{ w460 }}" actions="{{ doneActions }}">{{ doneText }}</x-import>
+<x-import component-from-global-scope="DV2.C.StatusModal" status="success" title="{{ doneTitle }}" width="{{ w460 }}" actions="{{ doneActions }}">{{ doneText }}</x-import>
 </div>
 </sc-if>
 </div>
@@ -383,8 +462,35 @@ class Component extends DCLogic {
     this.state = this.fresh();
   }
   fresh() {
+    const base = this.blank();
+    // ?edit=<feed id> opens an existing weather or news feed; ?type=weather|news starts a new one from that widget's page
+    try {
+      const p = new URLSearchParams(location.search);
+      const id = p.get('edit');
+      const f = id && window.WX ? window.WX.feed(id) : null;
+      const nf = !f && id && window.NEWS ? window.NEWS.feed(id) : null;
+      if (nf) {
+        Object.assign(base, {
+          editId: nf.id, created: nf.created, type: 'news', src: nf.src, title: nf.title, desc: nf.desc || '', dealer: nf.dealer, url: nf.url || '', tpl: nf.tpl
+        });
+        Object.assign(base.v, { rss: nf.rss || '', results: nf.results || '3', trans: nf.trans || '8', loop: nf.loop || '9' });
+      } else if (f) {
+        Object.assign(base, {
+          editId: f.id, created: f.created, type: 'weather', src: f.src, title: f.title, desc: f.desc || '', dealer: f.dealer, url: f.url || '',
+          tpl: f.tpl, brand: f.brand || 'logo', brandLogo: f.brandLogo || '', brandText: f.brandText || ''
+        });
+        Object.assign(base.v, { zip: f.zip || '', region: f.region || 'US', unit: f.unit || 'F', days: f.days || '4', location: f.location || '', lat: f.lat || '', lng: f.lng || '' });
+      } else if (p.get('type') === 'weather' || p.get('type') === 'news') {
+        Object.assign(base, { type: p.get('type'), from: p.get('type') });
+      }
+    } catch (x) {}
+    return base;
+  }
+  blank() {
     return {
+      editId: '', created: '', from: '',
       step: 0, type: '', src: 'gen', title: '', desc: '', dealer: '', url: '', done: false, dq: null, dOpen: false, dHi: 0,
+      tpl: '', tplKind: 'all', tplTheme: 'all', tplQ: '', tplPage: 1, brand: 'logo', brandLogo: '', brandText: '',
       v: {
         region: 'US', unit: 'F', location: '', lat: '', lng: '',
         bgImg: 'images/vast-empty-mountain.jpg', hdrImg: '', ftrImg: '',
@@ -423,12 +529,16 @@ class Component extends DCLogic {
     ];
     const names = {};
     defs.forEach((d) => { names[d[0]] = d[1]; });
+    // Only Weather and News are in scope for now; the rest stay visible but greyed out
+    const UNAVAILABLE = ['rss', 'live', 'slide', 'filler', 'image', 'video', 'script'];
     const types = defs.map((d) => ({
       name: d[1], desc: d[2], icon: d[3],
       tile: 'background: color-mix(in srgb, ' + d[4] + ' 12%, white); color: ' + d[4],
       checked: t === d[0] ? 'true' : 'false',
-      cls: 'cw-type' + (t === d[0] ? ' is-on' : ''),
-      pick: () => this.setState(this.state.type === d[0] ? {} : { type: d[0], src: 'gen' })
+      off: UNAVAILABLE.indexOf(d[0]) !== -1,
+      offAria: UNAVAILABLE.indexOf(d[0]) !== -1 ? 'true' : 'false',
+      cls: 'cw-type' + (t === d[0] ? ' is-on' : '') + (UNAVAILABLE.indexOf(d[0]) !== -1 ? ' is-off' : ''),
+      pick: () => { if (this.state.editId || UNAVAILABLE.indexOf(d[0]) !== -1) return; this.setState(this.state.type === d[0] ? {} : { type: d[0], src: 'gen', tpl: '', tplKind: 'all', tplTheme: 'all' }); }
     }));
     const hasSrc = t === 'weather' || t === 'news';
     const ext = hasSrc && s.src === 'ext';
@@ -437,7 +547,7 @@ class Component extends DCLogic {
     const urlBad = !!s.url.trim() && !isUrl(s.url);
     const rssBad = !!v.rss.trim() && !isUrl(v.rss);
     const dn = parseInt(v.days, 10);
-    const daysBad = !(dn >= 1 && dn <= 5);
+    const daysBad = !/^\s*[1-5]\s*$/.test(String(v.days == null ? '' : v.days));
     const ok1 = !!t && !!s.title.trim() && !!s.dealer;
     const ok2 = mode === 'url' ? isUrl(s.url)
       : mode === 'weather' ? !!v.zip.trim() && !daysBad
@@ -445,7 +555,58 @@ class Component extends DCLogic {
       : mode === 'slide' ? s.slides.length > 0
       : mode === 'asset' ? !!v.asset
       : mode === 'script' ? !!v.code.trim() : false;
-    const blocked = s.step === 0 ? !ok1 : !ok2;
+    // Weather and News feeds (generated or existing URL) get an extra Template step before Preview and Save
+    const isWx = t === 'weather';
+    const isNews = t === 'news';
+    const hasTpl = isWx || isNews;
+    const stepKeys = hasTpl ? ['info', 'content', 'template', 'review'] : ['info', 'content', 'review'];
+    const stepNames = { info: 'Feed Information', content: 'Feed Content', template: 'Template', review: 'Preview and Save' };
+    const sk = stepKeys[Math.min(s.step, stepKeys.length - 1)];
+    const lastStep = stepKeys.length - 1;
+    const NEWS_TPLS = (window.NEWS && window.NEWS.templates) || [['digital-paper', 'Digital Paper', 'dark'], ['split-editorial', 'Split Editorial', 'light'], ['ticker-band', 'Ticker Band', 'dark']]
+      .map((d) => ({ id: d[0], name: d[1], theme: d[2], kind: 'news', img: 'images/templates/news/' + d[0] + '.jpg' }));
+    const TPLS = isNews ? NEWS_TPLS : (window.WX && window.WX.templates) || [
+      ['current-clay-garden', 'Current Clay Garden', 'light'], ['current-clean-cards', 'Current Clean Cards', 'light'],
+      ['current-clean-centered-dark', 'Current Clean Centered Dark', 'dark'], ['current-clean-panel-dark', 'Current Clean Panel Dark', 'dark'],
+      ['current-clean-split-dark', 'Current Clean Split Dark', 'dark'], ['current-editorial-dark', 'Current Editorial Dark', 'dark'],
+      ['current-glass', 'Current Glass', 'light'], ['current-glass-dark', 'Current Glass Dark', 'dark'],
+      ['current-glass-split', 'Current Glass Split', 'light'], ['current-observatory-dark', 'Current Observatory Dark', 'dark'],
+      ['current-paper-dark', 'Current Paper Dark', 'dark'], ['current-pastel', 'Current Pastel', 'light'],
+      ['current-sky-dark', 'Current Sky Dark', 'dark'], ['forecast-columns-dark', 'Forecast Columns Dark', 'dark'],
+      ['forecast-departures-dark', 'Forecast Departures Dark', 'dark'], ['forecast-editorial-dark', 'Forecast Editorial Dark', 'dark'],
+      ['forecast-list', 'Forecast List', 'light'], ['forecast-outlook', 'Forecast Outlook', 'light'],
+      ['forecast-outlook-dark', 'Forecast Outlook Dark', 'dark'], ['forecast-pastel', 'Forecast Pastel', 'light'],
+      ['forecast-pixel-dark', 'Forecast Pixel Dark', 'dark'], ['forecast-riso-dark', 'Forecast Riso Dark', 'dark']
+    ].map((d) => ({ id: d[0], name: d[1], theme: d[2], kind: d[0].indexOf('forecast') === 0 ? 'forecast' : 'current', img: 'images/templates/' + d[0] + '.jpg' }));
+    const selTpl = TPLS.filter((x) => x.id === s.tpl)[0];
+    const brandTxt = (s.brandText || '').trim();
+    const okT = !!selTpl && (!isWx || (s.brand === 'logo' ? !!s.brandLogo : !!brandTxt));
+    const blocked = sk === 'info' ? !ok1 : sk === 'content' ? !ok2 : sk === 'template' ? !okT : false;
+    const seg = (cur, key, opts) => opts.map((o) => ({ label: o[1], on: cur === o[0] ? 'true' : 'false', cls: cur === o[0] ? 'is-on' : '', pick: () => this.setState({ [key]: o[0], tplPage: 1 }) }));
+    const tq = (s.tplQ || '').trim().toLowerCase();
+    const matchTpls = isWx ? TPLS.filter((x) => (s.tplKind === 'all' || x.kind === s.tplKind) && (s.tplTheme === 'all' || x.theme === s.tplTheme) && (!tq || x.name.toLowerCase().indexOf(tq) !== -1)) : TPLS;
+    const PER = 9;
+    const nPages = Math.max(1, Math.ceil(matchTpls.length / PER));
+    const curPage = Math.min(Math.max(1, s.tplPage || 1), nPages);
+    const shownTpls = isWx ? matchTpls.slice((curPage - 1) * PER, curPage * PER) : matchTpls;
+    const goPage = (n) => this.setState({ tplPage: Math.min(Math.max(1, n), nPages) });
+    const tplPager = {
+      show: isWx && matchTpls.length > 0,
+      text: matchTpls.length ? 'Showing ' + ((curPage - 1) * PER + 1) + '–' + Math.min(curPage * PER, matchTpls.length) + ' of ' + matchTpls.length + ' templates' : '',
+      atFirst: curPage <= 1, atLast: curPage >= nPages,
+      prev: () => goPage(curPage - 1), next: () => goPage(curPage + 1),
+      pages: Array.from({ length: nPages }, (_, i) => ({ n: String(i + 1), label: 'Page ' + (i + 1), cur: i + 1 === curPage ? 'page' : undefined, cls: 'cw-pg' + (i + 1 === curPage ? ' is-on' : ''), go: () => goPage(i + 1) }))
+    };
+    const brand = {
+      isLogo: s.brand === 'logo', isText: s.brand === 'text',
+      useLogo: () => this.setState({ brand: 'logo' }), useText: () => this.setState({ brand: 'text' }),
+      logo: s.brand === 'logo' && !!s.brandLogo, noLogo: !s.brandLogo, logoSrc: s.brandLogo || undefined,
+      logoName: s.brandLogo ? s.brandLogo.split('/').pop() : 'No file chosen', logoBtn: s.brandLogo ? 'Replace' : 'Upload',
+      pickLogo: () => this.setState({ brandLogo: 'images/sample-logo.svg' }), clearLogo: () => this.setState({ brandLogo: '' }),
+      text: s.brand === 'text' && !!brandTxt, textVal: s.brandText,
+      setText: (e) => this.setState({ brandText: e && e.target ? e.target.value : e }),
+      ph: s.brand === 'logo' ? !s.brandLogo : !brandTxt, phText: s.brand === 'logo' ? 'Your logo' : 'Your text'
+    };
     const dealerList = [['d1', 'Ibanez Lighting Inc.', '001-IBNLI'], ['d2', '483-Sunset Park Miami', 'JSD-DLR'], ['d3', 'Waffle Inc.', 'DRK-PSY'], ['d4', 'Bebedor Inc.', 'YNKN-BRGR'], ['d5', 'Yunken Burger', 'RNLD'], ['d6', 'Subway Surfer', '487-FL'], ['d7', 'Heartstarter', 'NN-HS'], ['d8', 'Seraph Skin', 'SERAPH']].map((d) => ({ id: d[0], name: d[1], meta: d[2] }));
     const picked = dealerList.filter((d) => d.id === s.dealer)[0];
     const dealerName = picked ? picked.name + ' (' + picked.meta + ')' : '';
@@ -510,6 +671,8 @@ class Component extends DCLogic {
       mode === 'weather' ? { k: 'Region / Unit', v: (v.region === 'US' ? 'United States' : 'Canada') + ' · ' + unit } : null,
       mode === 'weather' ? { k: 'Zip Code', v: v.zip } : null,
       mode === 'weather' ? { k: 'Days to Display', v: String(nDays) } : null,
+      hasTpl ? { k: 'Template', v: selTpl ? selTpl.name + ' (' + selTpl.theme + ')' : '—' } : null,
+      isWx ? { k: 'Brought to You By', v: s.brand === 'logo' ? 'Logo · ' + brand.logoName : 'Text · ' + (brandTxt || '—') } : null,
       mode === 'news' ? { k: 'RSS Feed URL', v: v.rss } : null,
       mode === 'news' ? { k: 'Results / Timing', v: v.results + ' results · ' + v.trans + ' s transition · loop ' + v.loop } : null,
       mode === 'slide' ? { k: 'Slides', v: s.slides.length + ' image(s) · animation ' + (v.anim ? 'on' : 'off') } : null,
@@ -517,19 +680,36 @@ class Component extends DCLogic {
       mode === 'script' ? { k: 'Script', v: v.code.split('\n').length + ' line(s)' } : null
     ].filter(Boolean);
     let pvStyle = 'background: #0b1837';
-    if (mode === 'weather' && v.bgImg) pvStyle = 'background: #0b1837 url(' + v.bgImg + ') center/cover';
-    if (mode === 'news') pvStyle = v.nBgImg ? 'background: ' + v.nBg + ' url(' + v.nBgImg + ') center/cover' : 'background: ' + v.nBg;
+    if (mode === 'news' && !hasTpl) pvStyle = v.nBgImg ? 'background: ' + v.nBg + ' url(' + v.nBgImg + ') center/cover' : 'background: ' + v.nBg;
     const ov = parseInt(v.opacity, 10);
     const ovHex = Math.round(Math.max(0, Math.min(100, isNaN(ov) ? 40 : ov)) * 2.55).toString(16).padStart(2, '0');
     const swatch = (c) => 'background: ' + c;
     const hex = (c) => (/^#[0-9a-fA-F]{6}$/.test(c || '') ? c.toLowerCase() : '#000000');
-    const again = () => this.setState(this.fresh());
-    const goList = () => { const a = document.querySelector('a[href="Admin-Widgets.dc.html"]'); if (a) a.click(); else this.setState({ done: false }); };
+    const editing = !!s.editId;
+    // Weather and News each have their own feed list page and data store
+    const kind = isWx ? { name: 'Weather', page: 'Admin-Weather.dc.html', store: window.WX, prefix: 'wx-' }
+      : isNews ? { name: 'News', page: 'Admin-News.dc.html', store: window.NEWS, prefix: 'nw-' } : null;
+    const fromList = !!kind && (editing || s.from === t);
+    const again = () => this.setState(Object.assign(this.blank(), fromList ? { type: t, from: t } : {}));
+    const goList = () => { location.href = kind ? kind.page : 'Admin-Widgets.dc.html'; };
     const C = window.DV2 && window.DV2.C;
     const doneActions = C && React ? [
-      React.createElement(C.Button, { key: 'a', variant: 'primary', tone: 'neutral', size: 'xl', onClick: again }, 'Create Another'),
-      React.createElement(C.Button, { key: 'b', variant: 'primary', size: 'xl', onClick: goList }, 'Back to Widgets')
-    ] : null;
+      editing ? null : React.createElement(C.Button, { key: 'a', variant: 'primary', tone: 'neutral', size: 'xl', onClick: again }, kind ? 'Create Another Feed' : 'Create Another'),
+      React.createElement(C.Button, { key: 'b', variant: 'primary', size: 'xl', onClick: goList }, kind ? 'Back to ' + kind.name : 'Back to Widgets')
+    ].filter(Boolean) : null;
+    const saveFeed = () => {
+      if (!kind || !kind.store) return;
+      const common = {
+        id: s.editId || kind.prefix + Date.now(), title: s.title.trim(), desc: s.desc.trim(), src: s.src, dealer: s.dealer,
+        url: s.src === 'ext' ? s.url.trim() : '', tpl: s.tpl, created: s.created || new Date().toISOString().slice(0, 19)
+      };
+      kind.store.upsert(isWx ? Object.assign(common, {
+        zip: v.zip.trim(), region: v.region, unit: v.unit, days: v.days, location: v.location, lat: v.lat, lng: v.lng,
+        brand: s.brand, brandLogo: s.brand === 'logo' ? s.brandLogo : '', brandText: s.brand === 'text' ? brandTxt : ''
+      }) : Object.assign(common, {
+        rss: s.src === 'gen' ? v.rss.trim() : '', results: v.results, trans: v.trans, loop: v.loop
+      }));
+    };
     return {
       i2: 2, i4: 4, i12: 12, i14: 14, i18: 18, i28: 28, i48: 48, w460: 460,
       full: { width: '100%' }, w120: { width: '120px' }, s2or3: s.step >= 1,
@@ -538,9 +718,38 @@ class Component extends DCLogic {
       pvHasSlide: s.slides.length > 0,
       pvHdr: { has: !!v.hdrImg, src: v.hdrImg, style: 'display: block; width: 100%; object-fit: cover; flex: none; height: ' + Math.max(16, Math.min(80, Math.round((parseInt(v.hdrSize, 10) || 0) / 8))) + 'px' },
       pvFtr: { has: !!v.ftrImg, src: v.ftrImg, style: 'display: block; width: 100%; object-fit: cover; flex: none; height: ' + Math.max(16, Math.min(80, Math.round((parseInt(v.ftrSize, 10) || 0) / 8))) + 'px' }, w90: { width: '90px', flex: 'none' }, w100: { minWidth: '100px' },
-      crumbs: [{ label: 'Widgets', href: 'Admin-Widgets.dc.html' }, { label: 'Create Widget' }],
-      steps: ['Feed Information', 'Feed Content', 'Preview and Save'], step: s.step,
-      s1: s.step === 0, s2: s.step === 1, s3: s.step === 2, notS1: s.step !== 0, notS3: s.step !== 2,
+      crumbs: fromList
+        ? [{ label: 'Widgets', href: 'Admin-Widgets.dc.html' }, { label: kind.name, href: kind.page }, { label: (editing ? 'Edit ' : 'Create ') + kind.name + ' Feed' }]
+        : [{ label: 'Widgets', href: 'Admin-Widgets.dc.html' }, { label: 'Create Widget' }],
+      pageTitle: fromList ? (editing ? 'Edit ' : 'Create ') + kind.name + ' Feed' : 'Create Widget',
+      cancelHref: fromList ? kind.page : 'Admin-Widgets.dc.html',
+      saveLabel: editing ? 'Save Changes' : 'Save Widget',
+      doneTitle: editing && kind ? kind.name + ' Feed Updated' : 'Widget Created',
+      steps: stepKeys.map((k) => stepNames[k]), step: s.step,
+      s1: sk === 'info', s2: sk === 'content', sT: sk === 'template', s3: sk === 'review', notS1: sk !== 'info', notS3: sk !== 'review',
+      showBrand: isWx, tplFilters: isWx, nsAppearance: t === 'rss',
+      tplDesc: isNews ? 'The template sets the layout, colors and fonts of the news screen. Stories come from the feed you set in Feed Content.' : 'The template sets the background, layout, colors and fonts of the weather screen.',
+      tplAria: isNews ? 'News templates' : 'Weather templates',
+      tplIcon: isNews ? 'newspaper' : 'cloud',
+      tplKinds: seg(s.tplKind, 'tplKind', [['all', 'All'], ['current', 'Current'], ['forecast', 'Forecast']]),
+      tplThemes: seg(s.tplTheme, 'tplTheme', [['all', 'All themes'], ['light', 'Light'], ['dark', 'Dark']]),
+      tpls: shownTpls.map((x) => ({
+        name: x.name, theme: x.theme, img: x.img, checked: x.id === s.tpl ? 'true' : 'false',
+        cls: 'cw-tpl' + (x.id === s.tpl ? ' is-on' : ''), brandCls: 'cw-brand cw-brand--' + x.theme,
+        pick: () => this.setState({ tpl: x.id })
+      })),
+      tplNone: shownTpls.length === 0,
+      tplPager, tplQ: s.tplQ,
+      tplNoneText: tq ? 'No templates match “' + s.tplQ.trim() + '”' : 'No templates match these filters',
+      setTplQ: (e) => this.setState({ tplQ: e && e.target ? e.target.value : '', tplPage: 1 }),
+      tplSelName: isWx && selTpl ? selTpl.name : '',
+      daysCls: 'dv-field' + (daysBad ? ' is-err' : ''),
+      daysInvalid: daysBad ? 'true' : 'false',
+      daysHelpCls: 'cw-help' + (daysBad ? ' is-err' : ''),
+      daysHelp: daysBad ? 'Enter a whole number from 1 to 5.' : 'Up to 5 days only.',
+      brand,
+      pvTpl: selTpl ? { img: selTpl.img, name: selTpl.name, brandCls: 'cw-brand cw-brand--' + selTpl.theme } : { img: '', name: '', brandCls: '' },
+      pvTplHint: sk === 'template' ? 'Pick a template to preview it here.' : 'You’ll choose the look of this screen in the Template step.',
       types, hasSrc,
       srcLabel: (t === 'weather' ? 'Weather' : 'News') + ' Source',
       srcGenLabel: t === 'weather' ? 'Generated Weather Feed' : 'Generated News Feed',
@@ -582,7 +791,7 @@ class Component extends DCLogic {
         this.setState({ slides: cur.concat(add) });
       },
       summary,
-      pv: { wx: mode === 'weather', news: mode === 'news', slide: mode === 'slide', asset: mode === 'asset', url: mode === 'url', isLive: t === 'live', script: mode === 'script' },
+      pv: { tpl: hasTpl && !!selTpl, tplPick: hasTpl && !selTpl, news: mode === 'news' && !hasTpl, slide: mode === 'slide', asset: mode === 'asset', url: mode === 'url' && !hasTpl, isLive: t === 'live', script: mode === 'script' },
       pvStyle, pvTitle: s.title || names[t] || '', pvLoads: 'Loads from ' + s.url,
       pvPlace: v.region === 'CA' ? (v.location || 'Toronto, ON') : 'ZIP ' + (v.zip || '79701'),
       pvTemp: temps[0] + unit,
@@ -596,11 +805,11 @@ class Component extends DCLogic {
       pvHlStyle: 'display: inline-block; padding: 8px 14px; border-radius: 4px; font-size: 36px; font-weight: 800; background: ' + v.hlBg + '; color: ' + v.hlColor,
       pvAssetStyle: 'position: absolute; inset: 0; width: 100%; height: 100%; object-fit: ' + (v.fit === 'Stretch' ? 'fill' : v.fit === 'Fit to screen' ? 'contain' : 'cover'),
       blocked,
-      next: () => { if (!blocked) this.setState({ step: Math.min(2, this.state.step + 1) }); },
+      next: () => { if (!blocked) this.setState({ step: Math.min(lastStep, this.state.step + 1) }); },
       back: () => this.setState({ step: Math.max(0, this.state.step - 1) }),
-      save: () => this.setState({ done: true }),
+      save: () => { saveFeed(); this.setState({ done: true }); },
       done: s.done,
-      doneText: '“' + s.title + '” was added to the widget catalog for ' + dealerName + '.',
+      doneText: editing ? 'Your changes to “' + s.title + '” were saved.' : '“' + s.title + '” was added to the widget catalog for ' + dealerName + '.',
       doneActions
     };
   }
