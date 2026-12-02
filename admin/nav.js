@@ -12,10 +12,22 @@
     'Admin-Create-Widget.dc.html',
     'Admin-Weather.dc.html',
     'Admin-News.dc.html',
-    'Admin-Feed.dc.html'
+    'Admin-Feed.dc.html',
+    'Dealer-Widgets.dc.html',
+    'Dealer-Create-Widget.dc.html',
+    'Dealer-Weather.dc.html',
+    'Dealer-News.dc.html',
+    'Dealer-Feed.dc.html',
+    'Admin-Playlists.dc.html',
+    'Admin-Playlist-Details.dc.html',
+    'Dealer-Playlists.dc.html',
+    'Dealer-Playlist-Details.dc.html'
   ];
+  // Dealer-* pages are the dealer's copies of the widget pages (built by tools/make-dealer-pages.js)
+  var IS_DEALER = /Dealer-[^/]*\.dc\.html$/.test(location.pathname);
+  var SIDE = IS_DEALER ? 'Dealer-' : 'Admin-';
   // Widgets with their own management page (instead of the shared Widget Details view)
-  var OWN_PAGE = { w3: 'Admin-Weather.dc.html', w25: 'Admin-News.dc.html', w31: 'Admin-Feed.dc.html' };
+  var OWN_PAGE = { w3: SIDE + 'Weather.dc.html', w25: SIDE + 'News.dc.html', w31: SIDE + 'Feed.dc.html' };
 
   // Weather has its own management page. The exported Widget Details page opens on
   // Weather, so send it there too.
@@ -60,7 +72,7 @@
       }
     }
   }
-  if (/Admin-Widgets\.dc\.html$/.test(location.pathname)) {
+  if (/(Admin|Dealer)-Widgets\.dc\.html$/.test(location.pathname)) {
     document.addEventListener('DOMContentLoaded', function () {
       markUnavailable();
       new MutationObserver(markUnavailable).observe(document.body, { childList: true, subtree: true });
@@ -70,7 +82,7 @@
   // Every screen in this mockup is a Super Admin screen. Pages like Create Widget never
   // set the role themselves, so the top bar fell back to the Dealer view.
   if (!/Admin-Sign-In\.dc\.html$/.test(location.pathname)) {
-    try { if (window.__dv2mem) window.__dv2mem.setItem('ntvRole', 'admin'); } catch (x) {}
+    try { if (window.__dv2mem) window.__dv2mem.setItem('ntvRole', IS_DEALER ? 'dealer' : 'admin'); } catch (x) {}
   }
 
   function toast(msg) {
@@ -90,13 +102,64 @@
     t._h = setTimeout(function () { t.style.opacity = '0'; }, 2500);
   }
 
+  // In-app links (data-nav) that open another page of this mockup, e.g. a playlist row → Playlist Details.
+  // The app keeps the picked item in an in-page store (ntvNav) that a page load wipes, so carry it over.
+  var NAV_FILES = { 'DealerPlaylists.dc.html': 'Playlists.dc.html', 'DealerPlaylistDetail.dc.html': 'Playlist-Details.dc.html' };
+  try {
+    var carried = sessionStorage.getItem('ntvNavCarry');
+    if (carried && window.__dv2mem) {
+      var cn = JSON.parse(carried);
+      cn.t = Date.now();
+      window.__dv2mem.setItem('ntvNav', JSON.stringify(cn));
+    }
+    sessionStorage.removeItem('ntvNavCarry');
+  } catch (x) {}
+  window.addEventListener('click', function (e) {
+    var el = e.target && e.target.closest && e.target.closest('[data-nav], a[href]');
+    if (!el) return;
+    var nav = null;
+    try { nav = el.hasAttribute('data-nav') ? JSON.parse(el.getAttribute('data-nav')) : null; } catch (x) { return; }
+    // Plain links such as the "Playlist" breadcrumb point at the app's internal page name
+    if (!nav) nav = { page: (el.getAttribute('href') || '').split('/').pop().split('#')[0] };
+    if (!nav || !NAV_FILES[nav.page]) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    try { sessionStorage.setItem('ntvNavCarry', JSON.stringify({ page: nav.page, filter: nav.filter || null })); } catch (x) {}
+    location.href = SIDE + NAV_FILES[nav.page];
+  }, true);
+
+  // Dealer top bar → Content › Widgets. The app has no dealer Widgets page in its link map.
+  if (IS_DEALER) {
+    window.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest && e.target.closest('a[href*="AdminWidgets.dc"], a[data-go="AdminWidgets.dc.html"], a[data-to="AdminWidgets.dc.html"]');
+      if (!a) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      location.href = 'Dealer-Widgets.dc.html';
+    }, true);
+  }
+
+  // "Sign in as Dealer": the dealer side only has the Widget module, so land there
+  window.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest && e.target.closest('a[data-go="DealerDashboard.dc.html"]');
+    if (!a) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    try { if (window.__dv2mem) window.__dv2mem.setItem('ntvRole', 'dealer'); } catch (x) {}
+    location.href = 'Dealer-Widgets.dc.html';
+  }, true);
+
   window.addEventListener('click', function (e) {
     var a = e.target && e.target.closest && e.target.closest('a[data-canvas-from]');
     if (!a) return;
     var target = decodeURIComponent(a.getAttribute('href') || '').split('/').pop().split('#')[0];
     if (!/\.dc\.html$/.test(target)) return;
+    // Only the Widget module exists on the dealer side, so signing in as a dealer lands there
+    if (target === 'Dealer-Dashboard.dc.html' && /Sign-In\.dc\.html$/.test(location.pathname)) target = 'Dealer-Widgets.dc.html';
+    // Top-bar links from a dealer page go to the dealer copy when there is one
+    if (IS_DEALER) { var d = target.replace(/^Admin-/, 'Dealer-'); if (PAGES.indexOf(d) !== -1) target = d; }
     if (PAGES.indexOf(target) === -1) {
-      var name = target.replace(/^Admin-/, '').replace(/\.dc\.html$/, '').replace(/-/g, ' ');
+      var name = target.replace(/^(Admin|Dealer)-/, '').replace(/\.dc\.html$/, '').replace(/-/g, ' ');
       toast(name + ' isn’t part of this mockup yet');
       return;
     }

@@ -18,7 +18,8 @@
     { id: 'nw-2004', title: 'Austin Morning Brief', desc: '', src: 'gen', dealer: 'd4', rss: 'https://www.austinbrief.example/feed.xml', results: '4', trans: '8', loop: '9', tpl: 'ticker-band', created: '2026-11-16T07:30:00' },
     { id: 'nw-2005', title: 'Toronto Local Desk', desc: 'Front desk headline rotation', src: 'gen', dealer: 'd7', rss: 'https://www.torontolocal.example/rss', results: '3', trans: '12', loop: '5', tpl: 'split-editorial', created: '2026-11-11T13:10:00' },
     { id: 'nw-2006', title: 'Yunken Burger Promo Desk', desc: '', src: 'ext', dealer: 'd5', url: 'https://feeds.yunkenburger.example/news/promos', tpl: 'digital-paper', created: '2026-11-06T11:55:00' },
-    { id: 'nw-2007', title: 'Seraph Wellness Journal', desc: 'Spa lobby reading', src: 'gen', dealer: 'd8', rss: 'https://journal.seraphskin.example/feed', results: '2', trans: '15', loop: '4', tpl: 'split-editorial', created: '2026-10-29T16:40:00' }
+    { id: 'nw-2007', title: 'Seraph Wellness Journal', desc: 'Spa lobby reading', src: 'gen', dealer: 'd8', rss: 'https://journal.seraphskin.example/feed', results: '2', trans: '15', loop: '4', tpl: 'split-editorial', created: '2026-10-29T16:40:00' },
+    { id: 'nw-2008', title: 'Ibanez Industry Updates', desc: 'Trade news for the warehouse', src: 'ext', dealer: 'd1', url: 'https://news.ibanezlighting.example/screens/industry', tpl: 'ticker-band', created: '2026-10-24T10:05:00' }
   ];
 
   var KEY = 'ntvNewsFeeds';

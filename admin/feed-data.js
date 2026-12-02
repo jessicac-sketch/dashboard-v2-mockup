@@ -26,7 +26,9 @@
     { id: 'fd-3005', title: 'Showroom Hours Banner', desc: 'Custom widget from the dealer', ftype: 'widget', dealer: 'd5', url: '', code: CLOCK, created: '2026-11-15T08:20:00' },
     { id: 'fd-3006', title: 'Menu Board Filler', desc: '', ftype: 'filler', dealer: 'd5', url: 'https://yunkenburger.example/screens/menu', created: '2026-11-12T12:00:00' },
     { id: 'fd-3007', title: 'Seraph Skin Promo Clip', desc: 'Spa lobby', ftype: 'video', dealer: 'd8', url: 'https://cdn.ntv360.example/assets/seraph-promo.mp4', created: '2026-11-08T10:45:00' },
-    { id: 'fd-3008', title: 'Station 4 Live Cam', desc: '', ftype: 'live', dealer: 'd6', url: 'https://stream.ntv360.example/live/station-4', created: '2026-11-03T07:55:00' }
+    { id: 'fd-3008', title: 'Station 4 Live Cam', desc: '', ftype: 'live', dealer: 'd6', url: 'https://stream.ntv360.example/live/station-4', created: '2026-11-03T07:55:00' },
+    { id: 'fd-3009', title: 'Ibanez Product Spotlight', desc: 'New fixtures poster', ftype: 'image', dealer: 'd1', url: 'https://cdn.ntv360.example/assets/ibanez-spotlight.jpg', created: '2026-10-28T09:30:00' },
+    { id: 'fd-3010', title: 'Ibanez Install Walkthrough', desc: 'Showroom demo video', ftype: 'video', dealer: 'd1', url: 'https://cdn.ntv360.example/assets/ibanez-install.mp4', created: '2026-10-19T14:10:00' }
   ];
 
   var KEY = 'ntvFeedFeeds';
