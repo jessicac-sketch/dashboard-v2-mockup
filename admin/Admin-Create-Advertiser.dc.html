@@ -1,0 +1,398 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--primary-main:#091635;--primary-800:#1a2643;--primary-700:#3b455e;--primary-600:#586176;--primary-500:#777f90;--primary-400:#9ba0ac;--primary-300:#c9ccd2;--primary-100:#e6e7ea;--primary-050:#f3f3f5;--primary-030:#fafafa;--white:#ffffff;--fg-primary:#091635;--fg-secondary:#586176;--fg-disabled:#5b6478;--bg-app:#fafafa;--bg-surface:#ffffff;--bg-disabled:#e5e7eb;--border:#e5e7eb;--accent-main:#d10334;--accent-500:#ee2913;--accent-300:#ffc28d;--accent-050:#ffebdc;--accent-030:#fff2e8;--nav-hover:#fd790233;--gradient-rose:#c41e5c;--gradient-red:#e8342a;--gradient-orange:#ff6b00;--danger-main:#e73535;--danger-600:#b82a2a;--danger-200:#f9d0d0;--danger-050:#fdf1f1;--success-main:#3adb30;--success-600:#1e7019;--success-050:#e3fae1;--warning-main:#ffa500;--warning-600:#875700;--warning-500:#af7100;--warning-200:#ffd485;--warning-050:#fff2db;--info-main:#095af3;--info-800:#03235d;--info-600:#0854e3;--info-400:#709ff8;--info-100:#dce8fd;--info-050:#eef4fe;--info-030:#f6f9fe;--teal-main:#26a69a;--teal-100:#d2edea;--hot-pink:#8e0064;--red-orange:#ff5900;--primary-30:#fafafa;--primary-200:#d8dadf;--primary-900:#0b1837;--primary-950:#060f24;--black:#000000;--accent-30:#fff2e8;--accent-50:#ffebdc;--accent-100:#ffe3cd;--accent-200:#ffd3b0;--accent-400:#fd7902;--accent-600:#cb0333;--danger-030:#fef8f8;--danger-100:#fbe1e1;--danger-300:#f7bdbd;--danger-500:#e83e3e;--success-400:#31b828;--warning-300:#ffc150;--teal-050:#e9f6f5;--teal-400:#3fb0a6;--teal-600:#196d65;--purple-main:#3926a6;--purple-050:#f4f3fa;--purple-600:#6152b8;--red-orange-main:#ff5900;--red-orange-050:#fff1e9;--red-orange-600:#ac3c00;--hot-pink-main:#8e0064;--hot-pink-050:#f9f1f7;--hot-pink-600:#a53383;--chart-1:#095af3;--chart-2:#c99eef;--chart-3:#32e080;--chart-4:#f6284e;--chart-5:#ffae00;--chart-6:#ffbf88;--status-online:#3adb30;--status-pending:#ff9d00;--status-offline:#f23a55;--status-inactive:#646c80;--status-unassigned:#9ba0ac;--fg-faint:#9ba0ac;--fg-toggle-view:#d10334;--bg-active:#091635;--bg-filter-option:#ffebdc;--bg-toggle-view:#fff2e8;--bg-toggle-view-fab:#091635;--container-border:#e5e7eb;--container-mid-surface:#ffffff;--state-lock:#f3f4f6;--state-outline:#9ba0ac;--list-bg:#ffffff;--list-border:#f3f3f5;--accent-action:#d10334;--shadow-card:2px 2px 32px 0 #d0d2da40;--shadow-soft:0 0 10px 0 #0000000d;--shadow-raised:0 6px 10px 0 #0000000d;--shadow-focus:0 0 10px 0 #d10334;--shadow-pop:2px 2px 32px 0 #d0d2da40;--size-1:4px;--size-2:8px;--size-2h:10px;--size-3:12px;--size-4:16px;--size-5:20px;--size-8:32px;--size-16:64px;--size-24:96px;--size-32:128px;--rem-half:2px;--rem-1:4px;--rem-1-half:6px;--rem-2:8px;--rem-2-half:10px;--rem-3:12px;--rem-4:16px;--rem-5:20px;--rem-6:24px;--rem-8:32px;--rem-10:40px;--rem-12:48px;--rem-16:64px;--global-padding:20px;--global-gap:20px;--card-padding:20px;--card-gap:16px;--card-text-gap:4px;--table-padding:20px;--table-cell-padding-x:16px;--table-gap:16px;--modal-padding:20px;--modal-gap:20px;--related-item-gap:8px;--component-stack-gap:16px;--group-separation-gap:24px;--section-spacing:32px;--radius-xs:4px;--radius-sm:6px;--radius-md:8px;--radius-lg:10px;--radius-pill:999px;--radius-full:9999px;--gradient-button:linear-gradient(90deg, #c41e5c -20%, #e8342a 78%, #ff6b00 144%);--gradient-button-hover:linear-gradient(40deg, #a00558 0%, #ef060f 50%, #d10334 100%);--gradient-brand:linear-gradient(135deg, #ff8500 15%, #f4310c 53%, #d10334 85%);--font-sans:"Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;--text-h1:700 40px/54px var(--font-sans);--text-h2:700 36px/52px var(--font-sans);--text-h3:700 32px/46px var(--font-sans);--text-h4:700 28px/42px var(--font-sans);--text-h5:700 24px/38px var(--font-sans);--text-h6:500 20px/32px var(--font-sans);--text-body-l:600 16px/24px var(--font-sans);--text-body:400 14px/24px var(--font-sans);--text-body-s:400 12px/20px var(--font-sans);--text-body-xs:600 10px/12px var(--font-sans);--text-body-xxs:600 8px/8px var(--font-sans);--text-btn-label-s:600 12px/16px var(--font-sans);--text-btn-label:600 14px/20px var(--font-sans);--text-display:700 44px/60px var(--font-sans);--text-p:400 14px/24px var(--font-sans);--text-p-bold:700 14px/24px var(--font-sans);--text-p-s:400 12px/20px var(--font-sans);--text-p-s-bold:700 12px/20px var(--font-sans);--text-p-xs:600 10px/12px var(--font-sans);--text-p-xxs:400 8px/8px var(--font-sans);--text-button-s:600 12px/16px var(--font-sans);--text-button-m:600 14px/20px var(--font-sans);--text-button-l:600 16px/24px var(--font-sans);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Super Admin · Create Advertiser</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support-v2.js"></script>
+<link rel="stylesheet" href="advertisers.css">
+<script src="advertisers.js"></script>
+<link rel="stylesheet" href="fit.css">
+<script src="nav.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #fafafa; color: #091635; font-family: Nunito, system-ui, sans-serif">
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ is_list }}" hint-placeholder-val="{{ false }}">
+<div class="pg-advertisers" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="network" active-item="Advertisers"></x-import></div><div class="dv-scroll"><main class="dv-main"><div class="dv-between dv-page-head"><h1 class="dv-h1">Advertiser</h1><a href="DealerNewAdvertiser.dc.html" class="ntv-btn ntv-btn--primary ntv-btn--default ntv-btn--xl" style="text-decoration: none"><span>Add Advertiser Profile</span><x-import component-from-global-scope="DV2.C.Icon" name="plus" size="{{ list.h1 }}"></x-import></a></div><section aria-label="Advertiser totals" style="display: flex; flex-wrap: wrap; gap: 20px"><div style="flex: 1 1 360px; min-width: 0; display: flex"><div style="width: 100%"><x-import component-from-global-scope="DV2.C.SummaryCard" variant="status" title="Total Advertisers" description="Weekly performance comparison" value="{{ list.h2 }}" icon="tag" tone="teal" active="{{ list.h3 }}" inactive="{{ list.h4 }}"></x-import></div></div><div style="flex: 1 1 360px; min-width: 0; display: flex"><div style="width: 100%"><x-import component-from-global-scope="DV2.C.SummaryCard" variant="trend" title="New Advertiser Registration" description="Advertisers you registered this week" value="3" icon="users" tone="success" period="This Week" direction="up" trend="+50%"></x-import></div></div><div style="flex: 1 1 360px; min-width: 0; display: flex"><div style="width: 100%"><x-import component-from-global-scope="DV2.C.SummaryCard" variant="trend" title="New Hosts Registration" description="Active hosts added this week" value="4" icon="map" tone="purple" period="Last Week" direction="down" trend="-8.3%"></x-import></div></div></section><div class="dv-between"><x-import component-from-global-scope="DV2.C.FilterBy" groups="{{ list.h5 }}" value="{{ list.h6 }}" on-change="{{ list.h7 }}"></x-import><div class="dv-row" style="flex-wrap: wrap; gap: 12px"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Advertiser Name, Category, Region or State" icon-left="magnifying-glass" icon-right="sparkles" label="Search advertisers" value="{{ list.h8 }}" on-change="{{ list.h9 }}" css="{{ list.h10 }}"></x-import><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="file-excel" on-click="{{ list.h11 }}">Export</x-import></div></div><x-import component-from-global-scope="DV2.C.FilterChips" page="{{ true }}" groups="{{ list.h12 }}" value="{{ list.h13 }}" on-change="{{ list.h14 }}"></x-import><section class="dv-card" aria-label="Advertiser's Data" style="display: flex; flex-direction: column; gap: 16px"><div class="dv-between"><div class="dv-row" style="gap: 20px"><h2 style="margin: 0; font-size: 16px; line-height: 24px; font-weight: 700">Advertiser’s Data</h2><div class="dv-legend" aria-label="Legend"><sc-for list="{{ list.L15 }}" as="i16" hint-placeholder-count="1"><span><span class="dv-dot" style="background: {{ i16.h17 }}"></span>{{ i16.h18 }}</span></sc-for></div></div><div class="dv-row"><x-import component-from-global-scope="DV2.C.IconButton" icon="arrows-rotate" label="Refresh table" variant="secondary" size="m" on-click="{{ list.h19 }}"></x-import><x-import component-from-global-scope="DV2.C.IconButton" icon="gear" label="Table settings" variant="secondary" size="m"></x-import></div></div><div class="dv-table"><div role="table" aria-label="Advertisers" style="min-width: 1100px"><div role="row" class="dv-tr dv-th" style="grid-template-columns: {{ list.h20 }}"><div style="text-align: center">#</div><div>Name</div><div>Region</div><div>State</div><div>Category</div><div>Content</div><div>Date Created</div><div>Actions</div></div><sc-for list="{{ list.L21 }}" as="i22" hint-placeholder-count="1"><div role="row" class="dv-tr" style="grid-template-columns: {{ i22.h23 }}; box-shadow: {{ i22.h24 }}"><div style="text-align: center">{{ i22.h25 }}</div><div><a class="dv-a" style="font-weight: 500; color: var(--fg-primary)" href="DealerAdvertiserDetail.dc.html" onClick="{{ i22.h26 }}" data-nav="{{ i22.h27 }}">{{ i22.h28 }}</a></div><div>{{ i22.h29 }}</div><div>{{ i22.h30 }}</div><div>{{ i22.h31 }}</div><div>{{ i22.h32 }}</div><div>{{ i22.h33 }}</div><div class="dv-row" style="gap: 2px"><a class="dv-ib dv-edit" aria-label="Modify advertiser" href="DealerAdvertiserDetail.dc.html" onClick="{{ i22.h34 }}" data-nav="{{ i22.h35 }}"><x-import component-from-global-scope="DV2.C.Icon" name="pen-to-square" size="{{ i22.h36 }}"></x-import></a><button type="button" class="dv-ib dv-danger" aria-label="Delete advertiser" onClick="{{ i22.h37 }}"><x-import component-from-global-scope="DV2.C.Icon" name="trash" size="{{ i22.h38 }}"></x-import></button></div></div></sc-for><sc-if value="{{ list.c39 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty" style="border-top: 1px solid var(--container-border)">No advertisers match your search.</div></sc-if></div></div></section><div class="dv-foot"><span><data>Showing {{ list.h40 }} of {{ list.h41 }} items</data></span><button type="button">Show More...</button></div></main></div><sc-if value="{{ list.c42 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.StatusModal" status="{{ list.h43 }}" title="{{ list.h44 }}" width="{{ list.h45 }}"><p class="dv-p" style="text-align: center">{{ list.h46 }}</p><div style="display: flex; justify-content: center; gap: 12px; margin-top: 20px"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h47 }}" on-click="{{ list.h48 }}">{{ list.h49 }}</x-import><sc-if value="{{ list.c50 }}" hint-placeholder-val="{{ false }}"><button type="button" class="ntv-btn ntv-btn--danger ntv-btn--xl" onClick="{{ list.h51 }}">Delete</button></sc-if></div></x-import></div></sc-if><x-import component-from-global-scope="DV2.C.Toast" t="{{ list.h52 }}"></x-import></div></div>
+</sc-if>
+<sc-if value="{{ is_create }}" hint-placeholder-val="{{ true }}">
+<div class="pg-new-advertiser" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="network" active-item="Advertisers"></x-import></div><div class="dv-scroll"><main class="dv-main"><x-import component-from-global-scope="DV2.C.Breadcrumbs" items="{{ create.h1 }}"></x-import><div style="display: grid; grid-template-columns: 420px minmax(0, 1fr); gap: 20px; align-items: stretch"><section class="dv-card" style="display: flex; flex-direction: column; gap: 14px"><div><h1 class="dv-h3">Advertisers Information</h1><p class="dv-sub">Fill in the details to create a new advertiser profile</p></div><div style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px 0"><button type="button" onClick="{{ create.h2 }}" style="width: 72px; height: 72px; border-radius: 999px; border: 0; background: var(--primary-100); color: var(--fg-secondary); cursor: pointer; display: flex; align-items: center; justify-content: center; overflow: hidden"><sc-if value="{{ create.c3 }}" hint-placeholder-val="{{ false }}"><img src="{{ create.h4 }}" alt="" style="width: 100%; height: 100%; object-fit: cover"></sc-if><sc-if value="{{ create.c5 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Icon" name="user" size="{{ create.h6 }}"></x-import></sc-if></button><span style="font-size: 12px; font-weight: 600">Profile Image</span><span class="dv-sub" style="font-size: 10px">Click to upload</span></div><div><label class="dv-label" for="na-name">Advertiser Name</label><input id="na-name" class="dv-field" placeholder="Ex. Cahaba Brewing" value="{{ create.h7 }}" onChange="{{ create.h8 }}"></div><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px"><div><span class="dv-label">Category</span><x-import component-from-global-scope="DV2.C.Select" size="l" placeholder="Select" options="{{ create.h9 }}" value="{{ create.h10 }}" on-change="{{ create.h11 }}"></x-import></div><div><span class="dv-label">General Category</span><x-import component-from-global-scope="DV2.C.Select" size="l" placeholder="Select" options="{{ create.h12 }}" value="{{ create.h13 }}" on-change="{{ create.h14 }}"></x-import></div></div><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px"><div><label class="dv-label" for="na-lat">Latitude</label><input id="na-lat" class="dv-field" placeholder="Ex. 33.2098" value="{{ create.h15 }}" disabled="{{ create.h16 }}"></div><div><label class="dv-label" for="na-lng">Longitude</label><input id="na-lng" class="dv-field" placeholder="Ex. -87.5692" value="{{ create.h17 }}" disabled="{{ create.h18 }}"></div></div><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px"><div><label class="dv-label" for="na-addr">Address</label><input id="na-addr" class="dv-field" placeholder="Pick on the map" value="{{ create.h19 }}" disabled="{{ create.h20 }}"></div><div><label class="dv-label" for="na-city">City</label><input id="na-city" class="dv-field" placeholder="City" value="{{ create.h21 }}" disabled="{{ create.h22 }}"></div></div><div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px"><div><label class="dv-label" for="na-st">State</label><input id="na-st" class="dv-field" value="{{ create.h23 }}" disabled="{{ create.h24 }}"></div><div><label class="dv-label" for="na-rg">Region</label><input id="na-rg" class="dv-field" value="{{ create.h25 }}" disabled="{{ create.h26 }}"></div><div><label class="dv-label" for="na-zip">Zipcode</label><input id="na-zip" class="dv-field" value="{{ create.h27 }}" disabled="{{ create.h28 }}"></div></div><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="m" icon-left="floppy-disk" icon-right="{{ create.h29 }}" disabled="{{ create.h30 }}" on-click="{{ create.h31 }}" css="{{ create.h32 }}">Save Advertiser Profile</x-import></section><section class="dv-card" style="display: flex; flex-direction: column; gap: 12px; min-width: 0"><div class="dv-between"><div><h2 class="dv-h3">Location Map</h2><p class="dv-sub">Search an address or pick from the suggestions</p></div><span class="dv-pill" style="background: var(--primary-100); color: var(--fg-secondary)"><x-import component-from-global-scope="DV2.C.Icon" name="location-dot" size="{{ create.h33 }}"></x-import>{{ create.h34 }}</span></div><div class="dv-row" style="gap: 10px; position: relative"><div style="flex: 1; position: relative"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search location, City or Address" icon-left="magnifying-glass" label="Search location" value="{{ create.h35 }}" on-change="{{ create.h36 }}"></x-import><sc-if value="{{ create.c37 }}" hint-placeholder-val="{{ false }}"><div class="dv-menu" role="listbox" style="left: 0; right: 0; top: 46px; max-height: 260px; overflow-y: auto"><sc-for list="{{ create.L38 }}" as="i39" hint-placeholder-count="1"><button type="button" role="option" class="sug" onClick="{{ i39.h40 }}"><span style="color: var(--danger-main)"><x-import component-from-global-scope="DV2.C.Icon" name="location-dot-solid" size="{{ i39.h41 }}"></x-import></span><span style="display: flex; flex-direction: column"><strong style="font-size: 14px; line-height: 20px">{{ i39.h42 }}</strong><span class="dv-sub">{{ i39.h43 }}</span></span></button></sc-for><sc-if value="{{ create.c44 }}" hint-placeholder-val="{{ false }}"><p class="dv-p" style="padding: 8px 14px"><data>No addresses in {{ create.h45 }} match.</data></p></sc-if></div></sc-if></div><div style="width: 210px; flex: none"><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ create.h46 }}" value="{{ create.h47 }}" on-change="{{ create.h48 }}"></x-import></div></div><div class="mini-map" style="flex: 1; height: auto; min-height: 520px; background-image: {{ create.h49 }}; background-size: 1880px 906px; background-position: {{ create.h50 }}"><sc-if value="{{ create.c51 }}" hint-placeholder-val="{{ false }}"><span class="mini-pin"><x-import component-from-global-scope="DV2.C.Icon" name="location-dot-solid" size="{{ create.h52 }}"></x-import></span></sc-if></div></section></div></main></div><sc-if value="{{ create.c53 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.StatusModal" status="success" title="Advertiser Created" width="{{ create.h54 }}"><p class="dv-p" style="text-align: center"><strong style="color: var(--fg-primary)">{{ create.h55 }}</strong> was added. Upload their content next so you can add it to playlists.</p><div style="display: flex; justify-content: center; gap: 12px; margin-top: 20px"><a href="DealerAdvertisers.dc.html" class="ntv-btn ntv-btn--primary ntv-btn--neutral ntv-btn--xl" style="text-decoration: none">Back to List</a><a href="DealerAdvertiserDetail.dc.html" onClick="{{ create.h56 }}" class="ntv-btn ntv-btn--primary ntv-btn--default ntv-btn--xl" style="text-decoration: none" data-nav="{{ create.h57 }}">Upload Content</a></div></x-import></div></sc-if></div></div>
+</sc-if>
+<sc-if value="{{ is_detail }}" hint-placeholder-val="{{ false }}">
+<div class="pg-advertiser-detail" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="network" active-item="Advertisers"></x-import></div><div class="dv-scroll"><main class="dv-main"><div class="dv-between"><x-import component-from-global-scope="DV2.C.Breadcrumbs" items="{{ detail.h1 }}"></x-import><button type="button" class="ntv-btn ntv-btn--primary ntv-btn--default ntv-btn--xl" onClick="{{ detail.h2 }}" style="background: var(--red-orange-main)"><span>Modify</span><x-import component-from-global-scope="DV2.C.Icon" name="gear" size="{{ detail.h3 }}"></x-import></button></div><section class="dv-card" style="display: flex; align-items: center; gap: 20px"><span class="dv-avatar" style="width: 64px; height: 64px; border-width: 3px; display: flex; align-items: center; justify-content: center"><x-import component-from-global-scope="DV2.C.Icon" name="tag" size="{{ detail.h4 }}"></x-import></span><div style="flex: 1; min-width: 0"><div class="dv-row" style="gap: 10px"><h1 style="margin: 0; font-size: 18px; line-height: 28px; font-weight: 700">{{ detail.h5 }}</h1><span class="dv-row" style="gap: 4px; font-size: 11px; color: {{ detail.h6 }}"><span class="dv-dot" style="background: {{ detail.h7 }}; width: 6px; height: 6px"></span>{{ detail.h8 }}</span></div><p class="dv-sub" style="font-size: 11px">Assigned Dealer: <strong style="color: var(--fg-primary)">Ibanez Lighting Inc.</strong> · Created by: <strong style="color: var(--fg-primary)">{{ detail.h9 }}</strong></p><p style="margin: 4px 0 0; font-size: 12px; line-height: 18px; font-weight: 600"><data>{{ detail.h10 }}, {{ detail.h11 }} {{ detail.h12 }} · {{ detail.h13 }}</data></p></div><div class="dv-row" style="gap: 8px"><sc-for list="{{ detail.L14 }}" as="i15" hint-placeholder-count="1"><span class="dv-tagpill" style="background: {{ i15.h16 }}; height: 24px; padding: 0 14px">{{ i15.h17 }}</span></sc-for></div></section><section style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px"><sc-for list="{{ detail.L18 }}" as="i19" hint-placeholder-count="1"><div class="dv-card" style="display: flex; flex-direction: column; gap: 16px"><div class="dv-between" style="align-items: flex-start; flex-wrap: nowrap"><div class="dv-row" style="gap: 14px; align-items: flex-start"><x-import component-from-global-scope="DV2.C.IconTile" icon="{{ i19.h20 }}" tone="{{ i19.h21 }}"></x-import><div><p style="margin: 0; font-size: 20px; line-height: 32px; font-weight: 700">{{ i19.h22 }}</p><p class="dv-sub" style="font-weight: 500">{{ i19.h23 }}</p></div></div><span style="font-size: 28px; line-height: 42px; font-weight: 700">{{ i19.h24 }}</span></div><div class="dv-between" style="font-size: 12px"><span class="dv-row" style="gap: 8px">Last Week <x-import component-from-global-scope="DV2.C.Trend" direction="down">-8.3%</x-import></span><span class="dv-row" style="gap: 8px">This Week <x-import component-from-global-scope="DV2.C.Trend" direction="up">+8.3%</x-import></span></div></div></sc-for></section><div style="display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 20px; align-items: start"><section class="dv-card" style="display: flex; flex-direction: column; gap: 16px; min-height: 420px"><div class="dv-between"><h2 class="dv-h3">Advertiser Contents</h2><span class="dv-sub"><data>All contents ({{ detail.h25 }})</data></span></div><div class="dv-between"><div class="dv-row"><x-import component-from-global-scope="DV2.C.FilterBy" groups="{{ detail.h26 }}" value="{{ detail.h27 }}" on-change="{{ detail.h28 }}"></x-import><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-left="arrow-up-from-bracket" icon-right="{{ detail.h29 }}" on-click="{{ detail.h30 }}">Upload Media</x-import></div><div class="dv-row"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Advertiser Content" icon-left="magnifying-glass" label="Search content" value="{{ detail.h31 }}" on-change="{{ detail.h32 }}" css="{{ detail.h33 }}"></x-import><div class="dv-vt" role="group" aria-label="View"><button type="button" aria-label="Grid view" aria-pressed="{{ detail.h34 }}" onClick="{{ detail.h35 }}"><x-import component-from-global-scope="DV2.C.Icon" name="grid-2" size="{{ detail.h36 }}"></x-import></button><button type="button" aria-label="List view" aria-pressed="{{ detail.h37 }}" onClick="{{ detail.h38 }}"><x-import component-from-global-scope="DV2.C.Icon" name="rectangle-history" size="{{ detail.h39 }}"></x-import></button></div></div></div><x-import component-from-global-scope="DV2.C.FilterChips" groups="{{ detail.h40 }}" value="{{ detail.h41 }}" on-change="{{ detail.h42 }}"></x-import><sc-if value="{{ detail.c43 }}" hint-placeholder-val="{{ false }}"><div class="dv-row" style="padding: 12px; border: 1px dashed var(--accent-action); border-radius: var(--radius-sm)"><span class="dv-spinner"></span><span style="flex: 1; font-size: 14px"><data>Uploading {{ detail.h44 }}…</data></span><div style="width: 240px"><x-import component-from-global-scope="DV2.C.ProgressBar" value="{{ detail.h45 }}"></x-import></div></div></sc-if><sc-if value="{{ detail.c46 }}" hint-placeholder-val="{{ false }}"><div class="dv-grid" style="grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px"><sc-for list="{{ detail.L47 }}" as="i48" hint-placeholder-count="1"><button type="button" onClick="{{ i48.h49 }}" style="padding: 0; border: {{ i48.h50 }}; border-radius: var(--radius-md); overflow: hidden; background: var(--bg-surface); cursor: pointer; text-align: left; font-family: inherit"><div class="dv-thumb" style="aspect-ratio: 16 / 10; border-radius: 0"><img src="{{ i48.h51 }}" alt=""><span style="position: absolute; left: 6px; top: 6px; padding: 0 6px; border-radius: 4px; background: #fff; font-size: 9px; line-height: 16px; font-weight: 700; color: {{ i48.h52 }}">{{ i48.h53 }}</span></div><div style="padding: 6px 8px; font-size: 11px; line-height: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--fg-primary)">{{ i48.h54 }}</div></button></sc-for></div></sc-if><sc-if value="{{ detail.c55 }}" hint-placeholder-val="{{ false }}"><div class="dv-table"><div role="table" aria-label="Advertiser contents"><div role="row" class="dv-tr dv-th" style="grid-template-columns: 80px 1.6fr 90px 110px 120px 1fr"><div>Thumbnail</div><div>File Name</div><div>File Type</div><div>Duration</div><div>Upload Date</div><div>Uploader</div></div><sc-for list="{{ detail.L56 }}" as="i57" hint-placeholder-count="1"><div role="row" class="dv-tr" onClick="{{ i57.h58 }}" style="grid-template-columns: 80px 1.6fr 90px 110px 120px 1fr; min-height: 52px; cursor: pointer"><div><span class="dv-thumb" style="display: block; width: 52px; height: 32px"><img src="{{ i57.h59 }}" alt=""></span></div><div>{{ i57.h60 }}</div><div><span style="font-size: 9px; font-weight: 700; color: {{ i57.h61 }}">{{ i57.h62 }}</span></div><div>{{ i57.h63 }}</div><div>{{ i57.h64 }}</div><div>{{ i57.h65 }}</div></div></sc-for></div></div></sc-if><sc-if value="{{ detail.c66 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty" style="flex: 1"><span style="color: var(--fg-primary)"><x-import component-from-global-scope="DV2.C.Icon" name="play" size="{{ detail.h67 }}"></x-import></span><strong style="font-size: 14px; color: var(--fg-primary)">No Contents Found</strong><span>Try uploading content for this advertiser.</span></div></sc-if></section><aside class="dv-card" style="display: flex; flex-direction: column; gap: 12px; min-height: 420px"><sc-if value="{{ detail.c68 }}" hint-placeholder-val="{{ false }}"><h2 class="dv-h3">Content Overview</h2><div class="dv-empty" style="flex: 1"><x-import component-from-global-scope="DV2.C.Icon" name="circle-info" size="{{ detail.h69 }}"></x-import><strong style="font-size: 14px; color: var(--fg-primary)">Click on a media item to view comprehensive details</strong><span>Includes stats, playlists, blocks and hosts.</span></div></sc-if><sc-if value="{{ detail.c70 }}" hint-placeholder-val="{{ false }}"><div class="dv-thumb" style="aspect-ratio: 16 / 9"><img src="{{ detail.h71 }}" alt=""><span style="position: absolute; left: 8px; top: 8px; padding: 0 6px; border-radius: 4px; background: #fff; font-size: 9px; line-height: 16px; font-weight: 700; color: {{ detail.h72 }}">{{ detail.h73 }}</span></div><div class="dv-between" style="flex-wrap: nowrap; align-items: flex-start"><div style="min-width: 0"><strong style="font-size: 15px; line-height: 22px">{{ detail.h74 }}</strong><p class="dv-sub" style="font-size: 11px"><data>{{ detail.h75 }} · {{ detail.h76 }}</data></p></div><div class="dv-row" style="gap: 6px"><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="m" icon-left="download" icon-right="{{ detail.h77 }}" on-click="{{ detail.h78 }}">Download</x-import><button type="button" class="dv-ib" aria-label="More" onClick="{{ detail.h79 }}"><x-import component-from-global-scope="DV2.C.Icon" name="ellipsis" size="{{ detail.h80 }}"></x-import></button></div></div><div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 12px; border-radius: var(--radius-sm); background: var(--bg-app)"><div class="dv-kv2"><span>Content Duration</span><span>{{ detail.h81 }}</span></div><div class="dv-kv2"><span>Content Size</span><span>{{ detail.h82 }}</span></div><div class="dv-kv2"><span>Total Plays (7 Days)</span><span>{{ detail.h83 }}</span></div><div class="dv-kv2"><span>Screens</span><span>{{ detail.h84 }}</span></div></div><div class="dv-tabs" role="tablist"><sc-for list="{{ detail.L85 }}" as="i86" hint-placeholder-count="1"><button type="button" role="tab" class="dv-tab" aria-selected="{{ i86.h87 }}" onClick="{{ i86.h88 }}" style="flex: 1">{{ i86.h89 }}</button></sc-for></div><sc-for list="{{ detail.L90 }}" as="i91" hint-placeholder-count="1"><a href="{{ i91.h92 }}" onClick="{{ i91.h93 }}" class="dv-row" style="gap: 10px; padding: 6px 4px; text-decoration: none; color: var(--fg-primary); font-size: 12px" data-nav="{{ i91.h94 }}"><span class="dv-sub" style="width: 16px">{{ i91.h95 }}</span><span style="color: var(--accent-action)"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i91.h96 }}" size="{{ i91.h97 }}"></x-import></span>{{ i91.h98 }}</a></sc-for><sc-if value="{{ detail.c99 }}" hint-placeholder-val="{{ false }}"><p class="dv-sub">Nothing here yet.</p></sc-if><button type="button" class="dv-a" onClick="{{ detail.h100 }}" style="align-self: flex-start; color: var(--danger-main); font-size: 12px; margin-top: auto">Delete content</button></sc-if></aside></div></main></div><sc-if value="{{ detail.c101 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="Advertiser Details" width="{{ detail.h102 }}" on-close="{{ detail.h103 }}"><div class="dv-between" style="margin-bottom: 12px"><p class="dv-sub">Update the advertiser’s details and status</p><div class="dv-row" style="gap: 10px"><span class="dv-p" style="font-size: 14px">{{ detail.h104 }}</span><x-import component-from-global-scope="DV2.C.Switch" checked="{{ detail.h105 }}" on-change="{{ detail.h106 }}" label="Advertiser active"></x-import></div></div><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px"><div style="grid-column: 1 / 3"><label class="dv-label" for="ea-name">Advertiser Name</label><input id="ea-name" class="dv-field" value="{{ detail.h107 }}" onChange="{{ detail.h108 }}"></div><div><span class="dv-label">Category</span><x-import component-from-global-scope="DV2.C.Select" size="l" options="{{ detail.h109 }}" value="{{ detail.h110 }}" on-change="{{ detail.h111 }}"></x-import></div><div><label class="dv-label" for="ea-city">City</label><input id="ea-city" class="dv-field" value="{{ detail.h112 }}" onChange="{{ detail.h113 }}"></div><div><label class="dv-label" for="ea-state">State</label><input id="ea-state" class="dv-field" value="{{ detail.h114 }}" onChange="{{ detail.h115 }}"></div><div><label class="dv-label" for="ea-region">Region</label><input id="ea-region" class="dv-field" value="{{ detail.h116 }}" onChange="{{ detail.h117 }}"></div></div><div style="display: flex; justify-content: space-between; gap: 12px; margin-top: 20px"><button type="button" class="ntv-btn ntv-btn--danger ntv-btn--xl" onClick="{{ detail.h118 }}">Delete Advertiser</button><div class="dv-row"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ detail.h119 }}" on-click="{{ detail.h120 }}">Cancel</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ detail.h121 }}" disabled="{{ detail.h122 }}" on-click="{{ detail.h123 }}">Update</x-import></div></div></x-import></div></sc-if><sc-if value="{{ detail.c124 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.StatusModal" status="{{ detail.h125 }}" title="{{ detail.h126 }}" width="{{ detail.h127 }}"><p class="dv-p" style="text-align: center">{{ detail.h128 }}</p><div style="display: flex; justify-content: center; gap: 12px; margin-top: 20px"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ detail.h129 }}" on-click="{{ detail.h130 }}">{{ detail.h131 }}</x-import><sc-if value="{{ detail.c132 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ detail.h133 }}" on-click="{{ detail.h134 }}">{{ detail.h135 }}</x-import></sc-if></div></x-import></div></sc-if><sc-if value="{{ detail.c136 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="Rename Content" width="{{ detail.h137 }}" on-close="{{ detail.h138 }}"><label class="dv-label" for="rn">File name</label><input id="rn" class="dv-field" value="{{ detail.h139 }}" onChange="{{ detail.h140 }}"><div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 20px"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ detail.h141 }}" on-click="{{ detail.h142 }}">Cancel</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ detail.h143 }}" on-click="{{ detail.h144 }}">Save</x-import></div></x-import></div></sc-if><x-import component-from-global-scope="DV2.C.Toast" t="{{ detail.h145 }}"></x-import></div></div>
+</sc-if>
+<sc-if value="{{ is_guest }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Raw" node="{{ guest }}"></x-import></sc-if>
+<sc-if value="{{ hasNotice }}" hint-placeholder-val="{{ false }}"><div role="status" style="position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 1000; padding: 10px 16px; border-radius: 4px; background: #091635; color: #ffffff; font-size: 14px; line-height: 20px">{{ notice }}</div></sc-if>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+// The page logic itself is the app's own (advertisers.js). These functions only compute what the markup above shows.
+const HOOKS = {};
+const __UNITLESS = /* @__PURE__ */ new Set(["zIndex", "opacity", "flex", "flexGrow", "flexShrink", "fontWeight", "lineHeight", "order", "zoom", "strokeWidth", "strokeDasharray", "strokeDashoffset", "strokeOpacity", "fillOpacity", "gridRow", "gridColumn", "gridRowStart", "gridRowEnd", "gridColumnStart", "gridColumnEnd", "gridArea", "aspectRatio", "WebkitLineClamp", "columnCount", "scale"]);
+const __px = (k, x) => x == null || x === false ? "" : typeof x === "number" && x !== 0 && !k.startsWith("--") && !__UNITLESS.has(k) ? x + "px" : x;
+const __st = (o) => Object.keys(o || {}).map((k) => {
+  const x = __px(k, o[k]);
+  return x === "" ? "" : (k.startsWith("--") ? k : k.replace(/[A-Z]/g, (m) => "-" + m.toLowerCase())) + ": " + x;
+}).filter(Boolean).join("; ");
+const BUILD = {
+  list: function(v, $s, $hk) {
+    const { s, NTV, Toast, DealerNav, SummaryCard, FilterBy, FilterChips } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = v.i14;
+    $o.h2 = v.total;
+    $o.h3 = v.activeCount;
+    $o.h4 = v.inactiveCount;
+    $o.h5 = v.filterGroups;
+    $o.h6 = v.filters;
+    $o.h7 = v.setFilters;
+    $o.h8 = v.query;
+    $o.h9 = v.setQuery;
+    $o.h10 = {
+      width: "460px",
+      maxWidth: "100%"
+    };
+    $o.h11 = v.exportIt;
+    $o.h12 = v.filterGroups;
+    $o.h13 = v.filters;
+    $o.h14 = v.setFilters;
+    $o.L15 = (v.legend || []).map((_g, $index) => {
+      const $o2 = {};
+      $o2.h17 = __px("background", `${s(_g?.color)}`);
+      $o2.h18 = _g?.label;
+      return $o2;
+    });
+    $o.h19 = v.refresh;
+    $o.h20 = __px("gridTemplateColumns", `${s(v.cols)}`);
+    $o.L21 = (v.rows || []).map((_r, $index) => {
+      const $o2 = {};
+      $o2.h23 = __px("gridTemplateColumns", `${s(v.cols)}`);
+      $o2.h24 = __px("boxShadow", `inset 4px 0 0 ${s(_r?.color)}`);
+      $o2.h25 = _r?.n;
+      $o2.h26 = _r?.open;
+      $o2.h27 = _r?.openNav;
+      $o2.h28 = _r?.name;
+      $o2.h29 = _r?.region;
+      $o2.h30 = _r?.state;
+      $o2.h31 = _r?.category;
+      $o2.h32 = _r?.content;
+      $o2.h33 = _r?.created;
+      $o2.h34 = _r?.edit;
+      $o2.h35 = _r?.editNav;
+      $o2.h36 = v.i14;
+      $o2.h37 = _r?.remove;
+      $o2.h38 = v.i14;
+      return $o2;
+    });
+    $o.c39 = !!v.empty;
+    if ($o.c39) {
+    }
+    $o.h40 = v.shown;
+    $o.h41 = v.total;
+    $o.c42 = !!v.del?.open;
+    if ($o.c42) {
+      $o.h43 = v.del?.status;
+      $o.h44 = v.del?.title;
+      $o.h45 = v.w460;
+      $o.h46 = v.del?.text;
+      $o.h47 = v.none;
+      $o.h48 = v.closeDel;
+      $o.h49 = v.del?.cancel;
+      $o.c50 = !!v.del?.can;
+      if ($o.c50) {
+        $o.h51 = v.doDelete;
+      }
+    }
+    $o.h52 = v.toast;
+    return $o;
+  },
+  create: function(v, $s, $hk) {
+    const { s, NTV, DealerNav } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = v.crumbs;
+    $o.h2 = v.pickPhoto;
+    $o.c3 = !!v.hasPhoto;
+    if ($o.c3) {
+      $o.h4 = v.photo;
+    }
+    $o.c5 = !!v.noPhoto;
+    if ($o.c5) {
+      $o.h6 = v.i24;
+    }
+    $o.h7 = v.name;
+    $o.h8 = v.setName;
+    $o.h9 = v.categories;
+    $o.h10 = v.category;
+    $o.h11 = v.setCategory;
+    $o.h12 = v.genCats;
+    $o.h13 = v.genCat;
+    $o.h14 = v.setGenCat;
+    $o.h15 = v.lat;
+    $o.h16 = v.yes;
+    $o.h17 = v.lng;
+    $o.h18 = v.yes;
+    $o.h19 = v.addrPicked;
+    $o.h20 = v.yes;
+    $o.h21 = v.city;
+    $o.h22 = v.yes;
+    $o.h23 = v.stCode;
+    $o.h24 = v.yes;
+    $o.h25 = v.region;
+    $o.h26 = v.yes;
+    $o.h27 = v.zip;
+    $o.h28 = v.yes;
+    $o.h29 = v.none;
+    $o.h30 = v.blocked;
+    $o.h31 = v.create;
+    $o.h32 = {
+      alignSelf: "flex-end"
+    };
+    $o.h33 = v.i10;
+    $o.h34 = v.mapLabel;
+    $o.h35 = v.addr;
+    $o.h36 = v.setAddr;
+    $o.c37 = !!v.showSug;
+    if ($o.c37) {
+      $o.L38 = (v.sugs || []).map((_g, $index) => {
+        const $o2 = {};
+        $o2.h40 = _g?.pick;
+        $o2.h41 = v.i14;
+        $o2.h42 = _g?.line1;
+        $o2.h43 = _g?.line2;
+        return $o2;
+      });
+      $o.c44 = !!v.noSug;
+      if ($o.c44) {
+        $o.h45 = v.stateName;
+      }
+    }
+    $o.h46 = v.states;
+    $o.h47 = v.state;
+    $o.h48 = v.setStateF;
+    $o.h49 = __px("backgroundImage", `url(${s(v.map)})`);
+    $o.h50 = __px("backgroundPosition", `${s(v.pos)}`);
+    $o.c51 = !!v.picked;
+    if ($o.c51) {
+      $o.h52 = v.i32;
+    }
+    $o.c53 = !!v.done;
+    if ($o.c53) {
+      $o.h54 = v.w460;
+      $o.h55 = v.name;
+      $o.h56 = v.view;
+      $o.h57 = v.viewNav;
+    }
+    return $o;
+  },
+  detail: function(v, $s, $hk) {
+    const { s, NTV, Toast, DealerNav, FilterBy, FilterChips } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = v.crumbs;
+    $o.h2 = v.openEdit;
+    $o.h3 = v.i12;
+    $o.h4 = v.i24;
+    $o.h5 = v.a?.name;
+    $o.h6 = __px("color", `${s(v.a?.color)}`);
+    $o.h7 = __px("background", `${s(v.a?.color)}`);
+    $o.h8 = v.a?.status;
+    $o.h9 = v.a?.createdBy;
+    $o.h10 = v.a?.city;
+    $o.h11 = v.a?.state;
+    $o.h12 = v.a?.region;
+    $o.h13 = v.a?.category;
+    $o.L14 = (v.tags || []).map((_t, $index) => {
+      const $o2 = {};
+      $o2.h16 = __px("background", `${s(_t?.color)}`);
+      $o2.h17 = _t?.name;
+      return $o2;
+    });
+    $o.L18 = (v.cards || []).map((_k, $index) => {
+      const $o2 = {};
+      $o2.h20 = _k?.icon;
+      $o2.h21 = _k?.tone;
+      $o2.h22 = _k?.label;
+      $o2.h23 = _k?.desc;
+      $o2.h24 = _k?.value;
+      return $o2;
+    });
+    $o.h25 = v.contentCount;
+    $o.h26 = v.filterGroups;
+    $o.h27 = v.filters;
+    $o.h28 = v.setFilters;
+    $o.h29 = v.none;
+    $o.h30 = v.upload;
+    $o.h31 = v.q;
+    $o.h32 = v.setQ;
+    $o.h33 = {
+      width: "260px"
+    };
+    $o.h34 = v.isGrid;
+    $o.h35 = v.toGrid;
+    $o.h36 = v.i14;
+    $o.h37 = v.isList;
+    $o.h38 = v.toList;
+    $o.h39 = v.i14;
+    $o.h40 = v.filterGroups;
+    $o.h41 = v.filters;
+    $o.h42 = v.setFilters;
+    $o.c43 = !!v.uploading;
+    if ($o.c43) {
+      $o.h44 = v.upName;
+      $o.h45 = v.upPct;
+    }
+    $o.c46 = !!v.isGrid;
+    if ($o.c46) {
+      $o.L47 = (v.content || []).map((_c, $index) => {
+        const $o2 = {};
+        $o2.h49 = _c?.pick;
+        $o2.h50 = __px("border", `2px solid ${s(_c?.border)}`);
+        $o2.h51 = _c?.image;
+        $o2.h52 = __px("color", `${s(_c?.badgeColor)}`);
+        $o2.h53 = _c?.badge;
+        $o2.h54 = _c?.title;
+        return $o2;
+      });
+    }
+    $o.c55 = !!v.isList;
+    if ($o.c55) {
+      $o.L56 = (v.content || []).map((_c, $index) => {
+        const $o2 = {};
+        $o2.h58 = _c?.pick;
+        $o2.h59 = _c?.image;
+        $o2.h60 = _c?.title;
+        $o2.h61 = __px("color", `${s(_c?.badgeColor)}`);
+        $o2.h62 = _c?.badge;
+        $o2.h63 = _c?.duration;
+        $o2.h64 = _c?.uploaded;
+        $o2.h65 = _c?.uploader;
+        return $o2;
+      });
+    }
+    $o.c66 = !!v.noContent;
+    if ($o.c66) {
+      $o.h67 = v.i24;
+    }
+    $o.c68 = !!v.ov?.none;
+    if ($o.c68) {
+      $o.h69 = v.i24;
+    }
+    $o.c70 = !!v.ov?.has;
+    if ($o.c70) {
+      $o.h71 = v.ov?.image;
+      $o.h72 = __px("color", `${s(v.ov?.badgeColor)}`);
+      $o.h73 = v.ov?.badge;
+      $o.h74 = v.ov?.title;
+      $o.h75 = v.ov?.by;
+      $o.h76 = v.ov?.uploaded;
+      $o.h77 = v.none;
+      $o.h78 = v.ov?.download;
+      $o.h79 = v.ov?.rename;
+      $o.h80 = v.i14;
+      $o.h81 = v.ov?.duration;
+      $o.h82 = v.ov?.size;
+      $o.h83 = v.ov?.plays;
+      $o.h84 = v.ov?.screens;
+      $o.L85 = (v.ovTabs || []).map((_t, $index) => {
+        const $o2 = {};
+        $o2.h87 = _t?.on;
+        $o2.h88 = _t?.pick;
+        $o2.h89 = _t?.label;
+        return $o2;
+      });
+      $o.L90 = (v.ov?.list || []).map((_x, $index) => {
+        const $o2 = {};
+        $o2.h92 = _x?.href;
+        $o2.h93 = _x?.go;
+        $o2.h94 = _x?.goNav;
+        $o2.h95 = _x?.n;
+        $o2.h96 = _x?.icon;
+        $o2.h97 = v.i10;
+        $o2.h98 = _x?.name;
+        return $o2;
+      });
+      $o.c99 = !!v.ov?.empty;
+      if ($o.c99) {
+      }
+      $o.h100 = v.ov?.remove;
+    }
+    $o.c101 = !!v.m?.edit;
+    if ($o.c101) {
+      $o.h102 = v.w600;
+      $o.h103 = v.closeModal;
+      $o.h104 = v.e?.statusLabel;
+      $o.h105 = v.e?.active;
+      $o.h106 = v.e?.setActive;
+      $o.h107 = v.e?.name;
+      $o.h108 = v.e?.setName;
+      $o.h109 = v.categories;
+      $o.h110 = v.e?.category;
+      $o.h111 = v.e?.setCategory;
+      $o.h112 = v.e?.city;
+      $o.h113 = v.e?.setCity;
+      $o.h114 = v.e?.state;
+      $o.h115 = v.e?.setStateV;
+      $o.h116 = v.e?.region;
+      $o.h117 = v.e?.setRegion;
+      $o.h118 = v.openDelete;
+      $o.h119 = v.none;
+      $o.h120 = v.closeModal;
+      $o.h121 = v.none;
+      $o.h122 = v.e?.invalid;
+      $o.h123 = v.askSave;
+    }
+    $o.c124 = !!v.m?.confirm;
+    if ($o.c124) {
+      $o.h125 = v.cf?.status;
+      $o.h126 = v.cf?.title;
+      $o.h127 = v.w460;
+      $o.h128 = v.cf?.text;
+      $o.h129 = v.none;
+      $o.h130 = v.cf?.cancel;
+      $o.h131 = v.cf?.cancelLabel;
+      $o.c132 = !!v.cf?.can;
+      if ($o.c132) {
+        $o.h133 = v.none;
+        $o.h134 = v.cf?.ok;
+        $o.h135 = v.cf?.okLabel;
+      }
+    }
+    $o.c136 = !!v.m?.rename;
+    if ($o.c136) {
+      $o.h137 = v.w460;
+      $o.h138 = v.closeModal;
+      $o.h139 = v.renameVal;
+      $o.h140 = v.setRename;
+      $o.h141 = v.none;
+      $o.h142 = v.closeModal;
+      $o.h143 = v.none;
+      $o.h144 = v.doRename;
+    }
+    $o.h145 = v.toast;
+    return $o;
+  }
+};
+
+class Component extends DCLogic {
+componentDidMount() {
+this.live = true;
+this.start = () => { if (!this.live || this.app || !window.DV2) return; this.app = window.DV2.host(this, {"role":"admin","start":"create"}); this.app.mount(); this.forceUpdate(); };
+window.addEventListener('dv2-ready', this.start);
+this.start();
+}
+componentWillUnmount() { this.live = false; window.removeEventListener('dv2-ready', this.start); if (this.app) this.app.unmount(); }
+renderVals() { return this.app ? this.app.vals(BUILD) : { ready: false, hasNotice: false, is_guest: false }; }
+}
+</script>
+</body>
+</html>
+<!-- generated 2dbafd94338f -->

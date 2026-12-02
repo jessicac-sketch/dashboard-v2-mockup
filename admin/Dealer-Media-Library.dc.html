@@ -1,0 +1,850 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--primary-main:#091635;--primary-800:#1a2643;--primary-700:#3b455e;--primary-600:#586176;--primary-500:#777f90;--primary-400:#9ba0ac;--primary-300:#c9ccd2;--primary-100:#e6e7ea;--primary-050:#f3f3f5;--primary-030:#fafafa;--white:#ffffff;--fg-primary:#091635;--fg-secondary:#586176;--fg-disabled:#5b6478;--bg-app:#fafafa;--bg-surface:#ffffff;--bg-disabled:#e5e7eb;--border:#e5e7eb;--accent-main:#d10334;--accent-500:#ee2913;--accent-300:#ffc28d;--accent-050:#ffebdc;--accent-030:#fff2e8;--nav-hover:#fd790233;--gradient-rose:#c41e5c;--gradient-red:#e8342a;--gradient-orange:#ff6b00;--danger-main:#e73535;--danger-600:#b82a2a;--danger-200:#f9d0d0;--danger-050:#fdf1f1;--success-main:#3adb30;--success-600:#1e7019;--success-050:#e3fae1;--warning-main:#ffa500;--warning-600:#875700;--warning-500:#af7100;--warning-200:#ffd485;--warning-050:#fff2db;--info-main:#095af3;--info-800:#03235d;--info-600:#0854e3;--info-400:#709ff8;--info-100:#dce8fd;--info-050:#eef4fe;--info-030:#f6f9fe;--teal-main:#26a69a;--teal-100:#d2edea;--hot-pink:#8e0064;--red-orange:#ff5900;--primary-30:#fafafa;--primary-200:#d8dadf;--primary-900:#0b1837;--primary-950:#060f24;--black:#000000;--accent-30:#fff2e8;--accent-50:#ffebdc;--accent-100:#ffe3cd;--accent-200:#ffd3b0;--accent-400:#fd7902;--accent-600:#cb0333;--danger-030:#fef8f8;--danger-100:#fbe1e1;--danger-300:#f7bdbd;--danger-500:#e83e3e;--success-400:#31b828;--warning-300:#ffc150;--teal-050:#e9f6f5;--teal-400:#3fb0a6;--teal-600:#196d65;--purple-main:#3926a6;--purple-050:#f4f3fa;--purple-600:#6152b8;--red-orange-main:#ff5900;--red-orange-050:#fff1e9;--red-orange-600:#ac3c00;--hot-pink-main:#8e0064;--hot-pink-050:#f9f1f7;--hot-pink-600:#a53383;--chart-1:#095af3;--chart-2:#c99eef;--chart-3:#32e080;--chart-4:#f6284e;--chart-5:#ffae00;--chart-6:#ffbf88;--status-online:#3adb30;--status-pending:#ff9d00;--status-offline:#f23a55;--status-inactive:#646c80;--status-unassigned:#9ba0ac;--fg-faint:#9ba0ac;--fg-toggle-view:#d10334;--bg-active:#091635;--bg-filter-option:#ffebdc;--bg-toggle-view:#fff2e8;--bg-toggle-view-fab:#091635;--container-border:#e5e7eb;--container-mid-surface:#ffffff;--state-lock:#f3f4f6;--state-outline:#9ba0ac;--list-bg:#ffffff;--list-border:#f3f3f5;--accent-action:#d10334;--shadow-card:2px 2px 32px 0 #d0d2da40;--shadow-soft:0 0 10px 0 #0000000d;--shadow-raised:0 6px 10px 0 #0000000d;--shadow-focus:0 0 10px 0 #d10334;--shadow-pop:2px 2px 32px 0 #d0d2da40;--size-1:4px;--size-2:8px;--size-2h:10px;--size-3:12px;--size-4:16px;--size-5:20px;--size-8:32px;--size-16:64px;--size-24:96px;--size-32:128px;--rem-half:2px;--rem-1:4px;--rem-1-half:6px;--rem-2:8px;--rem-2-half:10px;--rem-3:12px;--rem-4:16px;--rem-5:20px;--rem-6:24px;--rem-8:32px;--rem-10:40px;--rem-12:48px;--rem-16:64px;--global-padding:20px;--global-gap:20px;--card-padding:20px;--card-gap:16px;--card-text-gap:4px;--table-padding:20px;--table-cell-padding-x:16px;--table-gap:16px;--modal-padding:20px;--modal-gap:20px;--related-item-gap:8px;--component-stack-gap:16px;--group-separation-gap:24px;--section-spacing:32px;--radius-xs:4px;--radius-sm:6px;--radius-md:8px;--radius-lg:10px;--radius-pill:999px;--radius-full:9999px;--gradient-button:linear-gradient(90deg, #c41e5c -20%, #e8342a 78%, #ff6b00 144%);--gradient-button-hover:linear-gradient(40deg, #a00558 0%, #ef060f 50%, #d10334 100%);--gradient-brand:linear-gradient(135deg, #ff8500 15%, #f4310c 53%, #d10334 85%);--font-sans:"Nunito", ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif;--text-h1:700 40px/54px var(--font-sans);--text-h2:700 36px/52px var(--font-sans);--text-h3:700 32px/46px var(--font-sans);--text-h4:700 28px/42px var(--font-sans);--text-h5:700 24px/38px var(--font-sans);--text-h6:500 20px/32px var(--font-sans);--text-body-l:600 16px/24px var(--font-sans);--text-body:400 14px/24px var(--font-sans);--text-body-s:400 12px/20px var(--font-sans);--text-body-xs:600 10px/12px var(--font-sans);--text-body-xxs:600 8px/8px var(--font-sans);--text-btn-label-s:600 12px/16px var(--font-sans);--text-btn-label:600 14px/20px var(--font-sans);--text-display:700 44px/60px var(--font-sans);--text-p:400 14px/24px var(--font-sans);--text-p-bold:700 14px/24px var(--font-sans);--text-p-s:400 12px/20px var(--font-sans);--text-p-s-bold:700 12px/20px var(--font-sans);--text-p-xs:600 10px/12px var(--font-sans);--text-p-xxs:400 8px/8px var(--font-sans);--text-button-s:600 12px/16px var(--font-sans);--text-button-m:600 14px/20px var(--font-sans);--text-button-l:600 16px/24px var(--font-sans);}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dealer · Media Library</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support-v2.js"></script>
+<link rel="stylesheet" href="media.css">
+<script src="media.js"></script>
+<link rel="stylesheet" href="fit.css">
+<script src="nav.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #fafafa; color: #091635; font-family: Nunito, system-ui, sans-serif">
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}">
+<sc-if value="{{ is_list }}" hint-placeholder-val="{{ true }}">
+<div class="{{ list.h1 }}" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="content" active-item="Media Library"></x-import></div><div class="dv-scroll"><main class="dv-main"><div class="dv-between dv-page-head"><h1 class="dv-h1">Media Library</h1><div class="dv-row"><sc-if value="{{ list.c2 }}" hint-placeholder-val="{{ false }}"></sc-if><sc-if value="{{ list.nc2 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="folder-plus" class-name="ml-btn-nf" on-click="{{ list.h3 }}">New Folder</x-import></sc-if><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="arrow-up-from-bracket" on-click="{{ list.h4 }}">Upload Media</x-import></div></div><section style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px"><sc-for list="{{ list.L5 }}" as="i6" hint-placeholder-count="1"><button type="button" class="dv-card ml-stat" onClick="{{ i6.h7 }}" style="cursor: pointer; font-family: inherit; text-align: left; color: var(--fg-primary); border-color: {{ i6.h8 }}"><div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; width: 100%"><div class="dv-row" style="gap: 16px; align-items: center; flex-wrap: nowrap; min-width: 0"><x-import component-from-global-scope="DV2.C.IconTile" icon="{{ i6.h9 }}" tone="{{ i6.h10 }}"></x-import><div style="display: flex; flex-direction: column; gap: 4px; min-width: 0"><p style="margin: 0; font-size: 20px; line-height: 32px; font-weight: 700">{{ i6.h11 }}</p><p class="dv-sub" style="margin: 0; font-size: 12px; line-height: 20px; font-weight: 500">{{ i6.h12 }}</p></div></div><span style="font-size: 28px; line-height: 42px; font-weight: 700">{{ i6.h13 }}</span></div><div class="dv-between" style="width: 100%; align-items: center; min-height: 28px; font-size: 12px; line-height: 20px"><span class="dv-row" style="gap: 8px">Last Week <x-import component-from-global-scope="DV2.C.Trend" direction="down">{{ i6.h14 }}</x-import></span><span class="dv-row" style="gap: 8px">This Week <x-import component-from-global-scope="DV2.C.Trend" direction="up">{{ i6.h15 }}</x-import></span></div></button></sc-for></section><div class="dv-between ml-tools"><div class="dv-row ml-tools-l" style="gap: 16px"><div class="ml-typesel" style="width: 210px; flex: none"><x-import component-from-global-scope="DV2.C.list_TypeFilter" options="{{ list.h16 }}" value="{{ list.h17 }}" on-pick="{{ list.h18 }}"></x-import></div><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="arrow-down-a-z" class-name="ml-btn-nf" on-click="{{ list.h19 }}">{{ list.h20 }}</x-import><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="user" class-name="ml-btn-nf" on-click="{{ list.h21 }}">Filter By User</x-import><x-import component-from-global-scope="DV2.C.FilterTags" tags="{{ list.h22 }}" on-clear="{{ list.h23 }}"></x-import></div><div class="dv-row ml-tools-r" style="gap: 12px"><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Images, Videos or Widgets" icon-left="magnifying-glass" icon-right="sparkles" label="Search media" value="{{ list.h24 }}" on-change="{{ list.h25 }}" class-name="ml-search"></x-import><sc-if value="{{ list.c26 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="x" class-name="ml-btn-nf" on-click="{{ list.h27 }}">Unmark All</x-import></sc-if><sc-if value="{{ list.c28 }}" hint-placeholder-val="{{ false }}"></sc-if><sc-if value="{{ list.nc28 }}" hint-placeholder-val="{{ false }}"><span title="{{ list.h29 }}"><x-import component-from-global-scope="DV2.C.Button" variant="secondary" size="xl" icon-right="arrows-rotate" class-name="ml-btn-nf" disabled="{{ list.h30 }}" on-click="{{ list.h31 }}">Bulk Move</x-import></span></sc-if><span title="{{ list.h32 }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="trash" disabled="{{ list.h33 }}" on-click="{{ list.h34 }}">Bulk Delete</x-import></span></div></div><div class="{{ list.h35 }}"><section class="dv-card ml-pane ml-main"><sc-if value="{{ list.c36 }}" hint-placeholder-val="{{ false }}"></sc-if><sc-if value="{{ list.nc36 }}" hint-placeholder-val="{{ false }}"><div class="dv-between"><button type="button" class="ml-sec" onClick="{{ list.h37 }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ list.h38 }}" size="{{ list.h39 }}"></x-import>Folders <span class="dv-sub" style="font-size: 14px"><data>({{ list.h40 }})</data></span></button><button type="button" class="dv-a" onClick="{{ list.h41 }}" aria-haspopup="dialog" style="font-size: 12px; font-weight: 500">View all ›</button></div></sc-if><sc-if value="{{ list.c42 }}" hint-placeholder-val="{{ false }}"><div class="ml-fgrid"><sc-for list="{{ list.L43 }}" as="i44" hint-placeholder-count="1"><div class="{{ i44.h45 }}" role="button" tabIndex="0" aria-pressed="{{ i44.h46 }}" onClick="{{ i44.h47 }}" onDoubleClick="{{ i44.h48 }}" onMouseDown="{{ i44.h49 }}" onKeyDown="{{ i44.h50 }}" onDragOver="{{ i44.h51 }}" onDragLeave="{{ i44.h52 }}" onDrop="{{ i44.h53 }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i44.h54 }}" size="{{ i44.h55 }}"></x-import><span class="ml-fname"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ i44.h56 }}</span><sc-if value="{{ i44.c57 }}" hint-placeholder-val="{{ false }}"><span class="ml-fdup" title="{{ i44.h58 }}">{{ i44.h59 }}</span></sc-if></span><button type="button" class="dv-ib ml-fbtn" aria-label="{{ i44.h60 }}" aria-haspopup="menu" aria-expanded="{{ i44.h61 }}" onClick="{{ i44.h62 }}"><x-import component-from-global-scope="DV2.C.Icon" name="ellipsis" size="{{ i44.h63 }}" css="{{ i44.h64 }}"></x-import></button><sc-if value="{{ i44.c65 }}" hint-placeholder-val="{{ false }}"><div class="dv-menu ml-fmenu" role="menu" onClick="{{ i44.h66 }}" style="top: {{ i44.h67 }}; right: 0; min-width: 170px"><button type="button" role="menuitem" class="dv-mi" onClick="{{ i44.h68 }}" style="color: var(--accent-action)"><x-import component-from-global-scope="DV2.C.Icon" name="pencil" size="{{ i44.h69 }}"></x-import><span style="color: var(--fg-primary)">Rename</span></button><button type="button" role="menuitem" class="dv-mi" onClick="{{ i44.h70 }}" style="color: var(--accent-action)"><x-import component-from-global-scope="DV2.C.Icon" name="arrows-rotate" size="{{ i44.h71 }}"></x-import><span style="color: var(--fg-primary)">Reassign</span></button><button type="button" role="menuitem" class="dv-mi" onClick="{{ i44.h72 }}" style="color: var(--accent-action)"><x-import component-from-global-scope="DV2.C.Icon" name="copy" size="{{ i44.h73 }}"></x-import><span style="color: var(--fg-primary)">Duplicate</span></button><button type="button" role="menuitem" class="dv-mi dv-danger" onClick="{{ i44.h74 }}"><x-import component-from-global-scope="DV2.C.Icon" name="trash" size="{{ i44.h75 }}"></x-import>Delete</button></div></sc-if></div></sc-for></div></sc-if><button type="button" class="ml-sec" onClick="{{ list.h76 }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ list.h77 }}" size="{{ list.h78 }}"></x-import>Media Contents <span class="dv-sub" style="font-size: 14px"><data>({{ list.h79 }})</data></span></button><sc-if value="{{ list.c80 }}" hint-placeholder-val="{{ false }}"><div class="{{ list.h81 }}" onDragOver="{{ list.h82 }}" onDragLeave="{{ list.h83 }}" onDrop="{{ list.h84 }}"><div class="ml-mgrid" aria-busy="{{ list.h85 }}"><sc-if value="{{ list.c86 }}" hint-placeholder-val="{{ false }}"><sc-for list="{{ list.L87 }}" as="i88" hint-placeholder-count="1"><div class="ml-skel" aria-hidden="true"><span class="ml-skel-img"></span><span class="ml-skel-row"><span class="ml-skel-line"></span><span class="ml-skel-dot"></span></span></div></sc-for></sc-if><sc-if value="{{ list.nc86 }}" hint-placeholder-val="{{ false }}"><sc-for list="{{ list.L89 }}" as="i90" hint-placeholder-count="1"><x-import component-from-global-scope="DV2.C.list_MediaCard" c="{{ i90.h91 }}"></x-import></sc-for></sc-if></div><sc-if value="{{ list.c92 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty">No media match these filters.</div></sc-if></div></sc-if><div class="dv-between ml-foot"><span class="dv-sub" style="font-size: 11px"><data>Showing {{ list.h93 }} of {{ list.h94 }} items</data></span><sc-if value="{{ list.c95 }}" hint-placeholder-val="{{ false }}"><button type="button" class="dv-a" onClick="{{ list.h96 }}" style="font-size: 11px; font-weight: 500; color: var(--fg-primary)">Show More...</button></sc-if></div></section><sc-if value="{{ list.c97 }}" hint-placeholder-val="{{ false }}"><aside class="{{ list.h98 }}" onDragOver="{{ list.h99 }}" onDragLeave="{{ list.h100 }}" onDrop="{{ list.h101 }}"><div class="ml-pnl-head"><h2 class="ml-pnl-title"><x-import component-from-global-scope="DV2.C.Icon" name="folder" size="{{ list.h102 }}"></x-import><span>{{ list.h103 }}</span></h2><button type="button" class="ml-pnl-x" aria-label="Close folder" onClick="{{ list.h104 }}"><x-import component-from-global-scope="DV2.C.Icon" name="x" size="{{ list.h105 }}"></x-import></button></div><div class="ml-pnl-info"><div class="ml-pnl-row ml-pnl-row--top"><div class="ml-pnl-kv"><span>Assigned Host</span><span title="{{ list.h106 }}">{{ list.h107 }}</span></div><div class="ml-pnl-kv"><span>Assigned Advertiser</span><span title="{{ list.h108 }}">{{ list.h109 }}</span></div></div><div class="ml-pnl-row"><div class="ml-pnl-kv"><span>Date Created</span><span>{{ list.h110 }}</span></div><div class="ml-pnl-kv"><span>Date Modified</span><span>{{ list.h111 }}</span></div></div></div><div class="ml-pnl-media"><span class="ml-pnl-label">Media Contents <span><data>({{ list.h112 }})</data></span></span><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Images, Videos or Widgets" icon-left="magnifying-glass" icon-right="sparkles" label="Search folder" value="{{ list.h113 }}" on-change="{{ list.h114 }}" class-name="ml-pnl-search"></x-import></div><sc-if value="{{ list.c115 }}" hint-placeholder-val="{{ false }}"><div class="ml-pnl-empty"><button type="button" class="ml-pnl-empty-add" aria-label="Upload media to this folder" onClick="{{ list.h116 }}"><x-import component-from-global-scope="DV2.C.Icon" name="plus" size="{{ list.h117 }}"></x-import></button><div><p class="ml-pnl-empty-title">There’s no media contents yet</p><p class="ml-pnl-empty-sub">Upload media to get started</p></div></div></sc-if><sc-if value="{{ list.nc115 }}" hint-placeholder-val="{{ false }}"><div class="ml-scroll ml-pnl-grid"><div class="ml-pnl-cards"><button type="button" class="ml-add" aria-label="Add files to folder" onClick="{{ list.h118 }}"><x-import component-from-global-scope="DV2.C.Icon" name="plus" size="{{ list.h119 }}"></x-import></button><sc-for list="{{ list.L120 }}" as="i121" hint-placeholder-count="1"><x-import component-from-global-scope="DV2.C.list_MediaCard" c="{{ i121.h122 }}" small="{{ true }}"></x-import></sc-for></div><sc-if value="{{ list.c123 }}" hint-placeholder-val="{{ false }}"><p class="dv-sub" style="margin-top: 12px"><data>No media in this folder match “{{ list.h124 }}”.</data></p></sc-if></div></sc-if><sc-if value="{{ list.c125 }}" hint-placeholder-val="{{ false }}"><div class="dv-between ml-foot"><span class="dv-sub" style="font-size: 11px"><data>Showing {{ list.h126 }} of {{ list.h127 }} items</data></span><button type="button" class="dv-a" onClick="{{ list.h128 }}" style="font-size: 11px; font-weight: 500; color: var(--fg-primary)">Show More...</button></div></sc-if></aside></sc-if></div></main></div><x-import component-from-global-scope="DV2.C.HostAdvFilter" open="{{ list.h129 }}" on-apply="{{ list.h130 }}" on-close="{{ list.h131 }}" with-dealer="{{ list.h132 }}"></x-import><sc-if value="{{ list.c133 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov" onMouseDown="{{ list.h134 }}"><x-import component-from-global-scope="DV2.C.Modal" title="All Folders" width="{{ list.h135 }}" on-close="{{ list.h136 }}" class-name="ml-afmodal"><p class="dv-sub" style="margin: -12px 0 16px">Select a folder to view its contents</p><sc-if value="{{ list.c137 }}" hint-placeholder-val="{{ false }}"><nav class="ml-mvcrumbs" aria-label="Breadcrumb"><button type="button" onClick="{{ list.h138 }}"><x-import component-from-global-scope="DV2.C.Icon" name="folder-solid" size="{{ list.h139 }}"></x-import>Folders</button><x-import component-from-global-scope="DV2.C.Icon" name="angle-right" size="{{ list.h140 }}"></x-import><b>{{ list.h141 }}</b></nav><div class="ml-mvbox ml-mvprev ml-afprev"><div class="dv-between" style="flex-wrap: nowrap"><span class="ml-mvprev-t">Media Contents <span><data>({{ list.h142 }})</data></span></span><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Images, Videos or Widgets" icon-left="magnifying-glass" icon-right="sparkles" label="Search folder" value="{{ list.h143 }}" on-change="{{ list.h144 }}" css="{{ list.h145 }}"></x-import></div><div class="ml-afvgrid"><sc-for list="{{ list.L146 }}" as="i147" hint-placeholder-count="1"><x-import component-from-global-scope="DV2.C.list_MediaCard" c="{{ i147.h148 }}"></x-import></sc-for></div><sc-if value="{{ list.c149 }}" hint-placeholder-val="{{ false }}"><p class="dv-sub" style="text-align: center; margin: 24px 0">{{ list.h150 }}</p></sc-if></div><div class="dv-between" style="margin-top: 16px"><span class="dv-sub" style="font-size: 12px; color: var(--fg-primary)"><data>Showing {{ list.h151 }} of {{ list.h152 }} items</data></span><sc-if value="{{ list.c153 }}" hint-placeholder-val="{{ false }}"><button type="button" class="dv-a" onClick="{{ list.h154 }}" style="font-size: 12px; font-weight: 500; color: var(--fg-primary)">Show More...</button></sc-if></div></sc-if><sc-if value="{{ list.nc137 }}" hint-placeholder-val="{{ false }}"><div class="dv-between" style="margin-bottom: 16px; flex-wrap: nowrap"><x-import component-from-global-scope="DV2.C.list_MenuButton" icon="filter" label="Sort by" options="{{ list.h155 }}" value="{{ list.h156 }}" on-change="{{ list.h157 }}"></x-import><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Folders..." icon-left="magnifying-glass" icon-right="sparkles" label="Search folders" value="{{ list.h158 }}" on-change="{{ list.h159 }}" css="{{ list.h160 }}"></x-import></div><div class="ml-afgrid"><sc-for list="{{ list.L161 }}" as="i162" hint-placeholder-count="1"><div class="{{ i162.h163 }}" role="button" tabIndex="0" aria-pressed="{{ i162.h164 }}" onClick="{{ i162.h165 }}" onDoubleClick="{{ i162.h166 }}" onMouseDown="{{ i162.h167 }}" onKeyDown="{{ i162.h168 }}" onDragOver="{{ i162.h169 }}" onDragLeave="{{ i162.h170 }}" onDrop="{{ i162.h171 }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ i162.h172 }}" size="{{ i162.h173 }}"></x-import><span class="ml-fname"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ i162.h174 }}</span><sc-if value="{{ i162.c175 }}" hint-placeholder-val="{{ false }}"><span class="ml-fdup" title="{{ i162.h176 }}">{{ i162.h177 }}</span></sc-if></span><button type="button" class="dv-ib ml-fbtn" aria-label="{{ i162.h178 }}" aria-haspopup="menu" aria-expanded="{{ i162.h179 }}" onClick="{{ i162.h180 }}"><x-import component-from-global-scope="DV2.C.Icon" name="ellipsis" size="{{ i162.h181 }}" css="{{ i162.h182 }}"></x-import></button><sc-if value="{{ i162.c183 }}" hint-placeholder-val="{{ false }}"><div class="dv-menu ml-fmenu" role="menu" onClick="{{ i162.h184 }}" style="top: {{ i162.h185 }}; right: 0; min-width: 170px"><button type="button" role="menuitem" class="dv-mi" onClick="{{ i162.h186 }}" style="color: var(--accent-action)"><x-import component-from-global-scope="DV2.C.Icon" name="pencil" size="{{ i162.h187 }}"></x-import><span style="color: var(--fg-primary)">Rename</span></button><button type="button" role="menuitem" class="dv-mi" onClick="{{ i162.h188 }}" style="color: var(--accent-action)"><x-import component-from-global-scope="DV2.C.Icon" name="arrows-rotate" size="{{ i162.h189 }}"></x-import><span style="color: var(--fg-primary)">Reassign</span></button><button type="button" role="menuitem" class="dv-mi" onClick="{{ i162.h190 }}" style="color: var(--accent-action)"><x-import component-from-global-scope="DV2.C.Icon" name="copy" size="{{ i162.h191 }}"></x-import><span style="color: var(--fg-primary)">Duplicate</span></button><button type="button" role="menuitem" class="dv-mi dv-danger" onClick="{{ i162.h192 }}"><x-import component-from-global-scope="DV2.C.Icon" name="trash" size="{{ i162.h193 }}"></x-import>Delete</button></div></sc-if></div></sc-for><sc-if value="{{ list.c194 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty" style="grid-column: 1 / -1"><data>No folders match “{{ list.h195 }}”.</data></div></sc-if></div><div class="dv-between" style="margin-top: 16px"><span class="dv-sub" style="font-size: 12px; color: var(--fg-primary)"><data>Showing {{ list.h196 }} of {{ list.h197 }} items</data></span><sc-if value="{{ list.c198 }}" hint-placeholder-val="{{ false }}"><button type="button" class="dv-a" onClick="{{ list.h199 }}" style="font-size: 12px; font-weight: 500; color: var(--fg-primary)">Show More...</button></sc-if></div></sc-if></x-import></div></sc-if><sc-if value="{{ list.c200 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.StatusModal" status="warning" title="{{ list.h201 }}" width="{{ list.h202 }}" class-name="ml-cfmodal" actions="{{ list.h203 }}"><sc-if value="{{ list.c204 }}" hint-placeholder-val="{{ false }}"><sc-if value="{{ list.c205 }}" hint-placeholder-val="{{ false }}"><span class="ml-cfline">Are you sure you want to delete the selected <b>{{ list.h206 }}</b> media contents<sc-if value="{{ list.c207 }}" hint-placeholder-val="{{ false }}"> and <b>{{ list.h208 }}</b> folders</sc-if>?</span></sc-if><sc-if value="{{ list.c209 }}" hint-placeholder-val="{{ false }}"><span class="ml-cfline"><data>Are you sure you want to delete these ({{ list.h210 }}) folders. This won’t delete any media — the </data><b><data>{{ list.h211 }} files</data></b> they contain will remain in All Contents. Only the folders and their organization will be removed.</span></sc-if><sc-if value="{{ list.c212 }}" hint-placeholder-val="{{ false }}"><span class="ml-cfbox"><sc-if value="{{ list.c213 }}" hint-placeholder-val="{{ false }}"><span>These files are in <b><data>{{ list.h214 }} {{ list.h215 }}</data></b><data> ({{ list.h216 }}). Deleting it will remove it from all of them.</data></span></sc-if><sc-if value="{{ list.c217 }}" hint-placeholder-val="{{ false }}"><span>Files inside the selected folders stay in All Contents.</span></sc-if><b class="ml-cfbox-warn">This action is permanent and cannot be undone</b></span></sc-if></sc-if><sc-if value="{{ list.nc204 }}" hint-placeholder-val="{{ false }}"><sc-if value="{{ list.c218 }}" hint-placeholder-val="{{ false }}"><span class="ml-cfline">Are you sure you want to delete <b>{{ list.h219 }}</b>?</span><span class="ml-cfbox"><sc-if value="{{ list.c220 }}" hint-placeholder-val="{{ false }}"><span>This file is in <b><data>{{ list.h221 }} {{ list.h222 }}</data></b><data> ({{ list.h223 }}). Deleting it will remove it from all of them.</data></span></sc-if><b class="ml-cfbox-warn">This action is permanent and cannot be undone</b></span></sc-if><sc-if value="{{ list.nc218 }}" hint-placeholder-val="{{ false }}">{{ list.h224 }}</sc-if></sc-if></x-import></div></sc-if><sc-if value="{{ list.c225 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="{{ list.h226 }}" width="{{ list.h227 }}" on-close="{{ list.h228 }}" class-name="ml-fmodal"><p class="ml-fsub">{{ list.h229 }}</p><div class="ml-ffields"><div class="ml-ffield"><label for="fd">{{ list.h230 }}</label><input id="fd" class="{{ list.h231 }}" placeholder="{{ list.h232 }}" value="{{ list.h233 }}" onChange="{{ list.h234 }}" autoFocus="{{ true }}" aria-invalid="{{ list.h235 }}"><sc-if value="{{ list.c236 }}" hint-placeholder-val="{{ false }}"><span class="ml-fd-note"><span class="ml-fd-spin" aria-hidden="true"></span>Checking name availability…</span></sc-if><sc-if value="{{ list.c237 }}" hint-placeholder-val="{{ false }}"><span class="ml-fd-note ml-fd-note--bad" role="alert">Content name already exists. Choose another.</span></sc-if></div></div><div class="ml-ffoot"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h238 }}" on-click="{{ list.h239 }}">Cancel</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ list.h240 }}" disabled="{{ list.h241 }}" on-click="{{ list.h242 }}">{{ list.h243 }}</x-import></div></x-import></div></sc-if><sc-if value="{{ list.c244 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="Reassign Folder" width="{{ list.h245 }}" on-close="{{ list.h246 }}" class-name="ml-fmodal"><p class="ml-fsub">Assign the folder to a different host or advertiser</p><div class="ml-ffields"><x-import component-from-global-scope="DV2.C.PickField" label="Assign Host" placeholder="{{ list.h247 }}" options="{{ list.h248 }}" value="{{ list.h249 }}" on-change="{{ list.h250 }}"></x-import><x-import component-from-global-scope="DV2.C.PickField" label="Assign Advertiser" placeholder="{{ list.h251 }}" options="{{ list.h252 }}" value="{{ list.h253 }}" on-change="{{ list.h254 }}" disabled="{{ list.h255 }}"></x-import></div><div class="ml-ffoot"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h256 }}" on-click="{{ list.h257 }}">Cancel</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ list.h258 }}" disabled="{{ list.h259 }}" on-click="{{ list.h260 }}">Update</x-import></div></x-import></div></sc-if><sc-if value="{{ list.c261 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="{{ list.h262 }}" width="{{ list.h263 }}" on-close="{{ list.h264 }}" class-name="ml-fmodal ml-mvmodal"><p class="ml-fsub">{{ list.h265 }}</p><sc-if value="{{ list.c266 }}" hint-placeholder-val="{{ false }}"><nav class="ml-mvcrumbs" aria-label="Breadcrumb"><button type="button" onClick="{{ list.h267 }}">Folders</button><x-import component-from-global-scope="DV2.C.Icon" name="angle-right" size="{{ list.h268 }}"></x-import><b>{{ list.h269 }}</b></nav><div class="ml-mvbox ml-mvprev"><div class="dv-between" style="flex-wrap: nowrap"><span class="ml-mvprev-t">Media Contents <span><data>({{ list.h270 }})</data></span></span><x-import component-from-global-scope="DV2.C.Input" size="l" placeholder="Search Images, Videos or Widgets" icon-left="magnifying-glass" icon-right="sparkles" label="Search folder" value="{{ list.h271 }}" on-change="{{ list.h272 }}" css="{{ list.h273 }}"></x-import></div><div class="ml-mvgrid"><sc-for list="{{ list.L274 }}" as="i275" hint-placeholder-count="1"><div class="ml-mvcard"><div class="ml-mvthumb"><img src="{{ i275.h276 }}" alt=""><span class="ml-badge" style="color: {{ i275.h277 }}">{{ i275.h278 }}</span></div><div class="ml-mvcard-row"><span title="{{ i275.h279 }}">{{ i275.h280 }}</span><a class="dv-ib ml-eye ml-eye--round" href="DealerMediaDetail.dc.html" data-nav="{{ i275.h281 }}" onClick="{{ i275.h282 }}" aria-label="{{ i275.h283 }}"><x-import component-from-global-scope="DV2.C.Icon" name="eye" size="{{ i275.h284 }}"></x-import></a></div></div></sc-for></div><sc-if value="{{ list.c285 }}" hint-placeholder-val="{{ false }}"><p class="dv-sub" style="text-align: center; margin: 24px 0">This folder is empty.</p></sc-if><sc-if value="{{ list.c286 }}" hint-placeholder-val="{{ false }}"><button type="button" class="dv-a ml-mvmore" onClick="{{ list.h287 }}">Show More...</button></sc-if></div></sc-if><sc-if value="{{ list.nc266 }}" hint-placeholder-val="{{ false }}"><div class="dv-between ml-mvtools" style="flex-wrap: nowrap"><label class="ml-mvall"><x-import component-from-global-scope="DV2.C.Checkbox" checked="{{ list.h288 }}" on-change="{{ list.h289 }}"></x-import>Select All</label><x-import component-from-global-scope="DV2.C.Input" size="m" placeholder="Search Folders..." icon-left="magnifying-glass" icon-right="sparkles" label="Search folders" value="{{ list.h290 }}" on-change="{{ list.h291 }}" css="{{ list.h292 }}"></x-import></div><div class="ml-mvbox ml-mvlist" role="listbox" aria-multiselectable="true" aria-label="Destination folders"><sc-for list="{{ list.L293 }}" as="i294" hint-placeholder-count="1"><div role="option" aria-selected="{{ i294.h295 }}" tabIndex="0" class="{{ i294.h296 }}" onClick="{{ i294.h297 }}" onKeyDown="{{ i294.h298 }}"><span class="ml-mvrow-l"><span onClick="{{ i294.h299 }}"><x-import component-from-global-scope="DV2.C.Checkbox" checked="{{ i294.h300 }}" on-change="{{ i294.h301 }}" aria-label="{{ i294.h302 }}"></x-import></span><x-import component-from-global-scope="DV2.C.Icon" name="folder" size="{{ i294.h303 }}"></x-import><span>{{ i294.h304 }}</span></span><button type="button" class="ml-mvview" onClick="{{ i294.h305 }}" aria-label="{{ i294.h306 }}"><span>View Folder</span><x-import component-from-global-scope="DV2.C.Icon" name="angle-right-solid" size="{{ i294.h307 }}"></x-import></button></div></sc-for><sc-if value="{{ list.c308 }}" hint-placeholder-val="{{ false }}"><p class="dv-sub" style="text-align: center; margin: 24px 0">This file isn’t in any folder yet.</p></sc-if><sc-if value="{{ list.nc308 }}" hint-placeholder-val="{{ false }}"><sc-if value="{{ list.c309 }}" hint-placeholder-val="{{ false }}"><p class="dv-sub" style="text-align: center; margin: 24px 0"><data>No folders match “{{ list.h310 }}”.</data></p></sc-if></sc-if></div></sc-if><div class="ml-mvfoot"><sc-if value="{{ list.c311 }}" hint-placeholder-val="{{ false }}"><span class="ml-mvnote"><x-import component-from-global-scope="DV2.C.Icon" name="circle-exclamation" size="{{ list.h312 }}"></x-import><span>You are adding <b>{{ list.h313 }}</b><data> Media {{ list.h314 }} from </data><strong>{{ list.h315 }}</strong></span></span></sc-if><sc-if value="{{ list.nc311 }}" hint-placeholder-val="{{ false }}"><sc-if value="{{ list.c316 }}" hint-placeholder-val="{{ false }}"><span class="ml-mvnote"><x-import component-from-global-scope="DV2.C.Icon" name="circle-exclamation" size="{{ list.h317 }}"></x-import><span>Removing from <b>{{ list.h318 }}</b><data> {{ list.h319 }}</data></span></span></sc-if><sc-if value="{{ list.nc316 }}" hint-placeholder-val="{{ false }}"><span class="ml-mvnote ml-mvnote--off"><x-import component-from-global-scope="DV2.C.Icon" name="circle-exclamation" size="{{ list.h320 }}"></x-import><span>No folders selected</span></span></sc-if></sc-if><div class="dv-row"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h321 }}" on-click="{{ list.h322 }}" css="{{ list.h323 }}">Cancel</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ list.h324 }}" disabled="{{ list.h325 }}" on-click="{{ list.h326 }}" css="{{ list.h327 }}">{{ list.h328 }}</x-import></div></div></x-import></div></sc-if><sc-if value="{{ list.c329 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="Upload Content" width="{{ list.h330 }}" on-close="{{ list.h331 }}" class-name="ml-fmodal"><p class="ml-fsub">{{ list.h332 }}</p><sc-if value="{{ list.c333 }}" hint-placeholder-val="{{ false }}"><div class="ml-ffields"><sc-if value="{{ list.aiDlrOn }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.PickField" label="Dealer Business Name" placeholder="Select Dealer Business Name" options="{{ list.aiDlrOpts }}" value="{{ list.aiDlr }}" on-change="{{ list.aiDlrSet }}"></x-import></sc-if><x-import component-from-global-scope="DV2.C.PickField" label="Host" placeholder="Select Host Name" options="{{ list.h334 }}" value="{{ list.h335 }}" on-change="{{ list.h336 }}" disabled="{{ list.aiHostOff }}"></x-import><sc-if value="{{ list.c337 }}" hint-placeholder-val="{{ false }}"><p class="ml-fhint"><x-import component-from-global-scope="DV2.C.Icon" name="circle-info" size="{{ list.h338 }}"></x-import><span>Hosts tagged <b>No advertiser</b> let you create an Ad Profile for them.</span></p></sc-if><sc-if value="{{ list.c339 }}" hint-placeholder-val="{{ false }}"><div class="ml-ferr" role="alert"><x-import component-from-global-scope="DV2.C.Icon" name="circle-exclamation" size="{{ list.h340 }}"></x-import><span>No advertiser Found for this Host. Click “Create Ad Profile” to add one</span></div></sc-if><sc-if value="{{ list.nc339 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.PickField" label="Advertiser" placeholder="Select Advertiser Name" options="{{ list.h341 }}" value="{{ list.h342 }}" on-change="{{ list.h343 }}" disabled="{{ list.h344 }}"></x-import></sc-if></div></sc-if><sc-if value="{{ list.c345 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.PlaylistPicker" options="{{ list.h346 }}" selected="{{ list.h347 }}" on-toggle="{{ list.h348 }}"></x-import></sc-if><div class="ml-ffoot"><sc-if value="{{ list.c349 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ list.h350 }}" class-name="ml-ffoot-left" on-click="{{ list.h351 }}">Create Ad Profile</x-import></sc-if><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h352 }}" on-click="{{ list.h353 }}">Skip</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ list.h354 }}" on-click="{{ list.h355 }}">Done</x-import></div></x-import></div></sc-if><sc-if value="{{ list.c356 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="New Folder" width="{{ list.h357 }}" on-close="{{ list.h358 }}" class-name="ml-fmodal"><p class="ml-fsub">Create a folder to organize media assets</p><div class="ml-ffields"><div class="ml-ffield"><label for="nf-name">Folder Name</label><input id="nf-name" class="dv-field" placeholder="Ex. Educational Assets" value="{{ list.h359 }}" onChange="{{ list.h360 }}" autoFocus="{{ true }}"></div><x-import component-from-global-scope="DV2.C.PickField" label="Assign Host" placeholder="Ex. SM Mall" options="{{ list.h361 }}" value="{{ list.h362 }}" on-change="{{ list.h363 }}"></x-import><sc-if value="{{ list.c364 }}" hint-placeholder-val="{{ false }}"><div class="ml-ferr" role="alert"><x-import component-from-global-scope="DV2.C.Icon" name="circle-exclamation" size="{{ list.h365 }}"></x-import><span>No Advertiser found for this host</span></div></sc-if><sc-if value="{{ list.c366 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.PickField" label="Assign Advertiser" placeholder="Ex. Jollibee" options="{{ list.h367 }}" value="{{ list.h368 }}" on-change="{{ list.h369 }}"></x-import></sc-if></div><div class="ml-ffoot"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h370 }}" on-click="{{ list.h371 }}">Cancel</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ list.h372 }}" disabled="{{ list.h373 }}" on-click="{{ list.h374 }}">Create</x-import></div></x-import></div></sc-if><sc-if value="{{ list.c375 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.Modal" title="Create Advertiser Profile" width="{{ list.h376 }}" on-close="{{ list.h377 }}" class-name="ml-fmodal"><p class="ml-fsub">Add new Advertiser for this host</p><sc-if value="{{ list.aiHint }}" hint-placeholder-val="{{ false }}"><p class="ml-aihint"><x-import component-from-global-scope="DV2.C.Icon" name="sparkles" size="{{ list.aiSz }}"></x-import><span>Filled in from the uploaded content. Check the details before saving.</span></p></sc-if><x-import component-from-global-scope="DV2.C.AdProfileForm" v="{{ list.h378 }}" set="{{ list.h379 }}"></x-import><div class="ml-ffoot"><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h380 }}" class-name="ml-ffoot-left" on-click="{{ list.h381 }}">Back</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" tone="neutral" size="xl" icon-right="{{ list.h382 }}" on-click="{{ list.h383 }}">Cancel</x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="{{ list.h384 }}" disabled="{{ list.h385 }}" on-click="{{ list.h386 }}">Create Ad Profile</x-import></div></x-import></div></sc-if><sc-if value="{{ list.c387 }}" hint-placeholder-val="{{ false }}"><div class="dv-ov"><x-import component-from-global-scope="DV2.C.StatusModal" status="success" title="{{ list.h388 }}" width="{{ list.h389 }}" class-name="ml-okmodal" actions="{{ list.h390 }}">{{ list.h391 }}</x-import></div></sc-if><sc-if value="{{ list.c392 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.UploadContentModal" folder="{{ list.h393 }}" on-close="{{ list.h394 }}" on-upload="{{ list.h395 }}" ai-direct="{{ list.aiDirect }}"></x-import></sc-if><sc-if value="{{ list.aiOpen }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.AiScanModal" ai="{{ list.aiModal }}"></x-import></sc-if><x-import component-from-global-scope="DV2.C.Toast" t="{{ list.h396 }}"></x-import></div></div>
+</sc-if>
+<sc-if value="{{ is_detail }}" hint-placeholder-val="{{ false }}">
+<div class="pg-media-detail" style="display: contents"><div class="ntv-root" style="height: 100vh; overflow: hidden; display: flex; flex-direction: column; background: var(--bg-app)"><div style="flex: none; position: relative; z-index: 10"><x-import component-from-global-scope="DV2.C.DealerNav" active="content" active-item="Media Library"></x-import></div><div class="dv-scroll"><main class="dv-main"><x-import component-from-global-scope="DV2.C.Breadcrumbs" items="{{ detail.h1 }}"></x-import><div class="md-top"><section class="dv-card md-preview" aria-label="{{ detail.h2 }}"><sc-if value="{{ detail.c3 }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Raw" node="{{ detail.h4 }}"></x-import></sc-if><sc-if value="{{ detail.nc3 }}" hint-placeholder-val="{{ false }}"><img class="md-media" src="{{ detail.h5 }}" alt="{{ detail.h6 }}"></sc-if></section><aside class="dv-card md-info"><h2 class="md-cardtitle">Content Information</h2><div class="md-kvrow"><div class="md-kv"><span>Filename</span><span title="{{ detail.h7 }}">{{ detail.h8 }}</span></div><div class="md-kv"><span>Filetype</span><span>{{ detail.h9 }}</span></div></div><div class="md-kvrow"><div class="md-kv"><span>Uploaded by</span><span>{{ detail.h10 }}</span></div><div class="md-kv"><span>Date Uploaded</span><span>{{ detail.h11 }}</span></div></div><div class="md-folders"><span class="md-label"><data>Folders ({{ detail.h12 }})</data></span><div class="md-chips"><sc-for list="{{ detail.L13 }}" as="i14" hint-placeholder-count="1"><a class="md-chip" href="DealerMedia.dc.html" data-nav="{{ i14.h15 }}" onClick="{{ i14.h16 }}" title="{{ i14.h17 }}"><x-import component-from-global-scope="DV2.C.Icon" name="folder" size="{{ i14.h18 }}"></x-import><span>{{ i14.h19 }}</span></a></sc-for><sc-if value="{{ detail.c20 }}" hint-placeholder-val="{{ false }}"><button type="button" class="md-chip md-chip--more" onClick="{{ detail.h21 }}">{{ detail.h22 }}<x-import component-from-global-scope="DV2.C.Icon" name="angle-right" size="{{ detail.h23 }}"></x-import></button></sc-if><sc-if value="{{ detail.c24 }}" hint-placeholder-val="{{ false }}"><button type="button" class="md-chip md-chip--more" onClick="{{ detail.h25 }}">Show Less</button></sc-if><sc-if value="{{ detail.c26 }}" hint-placeholder-val="{{ false }}"><span class="dv-sub">Not in any folder</span></sc-if></div></div><div class="md-counts"><sc-for list="{{ detail.L27 }}" as="i28" hint-placeholder-count="1"><div class="md-count"><strong>{{ i28.h29 }}</strong><span>{{ i28.h30 }}</span></div></sc-for></div></aside></div><section class="dv-card md-reports"><div class="dv-between"><h2 class="dv-h1">Playlist Reports</h2><div class="dv-row" style="gap: 12px"><x-import component-from-global-scope="DV2.C.DateRangePicker" compact="{{ true }}" value="{{ detail.h31 }}" on-change="{{ detail.h32 }}" align="right" today="{{ detail.h33 }}"></x-import><x-import component-from-global-scope="DV2.C.Button" variant="primary" size="xl" icon-right="file-pdf" on-click="{{ detail.h34 }}">Generate Report</x-import></div></div><div class="dv-tabs" role="tablist"><sc-for list="{{ detail.L35 }}" as="i36" hint-placeholder-count="1"><button type="button" role="tab" class="dv-tab" aria-selected="{{ i36.h37 }}" onClick="{{ i36.h38 }}" style="min-width: 140px">{{ i36.h39 }}</button></sc-for></div><sc-if value="{{ detail.c40 }}" hint-placeholder-val="{{ false }}"><div class="dv-table"><div role="table" aria-label="Playlist reports"><div role="row" class="dv-tr dv-th" style="grid-template-columns: {{ detail.h41 }}"><div style="text-align: center">#</div><div>Host Name</div><div>Playlist</div><div>Total Play</div><div>Total Duration</div><div>Start Date</div><div>End Date</div></div><sc-for list="{{ detail.L42 }}" as="i43" hint-placeholder-count="1"><div role="row" class="dv-tr" style="grid-template-columns: {{ i43.h44 }}"><div style="text-align: center">{{ i43.h45 }}</div><div><a class="dv-a" href="DealerHostDetail.dc.html" onClick="{{ i43.h46 }}" data-nav="{{ i43.h47 }}">{{ i43.h48 }}</a></div><div><a class="dv-a" href="DealerPlaylistDetail.dc.html" onClick="{{ i43.h49 }}" data-nav="{{ i43.h50 }}">{{ i43.h51 }}</a></div><div>{{ i43.h52 }}</div><div>{{ i43.h53 }}</div><div>{{ i43.h54 }}</div><div>{{ i43.h55 }}</div></div></sc-for><sc-if value="{{ detail.c56 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty" style="border-top: 1px solid var(--container-border)">No plays to report. This content isn’t in any playlist yet.</div></sc-if></div></div></sc-if><sc-if value="{{ detail.c57 }}" hint-placeholder-val="{{ false }}"><div class="dv-table"><div role="table" aria-label="In playlist"><div role="row" class="dv-tr dv-th" style="grid-template-columns: {{ detail.h58 }}"><div style="text-align: center">#</div><div>Playlist</div><div>Screens</div><div>Licenses</div><div>Published</div></div><sc-for list="{{ detail.L59 }}" as="i60" hint-placeholder-count="1"><div role="row" class="dv-tr" style="grid-template-columns: {{ i60.h61 }}"><div style="text-align: center">{{ i60.h62 }}</div><div><a class="dv-a" href="DealerPlaylistDetail.dc.html" onClick="{{ i60.h63 }}" data-nav="{{ i60.h64 }}">{{ i60.h65 }}</a></div><div>{{ i60.h66 }}</div><div>{{ i60.h67 }}</div><div>{{ i60.h68 }}</div></div></sc-for><sc-if value="{{ detail.c69 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty" style="border-top: 1px solid var(--container-border)">Not in any playlist yet.</div></sc-if></div></div></sc-if><sc-if value="{{ detail.c70 }}" hint-placeholder-val="{{ false }}"><div class="dv-table"><div role="table" aria-label="Playing where"><div role="row" class="dv-tr dv-th" style="grid-template-columns: {{ detail.h71 }}"><div style="text-align: center">#</div><div>Screen</div><div>Host</div><div>Type</div><div>Licenses</div></div><sc-for list="{{ detail.L72 }}" as="i73" hint-placeholder-count="1"><div role="row" class="dv-tr" style="grid-template-columns: {{ i73.h74 }}"><div style="text-align: center">{{ i73.h75 }}</div><div><a class="dv-a" href="DealerScreenDetail.dc.html" onClick="{{ i73.h76 }}" data-nav="{{ i73.h77 }}">{{ i73.h78 }}</a></div><div><a class="dv-a" href="DealerHostDetail.dc.html" onClick="{{ i73.h79 }}" data-nav="{{ i73.h80 }}">{{ i73.h81 }}</a></div><div>{{ i73.h82 }}</div><div>{{ i73.h83 }}</div></div></sc-for><sc-if value="{{ detail.c84 }}" hint-placeholder-val="{{ false }}"><div class="dv-empty" style="border-top: 1px solid var(--container-border)">Not playing on any screen.</div></sc-if></div></div></sc-if><sc-if value="{{ detail.c85 }}" hint-placeholder-val="{{ false }}"><div class="dv-table"><div role="table" aria-label="History"><div role="row" class="dv-tr dv-th" style="grid-template-columns: {{ detail.h86 }}"><div style="text-align: center">#</div><div>Activity</div><div>Date</div><div>By</div></div><sc-for list="{{ detail.L87 }}" as="i88" hint-placeholder-count="1"><div role="row" class="dv-tr" style="grid-template-columns: {{ i88.h89 }}"><div style="text-align: center">{{ i88.h90 }}</div><div>{{ i88.h91 }}</div><div>{{ i88.h92 }}</div><div>{{ i88.h93 }}</div></div></sc-for></div></div></sc-if></section></main></div><x-import component-from-global-scope="DV2.C.Toast" t="{{ detail.h94 }}"></x-import></div></div>
+</sc-if>
+<sc-if value="{{ is_guest }}" hint-placeholder-val="{{ false }}"><x-import component-from-global-scope="DV2.C.Raw" node="{{ guest }}"></x-import></sc-if>
+<sc-if value="{{ hasNotice }}" hint-placeholder-val="{{ false }}"><div role="status" style="position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 1000; padding: 10px 16px; border-radius: 4px; background: #091635; color: #ffffff; font-size: 14px; line-height: 20px">{{ notice }}</div></sc-if>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1920,"height":1080}}'>
+// The page logic itself is the app's own (media.js). These functions only compute what the markup above shows.
+const HOOKS = {};
+const __UNITLESS = /* @__PURE__ */ new Set(["zIndex", "opacity", "flex", "flexGrow", "flexShrink", "fontWeight", "lineHeight", "order", "zoom", "strokeWidth", "strokeDasharray", "strokeDashoffset", "strokeOpacity", "fillOpacity", "gridRow", "gridColumn", "gridRowStart", "gridRowEnd", "gridColumnStart", "gridColumnEnd", "gridArea", "aspectRatio", "WebkitLineClamp", "columnCount", "scale"]);
+const __px = (k, x) => x == null || x === false ? "" : typeof x === "number" && x !== 0 && !k.startsWith("--") && !__UNITLESS.has(k) ? x + "px" : x;
+const __st = (o) => Object.keys(o || {}).map((k) => {
+  const x = __px(k, o[k]);
+  return x === "" ? "" : (k.startsWith("--") ? k : k.replace(/[A-Z]/g, (m) => "-" + m.toLowerCase())) + ": " + x;
+}).filter(Boolean).join("; ");
+const BUILD = {
+  list: function(v, $s, $hk) {
+    const { useEffect, useRef, useState, s, NTV, DealerNav, HostAdvFilter, UploadContentModal, FilterTags, Toast, PickField, PlaylistPicker, AdProfileForm, HoverVideo, ThumbMenu, TypeFilter, MediaCard, FolderTile, MenuButton } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = v.admin ? "pg-media ml-admin" : "pg-media";
+    $o.c2 = !!v.admin;
+    if ($o.c2) {
+    } else {
+      $o.h3 = v.newFolder;
+    }
+    $o.nc2 = !$o.c2;
+    $o.h4 = v.openUpload;
+    $o.L5 = (v.stats || []).map((_k, $index) => {
+      const $o2 = {};
+      $o2.h7 = _k?.pick;
+      $o2.h8 = __px("borderColor", `${s(_k?.border)}`);
+      $o2.h9 = _k?.icon;
+      $o2.h10 = _k?.tone;
+      $o2.h11 = _k?.label;
+      $o2.h12 = _k?.desc;
+      $o2.h13 = _k?.value;
+      $o2.h14 = _k?.last;
+      $o2.h15 = _k?.this;
+      return $o2;
+    });
+    $o.h16 = v.typeOptions;
+    $o.h17 = v.typeValue;
+    $o.h18 = v.setType;
+    $o.h19 = v.toggleSort;
+    $o.h20 = v.sortLabel;
+    $o.h21 = v.openFilter;
+    $o.h22 = (v.chipsOn || []).map((_c) => _c.label);
+    $o.h23 = v.clearChips;
+    $o.h24 = v.query;
+    $o.h25 = v.setQuery;
+    $o.c26 = !!!v.delOff;
+    if ($o.c26) {
+      $o.h27 = v.unmarkAll;
+    }
+    $o.c28 = !!v.admin;
+    if ($o.c28) {
+    } else {
+      $o.h29 = v.moveOff ? v.moveHint : void 0;
+      $o.h30 = v.moveOff;
+      $o.h31 = v.openMove;
+    }
+    $o.nc28 = !$o.c28;
+    $o.h32 = v.delOff ? v.delHint : void 0;
+    $o.h33 = v.delOff;
+    $o.h34 = v.askBulkDelete;
+    $o.h35 = v.panel?.open ? "ml-split ml-split--open" : "ml-split";
+    $o.c36 = !!v.admin;
+    if ($o.c36) {
+    } else {
+      $o.h37 = v.toggleFolders;
+      $o.h38 = v.foldersIcon;
+      $o.h39 = v.i12;
+      $o.h40 = v.folderCount;
+      $o.h41 = v.openAllFolders;
+    }
+    $o.nc36 = !$o.c36;
+    $o.c42 = !!(v.foldersOpen && !v.admin);
+    if ($o.c42) {
+      $o.L43 = (v.folders || []).map((_f, $index) => {
+        const $o2 = {};
+        ((p) => {
+          var f = p.f;
+          var stop = function(e) {
+            e.stopPropagation();
+          };
+          var sel = f.toggleSel;
+          var onKey = function(e) {
+            if (e.target !== e.currentTarget) return;
+            if (e.key === "Enter") {
+              e.preventDefault();
+              f.open();
+            } else if (e.key === " ") {
+              e.preventDefault();
+              if (sel) sel();
+              else f.open();
+            }
+          };
+          var fromMenu = function(e) {
+            return !!(e.target.closest && e.target.closest(".ml-fbtn, .ml-fmenu"));
+          };
+          $o2.h45 = "ml-folder " + (f.cls || "") + (p.big ? " ml-folder--big" : "");
+          $o2.h46 = sel ? !!f.checked : void 0;
+          $o2.h47 = function(e) {
+            if (fromMenu(e)) return;
+            if (sel) sel();
+            else f.open();
+          };
+          $o2.h48 = sel ? function(e) {
+            if (fromMenu(e)) return;
+            f.open();
+          } : void 0;
+          $o2.h49 = function(e) {
+            if (e.detail > 1) e.preventDefault();
+          };
+          $o2.h50 = onKey;
+          $o2.h51 = f.dz ? f.dz.over : void 0;
+          $o2.h52 = f.dz ? f.dz.leave : void 0;
+          $o2.h53 = f.dz ? f.dz.drop : void 0;
+          $o2.h54 = f.icon;
+          $o2.h55 = p.big ? 20 : 16;
+          $o2.h56 = f.name;
+          $o2.c57 = !!f.dup;
+          if ($o2.c57) {
+            $o2.h58 = f.dup + " of the dragged files already in this folder";
+            $o2.h59 = f.dup;
+          }
+          $o2.h60 = "Options for " + f.name;
+          $o2.h61 = !!f.menuOpen;
+          $o2.h62 = f.menu;
+          $o2.h63 = 14;
+          $o2.h64 = {
+            transform: "rotate(90deg)"
+          };
+          $o2.c65 = !!f.menuOpen;
+          if ($o2.c65) {
+            $o2.h66 = stop;
+            $o2.h67 = __px("top", p.big ? "54px" : "44px");
+            $o2.h68 = f.rename;
+            $o2.h69 = 12;
+            $o2.h70 = f.reassign;
+            $o2.h71 = 12;
+            $o2.h72 = f.duplicate;
+            $o2.h73 = 12;
+            $o2.h74 = f.remove;
+            $o2.h75 = 12;
+          }
+        })({ "f": _f });
+        return $o2;
+      });
+    }
+    $o.h76 = v.toggleMedia;
+    $o.h77 = v.mediaIcon;
+    $o.h78 = v.i12;
+    $o.h79 = v.mediaCount;
+    $o.c80 = !!v.mediaOpen;
+    if ($o.c80) {
+      $o.h81 = "ml-scroll" + (v.mainDz?.on ? " ml-drop" : "");
+      $o.h82 = v.mainDz?.over;
+      $o.h83 = v.mainDz?.leave;
+      $o.h84 = v.mainDz?.drop;
+      $o.h85 = v.loading;
+      $o.c86 = !!v.loading;
+      if ($o.c86) {
+        $o.L87 = (v.skeletons || []).map((k) => {
+          const $o2 = {};
+          return $o2;
+        });
+      } else {
+        $o.L89 = (v.items || []).map((_m) => {
+          const $o2 = {};
+          $o2.h91 = _m;
+          return $o2;
+        });
+      }
+      $o.nc86 = !$o.c86;
+      $o.c92 = !!(v.empty && !v.loading);
+      if ($o.c92) {
+      }
+    }
+    $o.h93 = v.shown;
+    $o.h94 = v.matched;
+    $o.c95 = !!v.hasMore;
+    if ($o.c95) {
+      $o.h96 = v.more;
+    }
+    $o.c97 = !!v.panel?.open;
+    if ($o.c97) {
+      $o.h98 = "dv-card ml-pane ml-panel" + (v.panel?.dz?.on ? " ml-drop" : "");
+      $o.h99 = v.panel?.dz?.over;
+      $o.h100 = v.panel?.dz?.leave;
+      $o.h101 = v.panel?.dz?.drop;
+      $o.h102 = 20;
+      $o.h103 = v.panel?.name;
+      $o.h104 = v.closePanel;
+      $o.h105 = 20;
+      $o.h106 = v.panel?.host;
+      $o.h107 = v.panel?.host;
+      $o.h108 = v.panel?.adv;
+      $o.h109 = v.panel?.adv;
+      $o.h110 = v.panel?.created;
+      $o.h111 = v.panel?.modified;
+      $o.h112 = v.panel?.count;
+      $o.h113 = v.panelQ;
+      $o.h114 = v.setPanelQ;
+      $o.c115 = !!(v.panel?.count === 0);
+      if ($o.c115) {
+        $o.h116 = v.openAddToFolder;
+        $o.h117 = 22;
+      } else {
+        $o.h118 = v.openAddToFolder;
+        $o.h119 = 24;
+        $o.L120 = (v.panel?.items || []).map((_m) => {
+          const $o2 = {};
+          $o2.h122 = _m;
+          return $o2;
+        });
+        $o.c123 = !!v.panel?.empty;
+        if ($o.c123) {
+          $o.h124 = v.panelQ;
+        }
+      }
+      $o.nc115 = !$o.c115;
+      $o.c125 = !!v.panel?.hasMore;
+      if ($o.c125) {
+        $o.h126 = v.panel?.shown;
+        $o.h127 = v.panel?.matched;
+        $o.h128 = v.panel?.more;
+      }
+    }
+    $o.h129 = v.filterOpen;
+    $o.h130 = v.applyFilter;
+    $o.h131 = v.closeFilter;
+    $o.h132 = v.admin;
+    $o.c133 = !!v.m?.folders;
+    if ($o.c133) {
+      $o.h134 = (e) => {
+        if (e.target === e.currentTarget) v.closeAllFolders();
+      };
+      $o.h135 = 1140;
+      $o.h136 = v.closeAllFolders;
+      $o.c137 = !!v.af?.viewing;
+      if ($o.c137) {
+        $o.h138 = v.af?.back;
+        $o.h139 = 14;
+        $o.h140 = v.i12;
+        $o.h141 = v.af?.view;
+        $o.h142 = v.af?.vCount;
+        $o.h143 = v.af?.vq;
+        $o.h144 = v.af?.setVq;
+        $o.h145 = {
+          width: "360px"
+        };
+        $o.L146 = (v.af?.vItems || []).map((_m) => {
+          const $o2 = {};
+          $o2.h148 = _m;
+          return $o2;
+        });
+        $o.c149 = !!v.af?.vEmpty;
+        if ($o.c149) {
+          $o.h150 = v.af?.vq ? "No media in this folder match “" + v.af?.vq + "”." : "This folder is empty.";
+        }
+        $o.h151 = v.af?.vShown;
+        $o.h152 = v.af?.vMatched;
+        $o.c153 = !!v.af?.vMore;
+        if ($o.c153) {
+          $o.h154 = v.af?.vMoreFn;
+        }
+      } else {
+        $o.h155 = v.af?.sorts;
+        $o.h156 = v.af?.sort;
+        $o.h157 = v.af?.setSort;
+        $o.h158 = v.af?.q;
+        $o.h159 = v.af?.setQ;
+        $o.h160 = {
+          width: "514px"
+        };
+        $o.L161 = (v.af?.folders || []).map((_f, $index) => {
+          const $o2 = {};
+          ((p) => {
+            var f = p.f;
+            var stop = function(e) {
+              e.stopPropagation();
+            };
+            var sel = f.toggleSel;
+            var onKey = function(e) {
+              if (e.target !== e.currentTarget) return;
+              if (e.key === "Enter") {
+                e.preventDefault();
+                f.open();
+              } else if (e.key === " ") {
+                e.preventDefault();
+                if (sel) sel();
+                else f.open();
+              }
+            };
+            var fromMenu = function(e) {
+              return !!(e.target.closest && e.target.closest(".ml-fbtn, .ml-fmenu"));
+            };
+            $o2.h163 = "ml-folder " + (f.cls || "") + (p.big ? " ml-folder--big" : "");
+            $o2.h164 = sel ? !!f.checked : void 0;
+            $o2.h165 = function(e) {
+              if (fromMenu(e)) return;
+              if (sel) sel();
+              else f.open();
+            };
+            $o2.h166 = sel ? function(e) {
+              if (fromMenu(e)) return;
+              f.open();
+            } : void 0;
+            $o2.h167 = function(e) {
+              if (e.detail > 1) e.preventDefault();
+            };
+            $o2.h168 = onKey;
+            $o2.h169 = f.dz ? f.dz.over : void 0;
+            $o2.h170 = f.dz ? f.dz.leave : void 0;
+            $o2.h171 = f.dz ? f.dz.drop : void 0;
+            $o2.h172 = f.icon;
+            $o2.h173 = p.big ? 20 : 16;
+            $o2.h174 = f.name;
+            $o2.c175 = !!f.dup;
+            if ($o2.c175) {
+              $o2.h176 = f.dup + " of the dragged files already in this folder";
+              $o2.h177 = f.dup;
+            }
+            $o2.h178 = "Options for " + f.name;
+            $o2.h179 = !!f.menuOpen;
+            $o2.h180 = f.menu;
+            $o2.h181 = 14;
+            $o2.h182 = {
+              transform: "rotate(90deg)"
+            };
+            $o2.c183 = !!f.menuOpen;
+            if ($o2.c183) {
+              $o2.h184 = stop;
+              $o2.h185 = __px("top", p.big ? "54px" : "44px");
+              $o2.h186 = f.rename;
+              $o2.h187 = 12;
+              $o2.h188 = f.reassign;
+              $o2.h189 = 12;
+              $o2.h190 = f.duplicate;
+              $o2.h191 = 12;
+              $o2.h192 = f.remove;
+              $o2.h193 = 12;
+            }
+          })({ "f": _f, "big": true });
+          return $o2;
+        });
+        $o.c194 = !!v.af?.empty;
+        if ($o.c194) {
+          $o.h195 = v.af?.q;
+        }
+        $o.h196 = v.af?.shown;
+        $o.h197 = v.af?.total;
+        $o.c198 = !!v.af?.hasMore;
+        if ($o.c198) {
+          $o.h199 = v.af?.more;
+        }
+      }
+      $o.nc137 = !$o.c137;
+    }
+    $o.c200 = !!v.m?.confirm;
+    if ($o.c200) {
+      $o.h201 = v.cf?.title;
+      $o.h202 = v.w460;
+      $o.h203 = /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(NTV.Button, { variant: "primary", tone: "neutral", size: "xl", iconRight: v.none, onClick: v.closeModal }, "Cancel"), /* @__PURE__ */ React.createElement("button", { type: "button", className: "ntv-btn ntv-btn--danger ntv-btn--xl", onClick: v.cfOk }, "Delete"));
+      $o.c204 = !!v.cf?.bulk;
+      if ($o.c204) {
+        $o.c205 = !!v.cf?.nFiles;
+        if ($o.c205) {
+          $o.h206 = v.cf?.nFiles;
+          $o.c207 = !!v.cf?.nFolders;
+          if ($o.c207) {
+            $o.h208 = v.cf?.nFolders;
+          }
+        }
+        $o.c209 = !!!v.cf?.nFiles;
+        if ($o.c209) {
+          $o.h210 = v.cf?.nFolders;
+          $o.h211 = v.cf?.filesInside;
+        }
+        $o.c212 = !!v.cf?.nFiles;
+        if ($o.c212) {
+          $o.c213 = !!v.cf?.inFolders;
+          if ($o.c213) {
+            $o.h214 = v.cf?.inFolders;
+            $o.h215 = v.cf?.inFolders === 1 ? "folder" : "folders";
+            $o.h216 = v.cf?.folderPreview;
+          }
+          $o.c217 = !!v.cf?.nFolders;
+          if ($o.c217) {
+          }
+        }
+      } else {
+        $o.c218 = !!v.cf?.single;
+        if ($o.c218) {
+          $o.h219 = v.cf?.name;
+          $o.c220 = !!v.cf?.inFolders;
+          if ($o.c220) {
+            $o.h221 = v.cf?.inFolders;
+            $o.h222 = v.cf?.inFolders === 1 ? "folder" : "folders";
+            $o.h223 = v.cf?.folderPreview;
+          }
+        } else {
+          $o.h224 = v.cf?.text;
+        }
+        $o.nc218 = !$o.c218;
+      }
+      $o.nc204 = !$o.c204;
+    }
+    $o.c225 = !!v.m?.folder;
+    if ($o.c225) {
+      $o.h226 = v.fd?.title;
+      $o.h227 = v.w500;
+      $o.h228 = v.closeModal;
+      $o.h229 = v.fd?.sub;
+      $o.h230 = v.fd?.label;
+      $o.h231 = "dv-field" + (v.fd?.dup ? " ml-fd-bad" : "");
+      $o.h232 = v.fd?.placeholder;
+      $o.h233 = v.fd?.name;
+      $o.h234 = v.fd?.set;
+      $o.h235 = v.fd?.dup;
+      $o.c236 = !!v.fd?.checking;
+      if ($o.c236) {
+      }
+      $o.c237 = !!v.fd?.dup;
+      if ($o.c237) {
+      }
+      $o.h238 = v.none;
+      $o.h239 = v.closeModal;
+      $o.h240 = v.none;
+      $o.h241 = v.fd?.bad;
+      $o.h242 = v.fd?.save;
+      $o.h243 = v.fd?.ok;
+    }
+    $o.c244 = !!v.m?.reassign;
+    if ($o.c244) {
+      $o.h245 = v.w500;
+      $o.h246 = v.closeModal;
+      $o.h247 = v.ra?.hostPh;
+      $o.h248 = v.hostOptions;
+      $o.h249 = v.ra?.host;
+      $o.h250 = v.ra?.setHost;
+      $o.h251 = v.ra?.advPh;
+      $o.h252 = v.ra?.advs;
+      $o.h253 = v.ra?.adv;
+      $o.h254 = v.ra?.setAdv;
+      $o.h255 = v.ra?.noHost;
+      $o.h256 = v.none;
+      $o.h257 = v.closeModal;
+      $o.h258 = v.none;
+      $o.h259 = v.ra?.bad;
+      $o.h260 = v.ra?.save;
+    }
+    $o.c261 = !!v.m?.move;
+    if ($o.c261) {
+      $o.h262 = v.mv?.title;
+      $o.h263 = 750;
+      $o.h264 = v.closeModal;
+      $o.h265 = v.mv?.sub;
+      $o.c266 = !!v.mv?.viewing;
+      if ($o.c266) {
+        $o.h267 = v.mv?.back;
+        $o.h268 = v.i12;
+        $o.h269 = v.mv?.view;
+        $o.h270 = v.mv?.vCount;
+        $o.h271 = v.mv?.vq;
+        $o.h272 = v.mv?.setVq;
+        $o.h273 = {
+          width: "300px"
+        };
+        $o.L274 = (v.mv?.vItems || []).map((_m) => {
+          const $o2 = {};
+          $o2.h276 = _m.image;
+          $o2.h277 = __px("color", _m.badgeColor);
+          $o2.h278 = _m.badge;
+          $o2.h279 = _m.title;
+          $o2.h280 = _m.title;
+          $o2.h281 = _m.openNav;
+          $o2.h282 = _m.open;
+          $o2.h283 = "View details of " + _m.title;
+          $o2.h284 = 10;
+          return $o2;
+        });
+        $o.c285 = !!v.mv?.vEmpty;
+        if ($o.c285) {
+        }
+        $o.c286 = !!v.mv?.vMore;
+        if ($o.c286) {
+          $o.h287 = v.mv?.more;
+        }
+      } else {
+        $o.h288 = v.mv?.allOn;
+        $o.h289 = v.mv?.toggleAll;
+        $o.h290 = v.mv?.q;
+        $o.h291 = v.mv?.setQ;
+        $o.h292 = {
+          width: "300px"
+        };
+        $o.L293 = (v.mv?.rows || []).map((_r) => {
+          const $o2 = {};
+          $o2.h295 = _r.on;
+          $o2.h296 = "ml-mvrow" + (_r.on ? " on" : "");
+          $o2.h297 = _r.toggle;
+          $o2.h298 = (e) => {
+            if ((e.key === " " || e.key === "Enter") && e.target === e.currentTarget) {
+              e.preventDefault();
+              _r.toggle();
+            }
+          };
+          $o2.h299 = (e) => e.stopPropagation();
+          $o2.h300 = _r.on;
+          $o2.h301 = _r.toggle;
+          $o2.h302 = "Select " + _r.name;
+          $o2.h303 = v.i14;
+          $o2.h304 = _r.name;
+          $o2.h305 = _r.view;
+          $o2.h306 = "View folder " + _r.name;
+          $o2.h307 = v.i12;
+          return $o2;
+        });
+        $o.c308 = !!v.mv?.none;
+        if ($o.c308) {
+        } else {
+          $o.c309 = !!v.mv?.empty;
+          if ($o.c309) {
+            $o.h310 = v.mv?.q;
+          }
+        }
+        $o.nc308 = !$o.c308;
+      }
+      $o.nc266 = !$o.c266;
+      $o.c311 = !!!v.mv?.remove;
+      if ($o.c311) {
+        $o.h312 = v.i14;
+        $o.h313 = v.mv?.n;
+        $o.h314 = v.mv?.n === 1 ? "File" : "Files";
+        $o.h315 = v.mv?.src;
+      } else {
+        $o.c316 = !!v.mv?.picks;
+        if ($o.c316) {
+          $o.h317 = v.i14;
+          $o.h318 = v.mv?.picks;
+          $o.h319 = v.mv?.picks === 1 ? "Folder" : "Folders";
+        } else {
+          $o.h320 = v.i14;
+        }
+        $o.nc316 = !$o.c316;
+      }
+      $o.nc311 = !$o.c311;
+      $o.h321 = v.none;
+      $o.h322 = v.closeModal;
+      $o.h323 = {
+        width: "106px"
+      };
+      $o.h324 = v.none;
+      $o.h325 = v.mv?.bad;
+      $o.h326 = v.mv?.go;
+      $o.h327 = {
+        width: "100px"
+      };
+      $o.h328 = v.mv?.btn;
+    }
+    $o.c329 = !!v.m?.upload;
+    if ($o.c329) {
+      $o.h330 = v.up?.isAssign ? 605 : v.w500;
+      $o.h331 = v.closeModal;
+      $o.h332 = v.up?.sub;
+      $o.c333 = !!v.up?.isAssign;
+      $o.aiDlrOn = !!(v.up?.isAssign && v.up?.withDealer);
+      $o.aiDlrOpts = v.up?.dealerOptions;
+      $o.aiDlr = v.up?.dealer;
+      $o.aiDlrSet = v.up?.setDealer;
+      $o.aiHostOff = !!(v.up?.withDealer && !v.up?.dealer);
+      if ($o.c333) {
+        $o.h334 = v.up?.hostOptions;
+        $o.h335 = v.up?.host;
+        $o.h336 = v.up?.setHost;
+        $o.c337 = false; // note removed
+        if ($o.c337) {
+          $o.h338 = 12;
+        }
+        $o.c339 = !!v.up?.noAdvs;
+        if ($o.c339) {
+          $o.h340 = 14;
+        } else {
+          $o.h341 = v.up?.advs;
+          $o.h342 = v.up?.adv;
+          $o.h343 = v.up?.setAdv;
+          $o.h344 = !v.up?.hasAdvs;
+        }
+        $o.nc339 = !$o.c339;
+      }
+      $o.c345 = !!v.up?.isPlaylist;
+      if ($o.c345) {
+        $o.h346 = v.up?.plOptions;
+        $o.h347 = v.up?.pls;
+        $o.h348 = v.up?.togglePl;
+      }
+      $o.c349 = !!(v.up?.isAssign && v.up?.noAdvs);
+      if ($o.c349) {
+        $o.h350 = v.none;
+        $o.h351 = v.up?.createAd;
+      }
+      $o.h352 = v.none;
+      $o.h353 = v.up?.skip;
+      $o.h354 = v.none;
+      $o.h355 = v.up?.next;
+    }
+    $o.c356 = !!v.m?.nf;
+    if ($o.c356) {
+      $o.h357 = v.w500;
+      $o.h358 = v.closeModal;
+      $o.h359 = v.nf?.name;
+      $o.h360 = v.nf?.setName;
+      $o.h361 = v.hostOptions;
+      $o.h362 = v.nf?.host;
+      $o.h363 = v.nf?.setHost;
+      $o.c364 = !!v.nf?.noAdvs;
+      if ($o.c364) {
+        $o.h365 = 14;
+      }
+      $o.c366 = !!v.nf?.hasAdvs;
+      if ($o.c366) {
+        $o.h367 = v.nf?.advs;
+        $o.h368 = v.nf?.adv;
+        $o.h369 = v.nf?.setAdv;
+      }
+      $o.h370 = v.none;
+      $o.h371 = v.closeModal;
+      $o.h372 = v.none;
+      $o.h373 = v.nf?.bad;
+      $o.h374 = v.nf?.save;
+    }
+    $o.c375 = !!v.m?.adp;
+      $o.aiHint = !!v.adp?.ai;
+      $o.aiSz = 12;
+    if ($o.c375) {
+      $o.h376 = 538;
+      $o.h377 = v.adpCancel;
+      $o.h378 = v.adp;
+      $o.h379 = v.setAdp;
+      $o.h380 = v.none;
+      $o.h381 = v.adpBack;
+      $o.h382 = v.none;
+      $o.h383 = v.adpCancel;
+      $o.h384 = v.none;
+      $o.h385 = v.adpBad;
+      $o.h386 = v.adpSave;
+    }
+    $o.c387 = !!v.m?.ok;
+    if ($o.c387) {
+      $o.h388 = v.okm?.title;
+      $o.h389 = 400;
+      $o.h390 = /* @__PURE__ */ React.createElement(NTV.Button, { variant: "primary", size: "xl", iconRight: v.none, onClick: v.okDone }, v.okm?.btn || "Ok");
+      $o.h391 = v.okm?.text;
+    }
+    $o.aiOpen = !!v.aiModal;
+    $o.aiModal = v.aiModal;
+    $o.aiDirect = v.aiDirect;
+    $o.c392 = !!v.m?.ucm;
+    if ($o.c392) {
+      $o.h393 = v.ucFolder;
+      $o.h394 = v.ucClose;
+      $o.h395 = v.ucUpload;
+    }
+    $o.h396 = v.toast;
+    return $o;
+  },
+  detail: function(v, $s, $hk) {
+    const { s, NTV, Toast, DealerNav, DateRangePicker, COLS_REPORTS, COLS_PL, COLS_WHERE, COLS_HIST } = $s, React = window.React;
+    const $o = {};
+    $o.h1 = v.crumbs;
+    $o.h2 = `Preview of ${s(v.m?.title)}`;
+    $o.c3 = !!v.m?.isVideo;
+    if ($o.c3) {
+      $o.h4 = /* @__PURE__ */ React.createElement("video", { key: v.m?.video, className: "md-media", src: v.m?.video, poster: v.m?.image, controls: true, playsInline: true, preload: "metadata" });
+    } else {
+      $o.h5 = v.m?.image;
+      $o.h6 = v.m?.title;
+    }
+    $o.nc3 = !$o.c3;
+    $o.h7 = v.m?.title;
+    $o.h8 = v.m?.title;
+    $o.h9 = v.m?.filetype;
+    $o.h10 = v.m?.owner;
+    $o.h11 = v.m?.uploaded;
+    $o.h12 = v.folderCount;
+    $o.L13 = (v.folders || []).map((name, i) => {
+      const $o2 = {};
+      $o2.h15 = v.openFolderNav;
+      $o2.h16 = v.openFolder;
+      $o2.h17 = name;
+      $o2.h18 = 10;
+      $o2.h19 = name;
+      return $o2;
+    });
+    $o.c20 = !!v.moreFolders;
+    if ($o.c20) {
+      $o.h21 = v.toggleFolders;
+      $o.h22 = v.moreFolders;
+      $o.h23 = 10;
+    }
+    $o.c24 = !!v.lessFolders;
+    if ($o.c24) {
+      $o.h25 = v.toggleFolders;
+    }
+    $o.c26 = !!v.noFolders;
+    if ($o.c26) {
+    }
+    $o.L27 = (v.counts || []).map((c) => {
+      const $o2 = {};
+      $o2.h29 = c.value;
+      $o2.h30 = c.label;
+      return $o2;
+    });
+    $o.h31 = v.range;
+    $o.h32 = v.setRange;
+    $o.h33 = v.today;
+    $o.h34 = v.generate;
+    $o.L35 = (v.tabs || []).map((_t, $index) => {
+      const $o2 = {};
+      $o2.h37 = _t?.on;
+      $o2.h38 = _t?.pick;
+      $o2.h39 = _t?.label;
+      return $o2;
+    });
+    $o.c40 = !!v.t?.reports;
+    if ($o.c40) {
+      $o.h41 = __px("gridTemplateColumns", COLS_REPORTS);
+      $o.L42 = (v.reports || []).map((r) => {
+        const $o2 = {};
+        $o2.h44 = __px("gridTemplateColumns", COLS_REPORTS);
+        $o2.h45 = r.n;
+        $o2.h46 = r.openHost;
+        $o2.h47 = r.openHostNav;
+        $o2.h48 = r.host;
+        $o2.h49 = r.openPl;
+        $o2.h50 = r.openPlNav;
+        $o2.h51 = r.playlist;
+        $o2.h52 = r.plays;
+        $o2.h53 = r.dur;
+        $o2.h54 = r.start;
+        $o2.h55 = r.end;
+        return $o2;
+      });
+      $o.c56 = !!v.noReports;
+      if ($o.c56) {
+      }
+    }
+    $o.c57 = !!v.t?.playlists;
+    if ($o.c57) {
+      $o.h58 = __px("gridTemplateColumns", COLS_PL);
+      $o.L59 = (v.playlists || []).map((p) => {
+        const $o2 = {};
+        $o2.h61 = __px("gridTemplateColumns", COLS_PL);
+        $o2.h62 = p.n;
+        $o2.h63 = p.open;
+        $o2.h64 = p.openNav;
+        $o2.h65 = p.name;
+        $o2.h66 = p.screens;
+        $o2.h67 = p.lic;
+        $o2.h68 = p.published;
+        return $o2;
+      });
+      $o.c69 = !!v.noPlaylists;
+      if ($o.c69) {
+      }
+    }
+    $o.c70 = !!v.t?.where;
+    if ($o.c70) {
+      $o.h71 = __px("gridTemplateColumns", COLS_WHERE);
+      $o.L72 = (v.where || []).map((w) => {
+        const $o2 = {};
+        $o2.h74 = __px("gridTemplateColumns", COLS_WHERE);
+        $o2.h75 = w.n;
+        $o2.h76 = w.open;
+        $o2.h77 = w.openNav;
+        $o2.h78 = w.screen;
+        $o2.h79 = w.openHost;
+        $o2.h80 = w.openHostNav;
+        $o2.h81 = w.host;
+        $o2.h82 = w.type;
+        $o2.h83 = w.lic;
+        return $o2;
+      });
+      $o.c84 = !!v.noWhere;
+      if ($o.c84) {
+      }
+    }
+    $o.c85 = !!v.t?.history;
+    if ($o.c85) {
+      $o.h86 = __px("gridTemplateColumns", COLS_HIST);
+      $o.L87 = (v.history || []).map((h) => {
+        const $o2 = {};
+        $o2.h89 = __px("gridTemplateColumns", COLS_HIST);
+        $o2.h90 = h.n;
+        $o2.h91 = h.what;
+        $o2.h92 = h.date;
+        $o2.h93 = h.by;
+        return $o2;
+      });
+    }
+    $o.h94 = v.toast;
+    return $o;
+  }
+};
+
+class Component extends DCLogic {
+componentDidMount() {
+this.live = true;
+this.start = () => { if (!this.live || this.app || !window.DV2) return; this.app = window.DV2.host(this, {"role":"dealer","start":"list"}); this.app.mount(); this.forceUpdate(); };
+window.addEventListener('dv2-ready', this.start);
+this.start();
+}
+componentWillUnmount() { this.live = false; window.removeEventListener('dv2-ready', this.start); if (this.app) this.app.unmount(); }
+renderVals() { return this.app ? this.app.vals(BUILD) : { ready: false, hasNotice: false, is_guest: false }; }
+}
+</script>
+</body>
+</html>
+<!-- generated d876ab4d530a -->

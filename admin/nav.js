@@ -21,7 +21,14 @@
     'Admin-Playlists.dc.html',
     'Admin-Playlist-Details.dc.html',
     'Dealer-Playlists.dc.html',
-    'Dealer-Playlist-Details.dc.html'
+    'Dealer-Playlist-Details.dc.html',
+    'Admin-Media-Library.dc.html',
+    'Admin-Media-Details.dc.html',
+    'Dealer-Media-Library.dc.html',
+    'Dealer-Media-Details.dc.html',
+    'Admin-Advertisers.dc.html',
+    'Admin-Advertiser-Details.dc.html',
+    'Admin-Create-Advertiser.dc.html'
   ];
   // Dealer-* pages are the dealer's copies of the widget pages (built by tools/make-dealer-pages.js)
   var IS_DEALER = /Dealer-[^/]*\.dc\.html$/.test(location.pathname);
@@ -104,7 +111,10 @@
 
   // In-app links (data-nav) that open another page of this mockup, e.g. a playlist row → Playlist Details.
   // The app keeps the picked item in an in-page store (ntvNav) that a page load wipes, so carry it over.
-  var NAV_FILES = { 'DealerPlaylists.dc.html': 'Playlists.dc.html', 'DealerPlaylistDetail.dc.html': 'Playlist-Details.dc.html' };
+  var NAV_FILES = { 'DealerPlaylists.dc.html': 'Playlists.dc.html', 'DealerPlaylistDetail.dc.html': 'Playlist-Details.dc.html',
+    'DealerMedia.dc.html': 'Media-Library.dc.html', 'DealerMediaDetail.dc.html': 'Media-Details.dc.html',
+    'DealerAdvertisers.dc.html': 'Advertisers.dc.html', 'DealerAdvertiserDetail.dc.html': 'Advertiser-Details.dc.html',
+    'DealerNewAdvertiser.dc.html': 'Create-Advertiser.dc.html' };
   try {
     var carried = sessionStorage.getItem('ntvNavCarry');
     if (carried && window.__dv2mem) {
@@ -122,10 +132,13 @@
     // Plain links such as the "Playlist" breadcrumb point at the app's internal page name
     if (!nav) nav = { page: (el.getAttribute('href') || '').split('/').pop().split('#')[0] };
     if (!nav || !NAV_FILES[nav.page]) return;
+    var dest = SIDE + NAV_FILES[nav.page];
     e.preventDefault();
     e.stopImmediatePropagation();
+    // Some modules exist only on one side (e.g. Advertisers is Super Admin only)
+    if (PAGES.indexOf(dest) === -1) { toast(NAV_FILES[nav.page].replace(/\.dc\.html$/, '').replace(/-/g, ' ') + ' isn’t part of this mockup yet'); return; }
     try { sessionStorage.setItem('ntvNavCarry', JSON.stringify({ page: nav.page, filter: nav.filter || null })); } catch (x) {}
-    location.href = SIDE + NAV_FILES[nav.page];
+    location.href = dest;
   }, true);
 
   // Dealer top bar → Content › Widgets. The app has no dealer Widgets page in its link map.
