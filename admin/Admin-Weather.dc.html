@@ -44,7 +44,6 @@ body{margin:0}
 .wx .wx-search:focus-within{border-color:var(--accent-action)}
 .wx .wx-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:400 14px/20px var(--font-sans);color:var(--fg-primary)}
 .wx .wx-search input::placeholder{color:var(--fg-secondary)}
-.wx .wx-cols{grid-template-columns:52px minmax(180px,1.4fr) 176px minmax(210px,1.5fr) minmax(140px,1fr) minmax(150px,1.1fr) 148px 104px;min-width:1130px}
 .wx .dv-table{max-height:none}
 .wx .dv-tr:not(.dv-th){min-height:56px;font-size:13px}
 .wx .wx-feed b{display:block;font-weight:700;color:var(--fg-primary);overflow:hidden;text-overflow:ellipsis}
@@ -53,12 +52,43 @@ body{margin:0}
 .wx .wx-tpl img{width:48px;height:27px;flex:none;border-radius:3px;object-fit:cover;box-shadow:0 0 0 1px var(--container-border)}
 .wx .wx-tpl span{overflow:hidden;text-overflow:ellipsis}
 .wx .wx-type{font-weight:600}
-.wx .wx-type--gen{color:var(--teal-600)}
-.wx .wx-type--ext{color:var(--info-main)}
 .wx .wx-acts{display:flex;align-items:center;gap:8px}
-.wx .wx-acts .ntv-fab{color:var(--accent-action);border:1px solid var(--accent-action);background:var(--bg-surface)}
-.wx .wx-acts .ntv-fab:hover{background:var(--accent-030)}
-.wx .wx-acts .ntv-fab:focus-visible{outline:2px solid var(--accent-action);outline-offset:2px}
+.wx .wx-acts{gap:4px}
+.wx .wx-act{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:0;border-radius:var(--radius-sm);background:transparent;color:var(--fg-primary);cursor:pointer}
+.wx .wx-act--edit{color:var(--info-main)}
+.wx .wx-act:hover{background:var(--primary-050)}
+.wx .wx-act:focus-visible{outline:2px solid var(--accent-action);outline-offset:1px}
+.wx .dv-tr.dv-th.wx-th{background:var(--primary-050);font-size:12px;font-weight:600;color:var(--fg-primary)}
+.wx .wx-bar .cw-group__head .dv-h3{margin:0}
+.wx .dv-tr:not(.dv-th):hover{background:var(--primary-030)}
+.wx .wx-sq{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;border:1px solid var(--primary-300);border-radius:var(--radius-sm);background:var(--bg-surface);color:var(--fg-primary);cursor:pointer}
+.wx .wx-sq:hover,.wx .wx-sq.is-active{background:var(--primary-050)}
+.wx .wx-sq:focus-visible{outline:2px solid var(--accent-action);outline-offset:2px}
+.wx .wx-cfg .wx-filter__menu{left:auto;right:0;min-width:220px}
+.wx .wx-cfg__title{margin:0;padding:6px 16px 8px;font:600 12px/16px var(--font-sans);color:var(--fg-secondary)}
+.wx .wx-cfg__item{display:flex;align-items:center;gap:10px;min-height:36px;padding:0 16px;font:400 14px/20px var(--font-sans);color:var(--fg-primary);cursor:pointer}
+.wx .wx-cfg__item:hover{background:var(--bg-app)}
+.wx .wx-cfg__item input{width:16px;height:16px;margin:0;accent-color:var(--accent-action);cursor:pointer}
+.wx .wx-right{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex:1 1 auto;min-width:0;flex-wrap:wrap}
+.wx .wx-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.wx .wx-pager{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--fg-secondary)}
+.wx .wx-pager__btns{display:flex;align-items:center;gap:8px}
+.wx .wx-pg{display:inline-flex;align-items:center;justify-content:center;min-width:32px;height:32px;padding:0 8px;box-sizing:border-box;border:1px solid var(--container-border);border-radius:var(--radius-sm);background:var(--bg-surface);color:var(--fg-primary);font:600 13px/1 var(--font-sans);cursor:pointer}
+.wx .wx-pg:hover:not(:disabled){border-color:var(--accent-action);color:var(--accent-action)}
+.wx .wx-pg.is-on{background:var(--accent-action);border-color:var(--accent-action);color:var(--white)}
+.wx .wx-pg:disabled{opacity:.4;cursor:default}
+.wx .wx-pg:focus-visible{outline:2px solid var(--accent-action);outline-offset:2px}
+.wx .wx-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--container-border);border-radius:10px;background:var(--bg-surface);overflow:hidden}
+.wx .wx-card__img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--bg-app);border-bottom:1px solid var(--container-border)}
+.wx .wx-card__body{display:flex;flex-direction:column;gap:8px;padding:12px 14px;flex:1;min-width:0}
+.wx .wx-card__title{margin:0;font:700 14px/20px var(--font-sans);color:var(--fg-primary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wx .wx-card__desc{margin:-6px 0 0;font-size:11px;line-height:14px;color:var(--fg-secondary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wx .wx-card__info{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:12px;line-height:18px}
+.wx .wx-card__info dt{color:var(--fg-secondary)}
+.wx .wx-card__info dd{margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--fg-primary)}
+.wx .wx-card__foot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border-top:1px solid var(--container-border);font-size:12px;color:var(--fg-secondary)}
+.wx .wx-ftype{display:inline-flex;align-items:center;gap:8px;min-width:0}
+.wx .wx-ftype__ico{width:28px;height:28px;flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:6px}
 .wx .wx-empty{display:flex;flex-direction:column;align-items:center;gap:8px;padding:40px 20px;text-align:center;color:var(--fg-secondary);font-size:14px}
 </style>
 </helmet>
@@ -83,9 +113,8 @@ body{margin:0}
 
 <section class="dv-card" style="display: flex; flex-direction: column; gap: 16px">
 <div class="wx-bar">
-<div class="cw-group__head"><h2 class="dv-h3">Weather Feeds</h2><p class="dv-sub">{{ countText }}</p></div>
-</div>
-<div class="wx-bar">
+<div class="cw-group__head"><h2 class="dv-h3">Weather Feeds</h2></div>
+<div class="wx-right">
 <div class="wx-tools">
 <div class="wx-filter">
 <button type="button" class="{{ filter.btnCls }}" aria-haspopup="menu" aria-expanded="{{ filter.expanded }}" onClick="{{ filter.toggle }}"><x-import component-from-global-scope="DV2.C.Icon" name="filter" size="{{ i14 }}"></x-import>Filter by</button>
@@ -98,29 +127,61 @@ body{margin:0}
 </div>
 <sc-if value="{{ filter.active }}" hint-placeholder-val="{{ false }}"><span class="wx-chip">Type: {{ filter.activeLabel }}<button type="button" aria-label="Clear type filter" onClick="{{ filter.clear }}"><x-import component-from-global-scope="DV2.C.Icon" name="x" size="{{ i10 }}"></x-import></button></span></sc-if>
 </div>
-<label class="wx-search"><x-import component-from-global-scope="DV2.C.Icon" name="magnifying-glass" size="{{ i14 }}"></x-import><input type="search" placeholder="Search feed, dealer or template" value="{{ q }}" onChange="{{ setQ }}" aria-label="Search weather feeds"></label>
+<label class="wx-search"><x-import component-from-global-scope="DV2.C.Icon" name="magnifying-glass" size="{{ i14 }}"></x-import><input type="search" placeholder="Search feed, dealer or template" value="{{ q }}" onChange="{{ setQ }}" aria-label="Search weather feeds"></label><x-import component-from-global-scope="DV2.C.ToggleView" value="{{ view }}" on-change="{{ setView }}"></x-import>
+<div class="wx-filter wx-cfg">
+<button type="button" class="{{ cfg.btnCls }}" aria-label="Table settings: choose columns" title="Table settings" aria-haspopup="true" aria-expanded="{{ cfg.expanded }}" onClick="{{ cfg.toggle }}"><x-import component-from-global-scope="DV2.C.Icon" name="gear" size="{{ i16 }}"></x-import></button>
+<sc-if value="{{ cfg.open }}" hint-placeholder-val="{{ false }}">
+<div class="wx-filter__backdrop" onClick="{{ cfg.close }}"></div>
+<div class="wx-filter__menu" role="group" aria-label="Columns to show">
+<p class="wx-cfg__title">Show columns</p>
+<sc-for list="{{ cfg.opts }}" as="o" hint-placeholder-count="5"><label class="wx-cfg__item"><input type="checkbox" checked="{{ o.on }}" onChange="{{ o.flip }}">{{ o.label }}</label></sc-for>
 </div>
-<div class="dv-table">
+</sc-if>
+</div>
+</div>
+</div>
+<sc-if value="{{ isList }}" hint-placeholder-val="{{ true }}"><div class="dv-table">
 <div role="table" aria-label="Weather feeds">
-<div role="row" class="dv-tr dv-th wx-cols"><div style="text-align: center">#</div><div>Feed Title</div><div>Type</div><div>Template</div><div>Dealer</div><div>Location / Source</div><div>Date Created</div><div>Actions</div></div>
+<div role="row" class="dv-tr dv-th wx-th" style="{{ colsStyle }}"><div style="text-align: center">#</div><div>Feed Title</div><sc-if value="{{ cv.type }}" hint-placeholder-val="{{ true }}"><div>Type</div></sc-if><sc-if value="{{ cv.tpl }}" hint-placeholder-val="{{ true }}"><div>Template</div></sc-if><sc-if value="{{ cv.dealer }}" hint-placeholder-val="{{ true }}"><div>Dealer</div></sc-if><sc-if value="{{ cv.source }}" hint-placeholder-val="{{ true }}"><div>Location / Source</div></sc-if><sc-if value="{{ cv.created }}" hint-placeholder-val="{{ true }}"><div>Date Created</div></sc-if><div>Actions</div></div>
 <sc-for list="{{ rows }}" as="r" hint-placeholder-count="6">
-<div role="row" class="dv-tr wx-cols">
+<div role="row" class="dv-tr" style="{{ r.colsStyle }}">
 <div style="text-align: center">{{ r.n }}</div>
 <div class="wx-feed" title="{{ r.title }}"><b>{{ r.title }}</b><sc-if value="{{ r.hasDesc }}" hint-placeholder-val="{{ false }}"><small>{{ r.desc }}</small></sc-if></div>
-<div><span class="{{ r.typeCls }}">{{ r.type }}</span></div>
-<div class="wx-tpl" title="{{ r.tplName }}"><img src="{{ r.tplImg }}" alt=""><span>{{ r.tplName }}</span></div>
-<div title="{{ r.dealer }}">{{ r.dealer }}</div>
-<div title="{{ r.source }}">{{ r.source }}</div>
-<div>{{ r.created }}</div>
+<sc-if value="{{ r.cv.type }}" hint-placeholder-val="{{ true }}"><div><span class="wx-ftype"><span class="wx-ftype__ico" style="{{ r.icoStyle }}"><x-import component-from-global-scope="DV2.C.Icon" name="{{ r.icon }}" size="{{ i14 }}"></x-import></span><span class="{{ r.typeCls }}">{{ r.type }}</span></span></div></sc-if>
+<sc-if value="{{ r.cv.tpl }}" hint-placeholder-val="{{ true }}"><div class="wx-tpl" title="{{ r.tplName }}"><img src="{{ r.tplImg }}" alt=""><span>{{ r.tplName }}</span></div></sc-if>
+<sc-if value="{{ r.cv.dealer }}" hint-placeholder-val="{{ true }}"><div title="{{ r.dealer }}">{{ r.dealer }}</div></sc-if>
+<sc-if value="{{ r.cv.source }}" hint-placeholder-val="{{ true }}"><div title="{{ r.source }}">{{ r.source }}</div></sc-if>
+<sc-if value="{{ r.cv.created }}" hint-placeholder-val="{{ true }}"><div>{{ r.created }}</div></sc-if>
 <div class="wx-acts">
-<span title="Edit"><x-import component-from-global-scope="DV2.C.IconButton" icon="pen-to-square" label="{{ r.editLabel }}" variant="secondary" size="m" on-click="{{ r.edit }}"></x-import></span>
-<span title="Open preview in a new tab"><x-import component-from-global-scope="DV2.C.IconButton" icon="arrow-up-right-from-square" label="{{ r.openLabel }}" variant="secondary" size="m" on-click="{{ r.open }}"></x-import></span>
+<button type="button" class="wx-act wx-act--edit" title="Edit" aria-label="{{ r.editLabel }}" onClick="{{ r.edit }}"><x-import component-from-global-scope="DV2.C.Icon" name="pen-to-square" size="{{ i16 }}"></x-import></button>
+<button type="button" class="wx-act" title="Preview in a new tab" aria-label="{{ r.openLabel }}" onClick="{{ r.open }}"><x-import component-from-global-scope="DV2.C.Icon" name="eye" size="{{ i16 }}"></x-import></button>
 </div>
 </div>
 </sc-for>
 </div>
-<sc-if value="{{ none }}" hint-placeholder-val="{{ false }}"><div class="wx-empty"><x-import component-from-global-scope="DV2.C.Icon" name="cloud" size="{{ i28 }}"></x-import><b>No weather feeds found</b><span>Try another search or type filter.</span></div></sc-if>
+</div></sc-if>
+<sc-if value="{{ isGrid }}" hint-placeholder-val="{{ false }}"><div class="wx-grid" role="list" aria-label="Weather feeds">
+<sc-for list="{{ gridRows }}" as="r" hint-placeholder-count="6">
+<article class="wx-card" role="listitem">
+<img class="wx-card__img" src="{{ r.tplImg }}" alt="{{ r.tplAlt }}">
+<div class="wx-card__body">
+<h3 class="wx-card__title" title="{{ r.title }}">{{ r.title }}</h3>
+<sc-if value="{{ r.hasDesc }}" hint-placeholder-val="{{ false }}"><p class="wx-card__desc" title="{{ r.desc }}">{{ r.desc }}</p></sc-if>
+<dl class="wx-card__info"><dt>Type</dt><dd class="{{ r.typeCls }}">{{ r.type }}</dd><dt>Template</dt><dd title="{{ r.tplName }}">{{ r.tplName }}</dd><dt>Dealer</dt><dd title="{{ r.dealer }}">{{ r.dealer }}</dd><dt>Location</dt><dd title="{{ r.source }}">{{ r.source }}</dd></dl>
 </div>
+<div class="wx-card__foot"><span>{{ r.created }}</span><div class="wx-acts">
+<button type="button" class="wx-act wx-act--edit" title="Edit" aria-label="{{ r.editLabel }}" onClick="{{ r.edit }}"><x-import component-from-global-scope="DV2.C.Icon" name="pen-to-square" size="{{ i16 }}"></x-import></button>
+<button type="button" class="wx-act" title="Preview in a new tab" aria-label="{{ r.openLabel }}" onClick="{{ r.open }}"><x-import component-from-global-scope="DV2.C.Icon" name="eye" size="{{ i16 }}"></x-import></button>
+</div></div>
+</article>
+</sc-for>
+</div>
+<sc-if value="{{ pager.show }}" hint-placeholder-val="{{ true }}"><div class="wx-pager"><span>{{ pager.text }}</span><div class="wx-pager__btns" role="navigation" aria-label="Pages">
+<button type="button" class="wx-pg" aria-label="Previous page" disabled="{{ pager.atFirst }}" onClick="{{ pager.prev }}"><x-import component-from-global-scope="DV2.C.Icon" name="chevron-left" size="{{ i14 }}"></x-import></button>
+<sc-for list="{{ pager.pages }}" as="pg" hint-placeholder-count="2"><button type="button" class="{{ pg.cls }}" aria-label="{{ pg.label }}" aria-current="{{ pg.current }}" onClick="{{ pg.go }}">{{ pg.n }}</button></sc-for>
+<button type="button" class="wx-pg" aria-label="Next page" disabled="{{ pager.atLast }}" onClick="{{ pager.next }}"><x-import component-from-global-scope="DV2.C.Icon" name="chevron-right" size="{{ i14 }}"></x-import></button>
+</div></div></sc-if></sc-if>
+<sc-if value="{{ none }}" hint-placeholder-val="{{ false }}"><div class="wx-empty"><x-import component-from-global-scope="DV2.C.Icon" name="cloud" size="{{ i28 }}"></x-import><b>No weather feeds found</b><span>Try another search or type filter.</span></div></sc-if>
 </section>
 </main>
 </div>
@@ -131,8 +192,8 @@ body{margin:0}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { q: '', type: 'all', fOpen: false };
-    this.onKey = (e) => { if (e.key === 'Escape' && this.state.fOpen) this.setState({ fOpen: false }); };
+    this.state = { q: '', type: 'all', fOpen: false, view: 'list', cfgOpen: false, hide: {}, gPage: 1 };
+    this.onKey = (e) => { if (e.key === 'Escape' && (this.state.fOpen || this.state.cfgOpen)) this.setState({ fOpen: false, cfgOpen: false }); };
   }
   componentDidMount() { document.addEventListener('keydown', this.onKey); }
   componentWillUnmount() { document.removeEventListener('keydown', this.onKey); }
@@ -156,6 +217,8 @@ class Component extends DCLogic {
         f, gen,
         title: f.title, desc: f.desc || '', hasDesc: !!f.desc,
         type: gen ? 'Generated Feed' : 'Existing Feed URL',
+        icon: gen ? 'cloud' : 'link',
+        icoStyle: 'background: color-mix(in srgb, ' + (gen ? '#17AAA3' : '#586176') + ' 12%, white); color: ' + (gen ? '#17AAA3' : '#586176'),
         typeCls: 'wx-type ' + (gen ? 'wx-type--gen' : 'wx-type--ext'),
         tplName: tpl.name, tplImg: tpl.img,
         dealer: dealer ? dealer.name : '—',
@@ -167,7 +230,33 @@ class Component extends DCLogic {
       (s.type === 'all' || (s.type === 'gen') === r.gen) &&
       (!q || (r.title + ' ' + r.dealer + ' ' + r.tplName + ' ' + r.source).toLowerCase().indexOf(q) !== -1));
     const nGen = shaped.filter((r) => r.gen).length;
+    // Columns that can be hidden from the table settings (gear) menu
+    const COLS = [['type', 'Type', '176px', 176], ['tpl', 'Template', 'minmax(210px,1.5fr)', 210], ['dealer', 'Dealer', 'minmax(140px,1fr)', 140], ['source', 'Location / Source', 'minmax(150px,1.1fr)', 150], ['created', 'Date Created', '148px', 148]];
+    const cv = {};
+    COLS.forEach((c) => { cv[c[0]] = !s.hide[c[0]]; });
+    const shown = COLS.filter((c) => cv[c[0]]);
+    const colsStyle = 'grid-template-columns: 52px minmax(180px,1.4fr) ' + shown.map((c) => c[2]).join(' ') + ' 96px; width: 100%; box-sizing: border-box; min-width: ' + (52 + 180 + 96 + 40 + shown.reduce((a, c) => a + c[3], 0)) + 'px';
+    const PER = 10;
+    const pages = Math.max(1, Math.ceil(filtered.length / PER));
+    const gPage = Math.min(s.gPage || 1, pages);
+    const allRows = filtered.map((r, i) => Object.assign({}, r, {
+        n: String(i + 1), cv, colsStyle, tplAlt: r.tplName + ' template',
+        editLabel: 'Edit ' + r.title, openLabel: 'Open preview of ' + r.title + ' in a new tab',
+        edit: () => { location.href = 'Admin-Create-Widget.dc.html?edit=' + encodeURIComponent(r.f.id); },
+        open: () => { window.open(W.previewUrl(r.f.tpl), '_blank', 'noopener'); }
+      }));
     return {
+      i16: 16, cv, colsStyle,
+      cfg: {
+        open: s.cfgOpen, expanded: s.cfgOpen ? 'true' : 'false',
+        btnCls: 'wx-sq' + (Object.keys(s.hide).some((k) => s.hide[k]) ? ' is-active' : ''),
+        toggle: () => this.setState({ cfgOpen: !this.state.cfgOpen, fOpen: false }),
+        close: () => this.setState({ cfgOpen: false }),
+        opts: COLS.map((c) => ({
+          label: c[1], on: cv[c[0]],
+          flip: () => this.setState({ hide: Object.assign({}, this.state.hide, { [c[0]]: cv[c[0]] }) })
+        }))
+      },
       i10: 10, i14: 14, i28: 28,
       crumbs: [{ label: 'Widget', href: 'Admin-Widgets.dc.html' }, { label: 'Weather' }],
       tplCount: W ? String(W.templates.length) : '—',
@@ -179,25 +268,35 @@ class Component extends DCLogic {
         return {
           open: s.fOpen, expanded: s.fOpen ? 'true' : 'false',
           btnCls: 'wx-filter__btn' + (s.type !== 'all' ? ' is-active' : ''),
-          toggle: () => this.setState({ fOpen: !this.state.fOpen }),
+          toggle: () => this.setState({ fOpen: !this.state.fOpen, cfgOpen: false }),
           close: () => this.setState({ fOpen: false }),
           active: s.type !== 'all', activeLabel: cur[1],
-          clear: () => this.setState({ type: 'all' }),
+          clear: () => this.setState({ type: 'all', gPage: 1 }),
           opts: opts.map((o) => ({
             label: o[1], sel: s.type === o[0], on: s.type === o[0] ? 'true' : 'false',
             cls: 'wx-filter__item' + (s.type === o[0] ? ' is-on' : ''),
-            pick: () => this.setState({ type: o[0], fOpen: false })
+            pick: () => this.setState({ type: o[0], fOpen: false, gPage: 1 })
           }))
         };
       })(),
+      view: s.view, isList: s.view !== 'grid', isGrid: s.view === 'grid',
+      setView: (v) => this.setState({ view: v === 'grid' ? 'grid' : 'list' }),
       q: s.q,
-      setQ: (e) => this.setState({ q: e && e.target ? e.target.value : '' }),
-      rows: filtered.map((r, i) => Object.assign({}, r, {
-        n: String(i + 1),
-        editLabel: 'Edit ' + r.title, openLabel: 'Open preview of ' + r.title + ' in a new tab',
-        edit: () => { location.href = 'Admin-Create-Widget.dc.html?edit=' + encodeURIComponent(r.f.id); },
-        open: () => { window.open(W.previewUrl(r.f.tpl), '_blank', 'noopener'); }
-      })),
+      setQ: (e) => this.setState({ q: e && e.target ? e.target.value : '', gPage: 1 }),
+      rows: allRows,
+      gridRows: allRows.slice((gPage - 1) * PER, gPage * PER),
+      pager: {
+        show: pages > 1,
+        text: 'Showing ' + (filtered.length ? (gPage - 1) * PER + 1 : 0) + '–' + Math.min(gPage * PER, filtered.length) + ' of ' + filtered.length + ' feeds',
+        atFirst: gPage <= 1, atLast: gPage >= pages,
+        prev: () => this.setState({ gPage: Math.max(1, gPage - 1) }),
+        next: () => this.setState({ gPage: Math.min(pages, gPage + 1) }),
+        pages: Array.from({ length: pages }, (_, k) => ({
+          n: String(k + 1), label: 'Page ' + (k + 1), current: k + 1 === gPage ? 'page' : 'false',
+          cls: 'wx-pg' + (k + 1 === gPage ? ' is-on' : ''),
+          go: () => this.setState({ gPage: k + 1 })
+        }))
+      },
       none: filtered.length === 0
     };
   }

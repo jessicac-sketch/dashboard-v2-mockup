@@ -11,10 +11,11 @@
     'Admin-Widget-Details.dc.html',
     'Admin-Create-Widget.dc.html',
     'Admin-Weather.dc.html',
-    'Admin-News.dc.html'
+    'Admin-News.dc.html',
+    'Admin-Feed.dc.html'
   ];
   // Widgets with their own management page (instead of the shared Widget Details view)
-  var OWN_PAGE = { w3: 'Admin-Weather.dc.html', w25: 'Admin-News.dc.html' };
+  var OWN_PAGE = { w3: 'Admin-Weather.dc.html', w25: 'Admin-News.dc.html', w31: 'Admin-Feed.dc.html' };
 
   // Weather has its own management page. The exported Widget Details page opens on
   // Weather, so send it there too.
@@ -23,7 +24,7 @@
     return;
   }
 
-  // "Manage" (or the name link) on Weather / News → their own page
+  // "Manage" (or the name link) on Weather / News / Feed → their own page
   window.addEventListener('click', function (e) {
     var el = e.target && e.target.closest && e.target.closest('[data-nav]');
     if (!el) return;
